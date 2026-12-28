@@ -1,0 +1,215 @@
+4910	PŘEHRADA EDER
+4915	Test typů her
+4916	Test vozidel
+4917	MERVILLE, FRANCIE
+4918	ANGERS, FRANCIE
+4919	KELLERWALD, NĚMECKO
+4920	MAYENNE, FRANCIE
+4921	ROUEN, FRANCIE
+4922	ARGENTAN, FRANCIE
+4923	VERDUN, FRANCIE
+4924	NAČÍTÁ SE POISSONS
+4925	NAČÍTÁ SE EDER DAM
+4926	NAČÍTÁ SE VERDUN
+4927	NAČÍTÁ SE CHATILLON
+4928	NAČÍTÁ SE MERVILLE
+4929	NAČÍTÁ SE ROUEN
+4930	NAČÍTÁ SE FORT BREUGNOT
+4931	NAČÍTÁ SE LES
+4932	NAČÍTÁ SE TEST TYPŮ HER
+4933	NAČÍTÁ SE TEST VOZIDEL
+4934	PRAVIDLA VÁLKY
+4935	Týmy Osy a Spojenců bojují o strategická místa na mapě.
+4936	UMĚNÍ VÁLKY
+4937	Obsazuj strategické body na mapě, ať máš převahu na své straně.
+4938	OBSAZOVÁNÍ BODŮ
+4939	Blikající ukazatel nahoře na obrazovce značí, že místo zatím nelze obsadit.
+4940	JAK OBSAZOVAT RYCHLEJI
+4941	Čím víc spoluhráčů je u bodu, tím rychleji vlajka stoupá.
+4942	OBSAĎTE VŠECHNA MÍSTA
+4943	Obsadí-li tvůj tým všechna místa na mapě, vyhrajete válku. Pokud to do konce časového limitu nezvládne nikdo, vyhraje tým, který držel nejvíc míst nejdéle.
+4944	Hru vyhraje tým s vyšším skóre. Zabíjení není jediný způsob, jak bodovat. Zdravotníci získají hodně za oživování, podpora může rozdávat munici.
+4945	Pro vítězství v zápase získej nejvíc bodů.
+4946	TÝMOVÁ PRÁCE
+4947	Domluv se s týmem a porazte nepřítele!
+4948	Pro vítězství přines vlajku zpět.
+4949	NOSIČ VLAJKY
+4950	Jako nosič můžeš vlajku odhodit, když chceš. Pak můžeš použít svou zbraň.
+4951	ÚDER ŽERDÍ
+4952	Když neseš vlajku, můžeš s ní bojovat zblízka.
+4953	POTŘEBUJEŠ SVÉZT?
+4954	Jako nosič vlajky nemůžeš řídit vozidlo. Zavolej spoluhráče, ať tě odveze.
+4955	VLAJKA JE PRYČ!
+4956	Je-li ikona vlajky na tvé základně šedá, vlajka chybí. Než budeš moct bodovat, musíš ji získat zpět.
+4957	Seber neutrální vlajku a pro vítězství ji dones na základnu soupeře.
+4958	Obsaď velitelství a pak ho braň.
+4959	JAK FUNGUJE VELITELSTVÍ
+4960	Založte velitelství jako první a pak ho braňte před druhým týmem.
+4961	OBRANA VELITELSTVÍ
+4962	Jakmile tvůj tým velitelství založí, braňte ho a získávejte body.
+4963	Každá smrt při obraně velitelství prodlouží čekání na oživení.
+4964	VYŘAZENÍ VELITELSTVÍ
+4965	Vyřazení nepřátelského velitelství vynese tvému týmu pár bodů a změní místa velitelství.
+4966	O ZDRAVOTNÍCÍCH
+4967	Zdravotníci dostávají body za oživování spoluhráčů.
+4968	O STŘELCÍCH
+4969	Střelci mají ničivý granátomet na pušce.
+4970	O ÚTOČNÍCÍCH
+4971	Útočníci mohou klást protipěchotní miny. Braň jimi úzká místa a vlajky.
+4972	O PRŮZKUMNÍCÍCH
+4973	Průzkumníci mohou přivolat dělostřelecké údery.
+4974	O PODPOŘE
+4975	Vojáci podpory mohou spoluhráčům doplňovat munici.
+4976	NEZABÍJEJ SPOLUHRÁČE
+4977	Za zabíjení spoluhráčů hrozí přísné tresty včetně degradace.
+4978	CHYBÍ PODPORA?
+4979	Munici si dobře doplníš sbíráním odhozených zbraní.
+4980	JAK NA BAZUKU
+4981	Bazuka a Panzerschreck jsou nejúčinnější vleže a při míření.
+4982	DOŠLA MUNICE?
+4983	Zblízka doraz nepřítele úderem.
+4984	JAK NA BAR
+4985	Z B.A.R. střílej krátkými dávkami, ať neztratíš přesnost.
+4986	POZOR, KAM STŘÍLÍŠ
+4987	Za zabití spoluhráče přijdeš o hodně bodů.
+4988	JAK SE VYHNOUT ODSTŘELOVAČŮM
+4989	Buď pořád v pohybu, ať tě průzkumník hned tak netrefí.
+4990	UŽ TO LETÍ!
+4991	Když tě zastihne dělostřelba, hledej budovy, které tě kryjí.
+4992	SVEZ SE
+4993	I na sedadle spolujezdce v autě nebo na motorce můžeš používat své zbraně.
+4994	KULOMET NA VĚŽI
+4995	Tanky jsou slabé zezadu, braň se kulometem na věži.
+4996	JAK NA M1 GARAND
+4997	M1 Garand nejde nabít, dokud nevystřílíš celý zásobník.
+4998	JAK NA DÝMOVNICE
+4999	Při útoku na strategické body použij dýmovnice, ať tě nepřátelé hůř vidí.
+5000	VYUŽIJ PROSTŘEDÍ
+5001	Hledej místa pro MG34 na pytlích s pískem, nízkých zídkách a v otevřených oknech.
+5002	Všechny zbraně jsou přesnější, když míříš přes mířidla.
+5003	Vozidla mohou protipěchotní miny odpálit jen s malým poškozením.
+5004	GRANÁTY
+5005	Ve hře jsou tři druhy granátů: tříštivé, lepivé a dýmovnice. Který máš, zjistíš ve své výstroji.
+5006	VÝBĚR VÝSTROJE
+5007	Každá třída má vlastní výstroj. Vyber si tu, která sedí tvému stylu hry.
+5008	ZNAČKY NA BOJIŠTI
+5009	Hodnostní znaky nad hráči ukazují jejich hodnost a označují spoluhráče.
+5010	AUTOMATICKÉ LÉČENÍ
+5011	Zdraví se časem obnovuje. Když tě zraní, najdi si bezpečné místo.
+5012	POVÝŠENÍ
+5013	Body k povýšení získáš za vlajky a úkoly, schopnosti třídy a zabíjení soupeřů.
+5014	ODPOČET GRANÁTU
+5015	Většinu granátů můžeš před hodem podržet. Načasuj hod tak, aby způsobil co největší škody.
+5016	POSLOUCHEJ!
+5017	Měj uši nastražené, jestli neuslyšíš odskakující granát.
+5018	Místo aktuálního úkolu ukazuje zlatá hvězda na kompasu.
+5019	LEPIVÉ GRANÁTY
+5020	Lepivé granáty se přichytí na jakýkoli povrch včetně vozidel a lidí.
+5021	OŽIVENÍ
+5022	Když tě oživí zdravotník, získáš zpět všechno zdraví.
+5023	ZVLÁŠTNÍ SCHOPNOSTI
+5024	Sleduj ikonu schopnosti třídy, ať víš, kdy je připravená.
+5025	VYLEZENÍ NA TANK
+5026	Máš-li granát, můžeš na pomalu jedoucí nepřátelský tank vylézt a zničit ho.
+5027	ROZHLÉDNI SE
+5028	Na mapách s vozidly buď na otevřeném prostranství opatrný, ať tě nepřejedou.
+5029	DRŽ KŘÍŽ U SEBE!
+5030	Čím užší zaměřovací kříž, tím přesnější střelba.
+5031	SPRINT
+5032	Sprintem na chvíli zrychlíš, ale hlídej si ukazatel výdrže.
+5033	ZÁZNAM SMRTI
+5034	Sleduj záznam smrti a zjisti, odkud přišla smrtelná rána.
+5035	JAK POZNAT SPOLUHRÁČE
+5036	Spoluhráče snadno poznáš podle hodnostních znaků nad hlavou.
+5037	PISTOLE
+5038	Osa má pistoli typu P.38. Spojenci mají u pasu Colt .45.
+5039	Během hry zjistíš skóre týmů v tabulce.
+5040	NEBEZPEČNÁ ZÓNA
+5041	Vidíš-li ikonu granátu, jsi v dosahu výbuchu! Pryč odtamtud!
+5042	POHYB PŘI MÍŘENÍ
+5043	Při míření se pohybuješ pomaleji a nemůžeš sprintovat.
+5044	ZTRATIL SES?
+5045	Pokud se oddělíš od družstva, najdi ho podle zelených značek na kompasu.
+5046	PLNÝ ZÁSOBNÍK
+5047	Máš-li plno munice, další balíčky sebrat nemůžeš.
+5048	POČET NÁBOJŮ
+5049	MG34 a kulomet ráže .30 mají největší zásobníky, ale za pohybu jsou velmi nepřesné.
+5050	TIP PRO ODSTŘELOVAČE
+5051	Vestoje pohyb víc zhoršuje přesnost. Nejpřesnější budeš vleže a se zadrženým dechem.
+5052	KLADENÍ MIN
+5053	Protipěchotní miny klaď v úzkých místech, tam mají největší účinek.
+5054	ŽÁDNÉ ČÍHÁNÍ U ZROZENÍ
+5055	Vojáci jsou po zrození chvíli nezranitelní, aby na ně nikdo nečíhal.
+5056	JEN POMALU
+5057	Když se přes miny jiných hráčů plazíš vleže, nezraní tě.
+5058	SPODEM
+5059	Hlídají-li průzkumníci všechny hlavní cesty, hledej cestu pod zemí.
+5060	VRCHEM
+5061	Z vyšších míst na bojišti mají průzkumníci lepší přehled o dění.
+5062	MINY SPOLUHRÁČŮ
+5063	Protipěchotní miny spoluhráčů jsou na bojišti označené, aby ses jim snadno vyhnul.
+5064	NASTAVENÍ OVLADAČE
+5065	Na výběr jsou čtyři konfigurace ovladače. Zvol tu, která sedí tvému stylu hry.
+5066	PROTITANKOVÁ PODPORA
+5067	Protitanková podpora umí doplnit munici spoluhráčům a zastavit vozidla.
+5068	PODVOZEK
+5069	Miř na podvozek tanku, je to nejslabší část pancíře.
+5070	NABĚHNI NA NĚ!
+5071	Naběhnout na hráče se může vyplatit. Rozhodíš mu mušku a dorazíš ho zblízka.
+5072	PRÁSK! DO HLAVY
+5073	Miř nepřátelům na hlavu. Zásah do hlavy je složí rychleji než do nohou nebo těla.
+5074	Protipěchotními minami můžeš bránit strategická místa. Lze je ale klást jen do hlíny, trávy a jiných měkkých povrchů.
+5075	HLASUJ
+5076	Je-li zapnuté hlasování, můžeš při vyhodnocení boje hlasovat pro oblíbenou mapu.
+5077	SKOK ZE SPRINTU
+5078	Před skokem sprintuj a překonáš vzdálenosti, které jinak nepřeskočíš.
+5079	VAROVÁNÍ PŘED DĚLOSTŘELBOU
+5080	Malý terč na kompasu ukazuje, kam průzkumník tvého týmu přivolal dělostřelbu.
+5081	NEPŘÍTEL NA DOHLED!
+5082	Když nepřítel vystřelí, objeví se jeho poloha na kompasu jako malá červená ikona.
+5083	Všichni Spojenci mají jako záložní zbraň Colt .45. Dorážej jím nepřátele nebo ho použij, když dochází munice.
+5085	MK II A-1 je standardní granát Spojenců. Použij ho na vojáky Osy schované v úkrytu.
+5086	Stielhandgranate, granát s násadou, je standardní granát Osy. Použij ho na Spojence schované v úkrytu.
+5087	DŽÍP PRO VÍC LIDÍ
+5088	Když řídíš džíp, vezmi s sebou kamaráda nebo dva. Kromě řidiče se do něj vejde střelec a spolujezdec.
+5090	Kar98 nosí střelci Osy. Nejlepší je na střední a velkou vzdálenost.
+5091	Lehcí útočníci mají samopaly, lepivé granáty a protipěchotní miny. Jsou rychlejší než všichni ostatní vojáci.
+5092	Skákání při sprintu rychle vyčerpá ukazatel výdrže.
+5093	KAR98 S OPTIKOU
+5094	Kar98 s optikou nosí průzkumníci Osy. Nejlepší je na opravdu velkou vzdálenost.
+5095	M1 Garand nosí spojenečtí střelci. Je samonabíjecí, takže střílí rychle, a nejlepší je na střední až velkou vzdálenost.
+5096	MOTORKY
+5097	Rychlosti motorky se nic nevyrovná. Naskoč a uháněj k cíli, nebo nech nepřátele daleko za sebou.
+5098	MP40 nosí lehcí útočníci Osy. Nejlepší je zblízka a díky malé váze se s ním rychle pohybuješ.
+5099	Těžcí útočníci Osy nosí MP44. Používej ho na krátkou nebo střední vzdálenost.
+5100	Všichni vojáci Osy mají u pasu P38. Dorážej s ní těžce zraněné nepřátele nebo ji použij, když dochází munice.
+5101	Tuto zbraň nosí protitanková podpora Osy. Na vozidla je velmi účinná, na pěchotu ne.
+5102	PUŠKA SPRINGFIELD
+5103	Spojenečtí průzkumníci nosí odstřelovací pušku Springfield s optikou. Najdi skryté místo s výhledem a střílej na dálku přes optiku.
+5104	TANKY
+5105	Tito pomalí obři mají kanon ráže 75 mm a spřažený kulomet ráže .50.
+5106	Spojenečtí lehcí útočníci nosí samopal Thompson. Nejlepší je v boji zblízka.
+5107	BROKOVNICE
+5108	Brokovnici používej zblízka. Na větší vzdálenost je velmi nepřesná.
+5109	Vyhlížej džípy, motorky a tanky. Jejich palebná síla a rychlost mohou rozhodnout bitvu.
+5110	Každá výstroj má silné a slabé stránky. Prohlédni si výzbroj a hodnocení zbraní a vyber si tu, která ti sedí nejvíc.
+5111	POZOR, VOJÁKU
+5112	Dobře poslouchej zvuky kolem sebe. Hodně ti prozradí o tom, co se v bitvě děje.
+5113	SVÍTÍCÍ STŘELY
+5114	Sleduj svítící střely ve vzduchu. Mohou prozradit skrytého průzkumníka nebo kulometčíka.
+5115	NEPŘEHŘÍVEJ
+5116	Když se kulomet začne přehřívat, přestaň střílet nebo zpomal, ať vychladne.
+5117	VOLBA JE NA TOBĚ
+5118	V menu výstroje si vyzkoušej různé výstroje a najdi tu, která ti sedí nejvíc.
+5119	ZDRAVOTNÍK!
+5120	Zdravotník může kriticky zraněné spoluhráče plně oživit. Hledej vojáky s ikonou bílého kříže nad hlavou.
+5128	Síťové připojení bylo přerušeno.
+5129	Chyba nastavení proxy.
+5130	Časový limit připojení vypršel. Zkus se připojit později.
+5132	Chyba v odpovědi serveru DNS. Zkontroluj konfiguraci sítě.
+5133	Server DNS neodpověděl. Zkontroluj konfiguraci sítě.
+5134	Došlo k chybě DNS. Zkontroluj konfiguraci sítě.
+5135	Došlo k chybě připojení.
+5136	Jiná chyba
+5145	Došlo k chybě ověření.
+5147	Chyba sítě (%d)

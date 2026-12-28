@@ -1,0 +1,26 @@
+3177	Stiskni
+3178	Podrž
+3179	Stiskni
+3180	Podrž
+3185	Stiskni ~r2
+3186	Stiskni ~l2
+3189	Stiskni ~circle
+3190	Stiskni ~menu_back
+3191	Stiskni ~r1
+3192	Stiskni ~l1
+3193	Stiskni ~r2
+3194	Stiskni ~l2
+3195	Stiskni ~start
+3196	Stiskni ~select
+3197	Stiskni ~forward
+3198	Stiskni ~back
+3199	Stiskni ~left
+3200	Stiskni ~right
+3201	Stiskni ~square
+3202	Stiskni ~triangle
+3181	tlačítko L3
+3182	tlačítko R3
+3183	Stiskni tlačítko L3
+3184	Stiskni tlačítko R3
+3187	Podrž levou páčku
+3188	Podrž pravou páčku

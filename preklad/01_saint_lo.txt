@@ -1,0 +1,328 @@
+0	[USE_RIGHT_STICK] pro hledání cílů.
+1	NEJKRVAVĚJŠÍ BITVA VÁLKY
+2	SAINT-LÔ, FRANCIE
+3	19. července 1944
+4	[HOLD_BINOCS] pro přepnutí na dalekohled.
+5	18:00
+6	[VERB_AIM] pro vyhledání cílů dalekohledem.
+7	[VERB_USE] pro označení cíle.
+8	Dojdi k pušce M1 Garand.
+9	[USE_RIGHT_STICK] pro rozhlížení.
+10	[VERB_AIM] pro míření přes mířidla.
+11	[VERB_ATTACK] pro střelbu.
+12	[VERB_GRENADE] pro hod granátem.
+13	Granát můžeš před hodem "odjistit" podržením a puštěním [GRENADE].
+14	[VERB_MELEE] pro úder zblízka.
+15	Rychle otoč pravou stranou ovladače směrem k cíli.
+16	[VERB_STANCE_DOWN] pro přikrčení. 
+17	[HOLD_STANCE_DOWN] pro zalehnutí. 
+18	[VERB_STANCE_UP] pro skok.
+19	Zacvič si střelbu na helmy na střelnici.
+20	Dostaň se na frontovou linii.
+21	Obsaď kostel.
+22	Pokračuj v útoku.
+23	Vyčisti budovu.
+24	Vylez na záď prvního tanku.
+25	Dalekohledem naváděj palbu tanku na cíle.
+26	Dostaň se ke kavárně.
+27	Obejdi nepřátelskou pozici z boku.
+28	Znič nepřátelské velitelské stanoviště.
+29	Udrž pozici do příchodu posil.
+30	Dojdi k vojínu Huxleymu.
+31	Postup do Saint-Lô.
+32	5|Vojíne, vy byste netrefil vrata od stodoly,|ani kdybyste stál uvnitř!
+33	Tak se předveď, Huxley.
+34	5|Nebo ještě líp, co tady ten? Pojď, kámo, hrajou všichni,|vyhrávají všichni.
+35	Hej! Kámo! Jsi vzhůru?
+36	S tebou mluvím, vojíne.
+37	Hej! Hluchoune! Tady!
+38	Haló? Je někdo doma?
+39	Tady jsem, kámo.
+40	Hej, kámo, probuď se.
+41	Dobrá práce, vojíne!
+42	Koukej na to! Je lepší než ty, Mandelbaume.
+43	Pozor, hoši! Máme tu ostrostřelce.
+44	Tak tomu říkám mistrovská střelba.
+45	Tak moment, chlapi. Dejte mu taky šanci.
+46	Takhle vás učili střílet ve výcviku?
+47	Možná bys měl zkusit mířit.
+48	Skopčáci se asi nemají čeho bát.
+49	No tak. Snad se nebojíš?
+50	Jsou tam jenom helmy.
+51	Prostě zamiř a zmáčkni spoušť.
+52	Do toho, horší než Mandelbaum být nemůžeš.
+53	Tomu říkám cvičná střelba. Měl by sis to zkusit.
+54	No, tos jim teda ukázal.
+55	11|Helmy nosí i náckové. Co kdybychom je šli najít?|Seberte zbraně a munici a na náklaďák! Pohyb!
+56	6|Nicholsi, vem si z bedny v zásobovacím stanu Thompson.|Tam, kam jdeme, ho budeš potřebovat.
+57	6|Možná budeš muset bednu rozrazit puškou. Zásobovací|seržant rád všechno zatlouká hřebíky.
+58	6|Když nepůjde otevřít, prašti do ní puškou. Jako když jsi|ve výcviku mlátil slaměné panáky.
+59	Tak jo, všichni na náklaďák... Jedeme! 
+60	Hej, Nicholsi! Vlez už na ten náklaďák!
+61	Na co čekáš? Na náklaďák!
+62	Kámo! Na náklaďák! Hned!
+63	Hej! Na náklaďák!
+64	6|Jsem McCullin. Dvě pravidla. První: Mrtví jste mi k ničemu. Druhé...|No, co na tom sejde? Stejně nejspíš všichni umřete.
+65	No, to bylo vážně povzbudivé.
+66	8|Chceš povzbudit, Huxley? Přečti si básničku. Seržant je desetkrát lepší voják, než kdy budeš ty. Tak poslouchejte. Dneska máme tajnou misi: sehnat kafe a koblihy. Potíž je, že Němci všechno kafe vypili a koblihy snědli.
+67	5|Nebo bychom mohli zůstat na základně a jíst|ty dobré francouzské rohlíky.
+68	6|Budeme pozemní podporou pro úderný svaz C. Přijdeme|ze západního křídla. A pamatujte na pravidlo číslo jedna.
+69	Páni, ten smrad miluju. Voní to jako doma.
+70	Ty bydlíš v márnici, Huxley?
+71	Němci jsou až tady? Myslel jsem, že tohle území je naše.
+72	Takhle to tu vypadá už týdny.
+73	Kašlu na to.
+74	Zvládneš to, Buellere!
+75	Hej! Počkejte!
+76	Hni sebou, vojíne!
+77	Už jen kousek, Buellere! Dělej!
+78	Řekněte mu, ať zpomalí!
+79	No tak, to dáš...
+80	No tak, chlapi, to není vtipný...
+81	Drž se...
+82	Vstávat! Musíme se připojit k seržantovi.
+83	Od jaké jste jednotky, vojíne?
+84	Vojín první třídy Guzzo, třetí družstvo. Náš velitel padl|v Martinville.
+85	Dobře. Jdete s námi. Zdravotník!
+86	Zůstanu se Santorezem.
+87	Ne. Teď patříte k nám.
+88	Seržante...
+89	Konec debaty, vojíne.
+90	Dixone! Vezmi Huxleyho a kryjte naše tanky.
+91	Zbytek, a to včetně vás, jde se mnou. Ze zákopu! Kupředu!
+92	Jdeme, vojíne.
+93	Nicholsi! Potřebuju na ten bunkr kouř!
+94	Sakra, Nicholsi! Hoď tam dýmovnici!
+95	Nicholsi! Zakouři tu dvaačtyřicítku!
+96	Kristepane, Nicholsi, dávej trochu pozor!
+97	Za těmi náhrobky!
+98	Mauzoleum!
+99	Zakouři tu hrobku!
+100	Pozor! Za tou hrobkou!
+101	Ta hrobka! Pozor!
+102	Pozor na ty náhrobky!
+103	Podívejte se za tu hrobku!
+104	Za tím mauzoleem!
+105	Musíme pryč z téhle cesty!
+106	6|To vím taky, krucinál! Vyčistěte kostel! S úderným svazem|se sejdeme na druhé straně!
+107	V prvním patře jsou skopčáci!
+108	Nicholsi! Vyčisti ten dům!
+109	Nicholsi! Prohledej ten dům!
+110	Nicholsi! Obsaď ten dům!
+111	Nicholsi! Jdeš první. Obsaď ten dům.
+112	Nebojovat, Američane! Nebojovat!
+113	Není zač.
+114	Ty hnusnej německej parchante!
+115	Dobrá práce.
+116	Proč tam ten tank jenom tak stojí?
+117	Jestli má rozum, tak se kryje.
+118	Proč ten tank sakra nestřílí?
+119	Guzzo. Běž k tomu tanku. Řekni jim, že jim budeš hlásit cíle.
+120	Proč já?
+121	6|Jsi přece radista, ne? To není prosba, Guzzo. Nicholsi.|Vyhledávej pro Guzza cíle.
+122	Vás jsem se taky neprosil, vojíne.
+123	Běž tam, Nicholsi.
+124	Pohyb, Nicholsi!
+125	5|Ty vybírej cíle, já budu osádce hlásit polohu, jo?
+126	5|Celá ulice je plná skopčáků. Já je hlásím, vy je zabíjíte!|Jasné?
+127	5|Německý kulomet, 75 metrů, horní patro, dvoupatrový dům vpravo.
+128	5|MG42, 60 metrů, pravá rohová budova, přízemí.
+129	5|Levá rohová budova, 70 metrů, německé družstvo, první patro.
+130	7|Křižovatka vypadá čistě, postupte a my budeme dávat pozor.
+131	5|A sakra! Vlevo je panzer, 40 metrů.
+132	5|Panzerschreck, 80 metrů, velká budova vpravo, druhé patro.
+133	Vepředu jsou další, postupte!
+134	5|Další panzerschreck! 75 metrů, budova vlevo, druhé patro.
+135	Myslím, že je máme všechny. Vyrážíme!
+136	Dál do nich palte!
+137	Ještě jednu ránu na ten cíl!
+138	Pořád se hýbou, ještě jednou!
+139	Nepřestávejte střílet!
+140	Ještě jednou do něj!
+141	Palte dál!
+142	Musíte to trefit znovu!
+143	Cíl není zničen!
+144	Pořád střílejí! Ještě jim naložte!
+145	Ještě jeden výstřel na ten cíl!
+146	Cíl zničen!
+147	Máte je!
+148	Krásná rána! Ti už nevstanou!
+149	Dobrá střelba!
+150	To stačilo!
+151	Jeden německý kulomet je v pánu!
+152	Zbláznil ses? Nebudu plýtvat municí!
+153	4|Na tohle střelu neplýtvám! Vyber pořádný cíl!
+154	4|Mysli vážně a najdi skutečný cíl.
+155	4|Jsi slepý, nebo co? To není cíl.
+156	Palte tamhle, hned!
+157	Na co čekáš? Hledej cíle!
+158	Dáváš pozor? Najdi mi něco na střílení!
+159	Vzbuď se! Hledej cíle!
+160	Hele! Tamhle jsou naši!
+161	To je úderný svaz!
+162	Vítejte na večírku, chlapi!
+163	Úderný svaz C vyráží!
+164	Tam! Běžte do té kavárny!
+165	Pár minut a celé nám to tu spadne na hlavu.
+166	To je náhoda, že vás tu vidím, seržante.
+167	Venku je hotové peklo. Měli jste velké potíže?
+168	Ne, ale skopčáci zatraceně jo.
+169	Za dvě minuty z toho tu budou trosky. Nemůžeme tu zůstat.
+170	Moment, krucinál! Kde jsou všichni? Hlaste se.
+171	Na to kašlu. Musíme ustoupit.
+172	To stačí. Já ustupuju.
+173	Franku!
+174	Franku, polož tu zbraň. Pojďme se všichni uklidnit.
+175	Nejsi takový blázen, abys mě zastřelil.
+176	Hele, co mám. Francouzská slánka.
+177	6|Za dezerci je trest smrti, Guzzo. Zastřelit tě nebude bláznovství,|bude to to nejrozumnější, co jsem kdy udělal.
+178	Franku! No tak!
+179	Hej, chlapi, je tu tunel!
+180	Vypadá to, že máme cestu ven.
+181	Tak jo, mizíme! Pohyb! Tohle dořešíme později.
+182	Nicholsi, jdeme.
+183	Ta kavárna se mi líbila víc.
+184	7|To věřím, venkovane. Ale nechci tu být dýl, než musím.|Jdeme dál, snad je na druhém konci cesta ven.
+185	8|Situace je taková: Máme tři směry postupu, rovnou po cestě, tímhle zákopem, nebo skrz tu budovu. Rozdělíme se. Nicholsi, jdeš první.
+186	Běžte tam a vyčistěte to!
+187	Najdi cestu dovnitř, Nicholsi!
+188	Prostě si nějakej zatracenej vchod vyber!
+189	Na co čekáte? Obsaďte to velitelské stanoviště!
+190	4|Dobrá práce, hoši. Zkontrolujte munici. Kdo má cigára, ať kouří. 
+191	Dobrá práce, hoši. Zkontrolujte munici. Doplňte si polní lahve.
+192	PROTIÚTOK!!
+193	To je ono!
+194	To jo!
+195	Ti skopčáčtí zbabělci berou roha! Guzzo, spoj se s divizí.|Dobyli jsme Saint-Lô.
+196	Seber pušku M1 Garand.
+197	Seber granáty u vojína Huxleyho.
+198	Hoď granát dveřmi do stodoly.
+199	Vezmi si ze zásobovací bedny samopal Thompson.
+200	Úderem zblízka vyraz víko bedny.
+201	Vyměň zbraň.
+202	Nastup do náklaďáku.
+203	Zlatá hvězda na kompasu ukazuje k aktuálnímu cíli.
+205	[VERB_WEAPON_SWAP] pro výměnu zbraně.
+206	[VERB_STANCE_UP] pro postavení.
+207	Dokonči výcvik.
+208	Podržením tlačítka SELECT zobrazíš své úkoly.
+209	Podržením tlačítka SELECT zobrazíš své úkoly.
+210	[HOLD_SELECT] pro zobrazení úkolů.
+211	[USE_LEFT_STICK] pro pohyb. \n [USE_RIGHT_STICK] pro rozhlížení.
+212	Pravou a levou páčkou se pohybuj a rozhlížej.
+213	Pravou a levou páčkou se pohybuj a rozhlížej.
+214	[HOLD_USE] pro nastoupení do náklaďáku
+215	[HOLD_USE] pro vylezení na tank
+216	Seber granát u vojína Huxleyho.
+217	Hoď granát okny do stodoly.
+218	[HOLD_ACTIVATE] pro sebrání pušky M1 Garand
+219	Co nejrychleji střídavě mačkej ~r1 a ~l1
+220	Co nejrychleji střídavě mačkej ~r1 a ~l1
+221	Rychle otáčej levou a pravou stranou ovladače směrem k nepříteli.
+222	Stiskni [BATTLE_ACTION_BUTTON] pro útok
+223	Stiskni [BATTLE_ACTION_BUTTON] pro dokončení
+224	09.4|11.0|Vedle!!
+225	15.4|19.2|Mandelbaume, tak mizernou střelbu jsem ještě neviděl.
+226	19.0|22.0|Tak se předveď, Huxley.
+227	23.0|31.0|Hej, ty! Jak se jmenuješ, Nichols, že jo? Pojď si pro zbraň.|Vsadím pět dolarů, že netrefíš čtyři v řadě.
+228	14.00|27.00|Jsem McCullin. Dvě pravidla. První: Mrtví jste mi k ničemu. Druhé...|No, co na tom sejde? Stejně nejspíš všichni umřete...
+229	28.40|30.60|No, to bylo vážně povzbudivé.
+230	30.70|38.70|Chceš povzbudit, Huxley? Přečti si básničku. Seržant je desetkrát lepší|voják, než kdy budeš ty. Tak poslouchejte. Dneska máme tajnou misi:
+231	38.70|46.90|sehnat kafe a koblihy. Potíž je, že Němci všechno kafe vypili|a všechny koblihy snědli.
+232	47.40|49.80|Takže jim teď musíme jít nakopat zadky.
+233	50.20|54.40|Nebo bychom mohli zůstat na základně a jíst|ty dobré francouzské rohlíky.
+234	55.00|63.20|Budeme pozemní podporou pro úderný svaz C. Přijdeme ze západního křídla.|A pamatujte na pravidlo číslo jedna.
+235	68.80|74.00|Páni, ten smrad miluju. Voní to tu úplně jako doma.
+237	79.20|82.90|Němci jsou až tady? Myslel jsem, že tohle území je naše.
+238	83.30|84.80|Takhle to tu vypadá už týdny.
+239	85.60|87.50|Hej, počkejte!!!
+240	88.80|90.20|Zvládneš to, Buellere!
+241	90.40|91.40|Hni sebou, vojíne!
+242	91.40|93.80|Už jen kousek, Buellere! Dělej!
+243	94.80|96.30|No tak, to dáš...
+244	95.90|97.80|No tak, chlapi, to není vtipný...
+245	05.10|06.50|Od jaké jste jednotky, vojíne?
+246	06.80|12.30|Guzzo, vojín první třídy, třetí družstvo. Náš velitel padl|v Martinville.
+247	15.50|18.40|Dobře. Jdete s námi. Zdravotník!
+248	20.10|21.60|Zůstanu se Santorezem.
+249	21.50|22.80|Ne. Teď patříte k nám.
+250	23.00|23.70|Seržante...
+251	23.20|24.80|Konec debaty, vojíne.
+252	24.90|27.80|Dixone! Vezmi Huxleyho a kryjte naše tanky.
+253	28.60|33.00|Zbytek, a to včetně vás, jde se mnou. Ze zákopu! Kupředu!
+254	07.70|09.40|Ty hnusnej německej parchante!
+255	09.50|10.20|Dobrá práce.
+256	10.80|12.50|Proč tam ten tank jenom tak stojí?
+257	13.00|14.70|Jestli má rozum, tak se kryje.
+258	15.10|18.80|Guzzo. Běž k tomu tanku. Řekni jim, že jim budeš hlásit cíle.
+259	19.60|20.20|Proč já?
+260	20.60|24.10|Jsi přece radista, ne? To není prosba, Guzzo.
+261	27.20|29.40|Nicholsi. Vyhledávej pro Guzza cíle.
+262	10.10|12.70|Pár minut a celé nám to tu spadne na hlavu.
+263	12.80|14.60|To je náhoda, že vás tu vidím, seržante.
+264	14.40|18.00|Venku je hotové peklo. Měli jste velké potíže?
+265	18.20|19.80|Ne, ale skopčáci zatraceně jo.
+266	20.30|24.20|Za dvě minuty z toho tu budou trosky. Nemůžeme tu zůstat.
+267	24.90|29.30|Moment, krucinál! Kde jsou všichni? Hlaste se.
+268	30.10|32.00|Na to kašlu. Musíme ustoupit.
+269	34.00|35.50|To stačí. Já ustupuju.
+270	36.70|37.00|Franku!
+271	38.00|42.10|Franku, polož tu zbraň. Pojďme se všichni uklidnit.
+272	43.30|45.40|Nejsi takový blázen, abys mě zastřelil.
+273	45.00|50.70|Za dezerci je trest smrti, Guzzo. Zastřelit tě nebude bláznovství,|bude to to nejrozumnější, co jsem kdy udělal.
+274	53.00|54.10|Franku! No tak!
+275	56.30|59.00|Hej, chlapi, je tu tunel!
+276	60.70|61.90|Vypadá to, že máme cestu ven.
+277	63.70|68.30|Tak jo, mizíme! Pohyb! Tohle dořešíme později.
+278	68.30|69.70|Nicholsi, jdeme.
+279	02.00|06.80|Dobrá práce, hoši. Zkontrolujte munici. Kdo má cigára, ať...
+280	08.60|09.70|PROTIÚTOK!
+281	5|Mandelbaume, tak mizernou střelbu jsem ještě neviděl. Na druhou|stranu, jsem o pět dolarů bohatší!
+282	5|Hej, ty! Jak se jmenuješ, Nichols, že jo? Pojď si pro zbraň!|Vsadím pět dolarů, že netrefíš čtyři v řadě!
+283	Co je s tím chlápkem?
+284	Mandelbaume, běž Nicholse praštit po hlavě.
+285	5|Myslíš, že je hluchý? Možná je hluchý, co já vím.
+286	5|A je to. Čtyři helmy v řadě, vyhráváš pět dolarů.
+287	5|Tak jsi jednu trefil. Co chceš, povýšení?
+288	Přímo do černého!
+289	6|Hej, Mandelbaume, dlužím ti omluvu. Nejhorší střelec|na celém světě je Nichols.
+290	To nic, kámo, nikdo se ti nesměje.
+291	5|Víš co, ta helma se na poslední chvíli pohnula. Viděls to?
+292	Dobře...
+293	A zase to samé, VZBUĎ SE!
+294	5|Proboha, hlavně mě nedávejte do roty s tímhle chlapem.
+295	5|Pane Bože, zachraň mě před tímhle bláznem, co pořád|čumí do prázdna.
+296	4|Hele, musíš mířit podél hlavně. Takhle to dělají|opravdoví profíci.
+297	Nicholsi, bez mířidel netrefíš vůbec nic.
+298	Opři si ji o rameno a miř přímo podél hlavně.
+299	Jo, máš to, Nicholsi. Ty ses s puškou v ruce narodil.
+300	5|Hej, moment! Copak to tu máme? Páni, granáty!
+301	Viděls to? Hej, Nicholsi, dívej se na mě... Pár jich|dostanu. Paráda! Jsou tu i dýmovnice! 
+302	Zkus jeden hodit támhle do té staré stodoly.
+303	Hej, kam si myslíš, že jdeš?
+304	Dix mi řekl, ať tě zaučím. Vrať se!
+305	Už se zase někam toulá.
+306	Fajn, jen si jdi. Tak ti neprozradím své tajemství.
+307	Desátníku! Nichols nechce stát na místě!
+308	Máš hodit granát, ne pojistku.
+309	5|Miř na tu velkou hranatou věc tam nahoře. Má stejný tvar|jako tvoje hlava.
+310	Chceš zkusit granát trochu podržet?
+311	Pusť to, ty blázne!
+312	Skvělý hod, kámo! Ty musíš být nadhazovač. Já jsem chytač.
+313	Máš dobrou ruku, Nicholsi.
+314	Páni, ty bys trefil minci na patnáct metrů i poslepu!
+315	7|Tak, to byl tříštivý granát. Tady máš dýmovnici. Když tě přišpendlí MG42, hoď před ni jednu, jasný? Přes dým nikdo nic nevidí.
+316	7|Tak do toho, Nicholsi, ukaž, jak umíš hodit dýmovnici.
+317	Páni, ty jsi hloupější než můj brácha.
+318	Sakra, Dixon se dívá přímo na nás. Tak jo, Nicholsi!|Na skopčáky jsi připravený. Hej, Dixi! Tenhle je rozený talent.
+319	Převrátit svislé ovládání pohledu?
+320	Chceš použít toto nastavení?
+321	Připoj se ke svému družstvu.
+322	[VERB_SMOKEGRENADE] pro hod dýmovnicí.
+323	Dýmovnici můžeš před hodem "odjistit" podržením a puštěním [SMOKEGRENADE].
+324	Seber dýmovnice u vojína Huxleyho.
+325	Hoď dýmovnici na střelnici.
+326	Seber dýmovnici u vojína Huxleyho.
+327	Když budeš granát držet příliš dlouho, zraní tě, nebo i zabije.
+328	Paráda, Nicholsi!
+329	0.5|7.0|To je ono! Ti skopčáčtí zbabělci berou roha!|Guzzo... spoj se s divizí. Dobyli jsme Saint-Lô.

@@ -1,0 +1,233 @@
+725	Mayenne, Francie
+726	5. srpna 1944
+727	20:30
+728	[HOLD_ACTIVATE] pro nastoupení do člunu.
+729	Dostaň se na západní břeh řeky Mayenne.
+730	Dostaň se přes řeku Mayenne.
+731	Najdi člun k překonání řeky.
+732	Nastup do člunu.
+733	Pomoz družstvu přeplout s člunem řeku.
+734	Kryj připlutí člunu k molu.
+735	Zlikviduj kulomety MG42 v domech. (0/2)
+736	Zlikviduj kulomety MG42 v domech. (1/2)
+737	Zlikviduj kulomety MG42 v domech.
+738	Zajisti východní část města.
+739	Zajisti ulici ve městě.
+740	Zneškodni obsluhy Nebelwerferů. (0/2)
+741	Zneškodni obsluhy Nebelwerferů. (1/2)
+742	Zneškodni obsluhy Nebelwerferů.
+743	Kryj Huxleyho, než se dostane k tanku a zničí ho.
+744	Vyčisti horní patro hotelu.
+745	Sejdi se dole s Huxleym a McCullinem.
+746	Kryj McCullina, než zneškodní bomby.
+747	5|Safra. Vsadím se, že tam mají pěknou kořist, hoši.
+748	Jo, a skopčáky s kvéry. Oči na stopkách.
+749	Vyčistíme ten zámek. Odshora dolů.
+750	5|Dobře, Nicholsi. Prohledej patro, my kryjeme východ.
+751	Dobré místo pro odstřelovače, Nicholsi!
+752	Dobré palebné postavení, Nicholsi!
+753	Dobrá rána!
+754	Pěkná rána, Nicholsi!
+755	Pěkná rána!
+756	Dobrá práce, vojíne!
+757	Mám ho!
+758	Skopčák je dole!
+759	Přesná muška!
+760	Krása!
+761	Hej, Dixi, můžeme se stavit na skleničku?
+762	Nemá někdo žízeň?
+763	Asi si budu muset jednu flašku vzít.
+764	Myslíte, že bude Frantíkům jedna flaška chybět?
+765	Co bude, až budeme nahoře?
+766	Další střílení, vojíne.
+767	5|Ale nevíme, co nás tam nahoře čeká. Dixi, řekni mu,|že nás můžou přepadnout.
+768	5|Dixi, řekni mu, že až budu chtít slyšet kecy, zmáčknu mu hlavu.
+769	Léčka!
+770	Já to říkal!
+771	Drž hubu, Guzzo!
+772	5|Tady je řeka. Huxley, ty umíš krást.|Najdi nám člun.
+773	Co tenhle, Dixi? Je celkem hezkej.
+774	Na člun s dírou jo. Hledej dál.
+775	Není to Queen Mary, ale poslouží.
+776	Opatrně, hoši, opatrně.
+777	Jdeme, Nicholsi.
+778	Nicholsi. Řekl jsem "všichni".
+779	Nebudeme na tebe čekat, Nicholsi.
+780	Nicholsi, nastup do člunu. To je rozkaz.
+781	Veslujte rychleji!
+782	Dělejte. Rychleji.
+783	Přidejte. Rychleji.
+784	No tak! Opřete se do toho!
+785	Trochu zpomalte.
+786	Teď pomaleji.
+787	Povolte. Pomalu.
+788	Opatrně, chlapi.
+789	Ztrácíme rychlost.
+790	Veslujte do rytmu!
+791	Veslujte spolu!
+792	Držte rytmus!
+793	Molo... Molo... Přistát! Přistát!
+794	Veslujte dál!
+795	Jen tak dál!
+796	Nepřestávejte!
+797	Pokračujte!
+798	Už jsme skoro u mola.
+799	Už jen kousek. Dělejte.
+800	Přirazte!
+801	No tak, chlapi. Záběr. Záběr. Záběr.
+802	Podle mě. Záběr. Záběr. Záběr.
+803	Dokážete to, chlapi! To je ono!
+804	No tak, chlapi. Veslujte!
+805	Společně!
+806	No tak!
+807	Dokážete to!
+808	Zasáhli nás!
+809	Potápíme se!
+810	Jdeme ke dnu!
+811	Máme tu problém!
+812	Nicholsi! Pusť vesla a opětuj palbu! Vyřiď ty|skopčáky na břehu!
+813	Dixone, musíme něco udělat. Něco... Tohle je zlé... Musíme... Zničte ty dvaačtyřicítky! Běžte! Nicholsi! Hoď dýmovnici a zlikviduj ty kulomety! Vezmi si dva chlapy!
+814	Dobrá práce, Nixone.
+815	Nicholsi! Běž! Pohyb!
+816	Seržante, to je Nichols.
+817	Odkliďte ty krámy!
+818	Huxley, odkliď ty věci z cesty!
+819	Guzzo, vymlať ta okna!
+820	Huxley, uvolni ty dveře!
+821	Nebelwerfery! Zničte je.
+822	Zničte ten raketomet.
+823	Ječící mimi. Zničte je.
+824	Máme ty Nebelwerfery zničit, seržante?
+825	7|Pane! Křižovatku mají pod palbou. Nedá se projít, ale viděl jsem|kavárnu a řeznictví. Odtud bychom je mohli obejít.
+826	7|Situace je taková: Ta dvaačtyřicítka drží pod palbou celé náměstí.|Musíme ji obejít. Seržante! Kavárnou, nebo řeznictvím?
+827	5|Seržante? Seržante. Sakra. Nicholsi, jdeš první. Nenech se nachytat na otevřeném prostranství.
+828	Dobrá práce, Nicholsi.
+829	Výborně, Nicholsi.
+830	Pěkná práce, Nicholsi.
+831	Pěkně, Nicholsi.
+832	Prohlédněte sklep.
+833	Přes sklep. Běžte!
+834	Musí tu být sklep. Běžte!
+835	Ven přes sklep. Pohyb!
+836	Vydržte, jsme blízko.
+837	Dobře. Jdeme na ně.
+838	Už to nebude dlouho. Pohyb.
+839	Už jsme skoro u mostu.
+840	Huxley! Dej na ten tank nálož! Nicholsi, kryj ho!
+841	Podpořte Huxleyho!
+842	Kryjte Huxleyho!
+843	Kryj Huxleyho! To je rozkaz, vojíne!
+844	Huxley potřebuje krycí palbu!
+845	Kam jdeš, Nicholsi?
+846	Nicholsi! Huxley je na druhé straně!
+847	Přesouvám se!
+848	Měním pozici!
+849	Mizím! Kryjte mě!
+850	Postupuju!
+851	Pár vteřin!
+852	A je to! Kryjte se!
+853	Zmizte odsud!
+854	Bacha, bouchne to!
+855	Dobrá práce, Huxley. Nicholsi.
+856	Na venkovana to nebylo špatné. Ty taky, Nicholsi.
+857	8|Seržante, nechcete krýt halu, než s Guzzem a Nicholsem prohledáme|patro? Seržante? Seržante? Guzzo, Nicholsi. Nahoru. Pohyb.
+858	Dixon a Guzzo tě potřebují nahoře, Nicholsi.
+859	4|Nicholsi! Neslyšels desátníka? Běž nahoru!
+860	Nicholsi! Dixon říkal, že tě chce nahoře.
+861	4|Nicholsi! Co děláš? Desátník tě poslal nahoru.
+862	Dobře. Nástup dole.
+863	Připoj se dole k družstvu.
+864	Teď běž dolů ke zbytku družstva.
+865	Dobře, pojďme najít zbytek družstva dole.
+866	Krucinál, zatracená...
+867	Klid, Huxley. Klid. S takovou nohou se Huxley přes most nedostane. To znamená, že ženista ty bomby nezneškodní, seržante. Seržante?
+868	Huxley. Ty letecké bomby... mají rozpojovací obvod?
+869	Myslím... uh... že ne, seržante.
+870	Takže jsou to jen obyčejné nevybuchlé bomby.
+871	Guzzo. Jdeš se mnou.
+872	Držím tě.
+873	Zapomeň na to. Dixi... Úplně se zbláznil. Je to sebevražda.
+874	6|Možná ne. Seržant býval ženista. Nicholsi. Kryj seržanta.
+875	Rád jsem vás poznal.
+876	Dobře! Jdeme na to! Krycí palbu!
+877	Kryj mě, Nicholsi!
+878	Potlačuj je palbou, Nicholsi!
+879	Kryjte mi zadek, vojíne!
+880	Hlídej mi záda, Nicholsi!
+881	Krycí palbu! Potřebuju krycí palbu!
+882	Musíte zlikvidovat skopčáky, ať můžu dál!
+883	Nemůžu dál, dokud ten most nevyčistíte!
+884	Krycí palbu, sakra!
+885	Sakra, Nicholsi! Rozstřílejí mě tu na kusy!
+886	Nicholsi! Potřebuju krýt palbou, sakra!
+887	Nicholsi! Co to děláš?!
+888	Nicholsi! Pomoz mi, sakra!
+889	Dobrá práce!
+890	Pěkně!
+891	Dobře! Jen tak dál!
+892	Dobrá práce, vojíne!
+893	Přesně takhle! Jen tak dál!
+894	Dobře. Stříhám drát.
+895	Už to skoro je...
+896	Skoro hotovo...
+897	Už to skoro mám...
+898	Mám to!
+899	Tak! Hotovo!
+900	Dokázal jsem to!
+901	Další je hotová!
+902	Kryj mě! Přesouvám se!
+903	Jdu na další.
+904	Jdu dál.
+905	Už jdu. Kryj mě!
+906	Co to děláš? Potřebuju pomoc!
+907	Jen tak tam nestůjte, vojíne!
+908	Vzbuďte se, vojíne!
+909	Mačkej spoušť, vojáku!
+910	Kam jdeš?! Vrať se!
+911	Vraťte se, vojíne!
+912	Pojď zpátky, Nicholsi!
+913	Sakra, Nicholsi! Vrať se!
+914	Ještě jedna!
+915	Zbývá už jen jedna!
+916	Ještě jednu!
+917	Už jen jedna!
+918	Zajisti most v Mayenne.
+919	Zlikviduj odpor Osy na východní straně mostu.
+920	Připoj se v domě ke svému družstvu.
+921	00.40|02.70|Není to Queen Mary, ale poslouží.
+922	10.40|11.10|Hola!
+923	13.70|15.30|Opatrně, hoši, opatrně.
+924	03.40|06.60|Nicholsi! Pusť vesla a opětuj palbu!
+925	07.80|10.00|Vyřiď ty skopčáky na břehu!
+926	10.30|13.40|Nicholsi! Běž! Pohyb!
+927	15.10|15.80|Molo!
+928	15.80|16.70|Přirazte!
+929	17.30|18.30|Přistát!
+930	18.50|19.80|Držte se při zemi!
+931	00.60|06.90|Dixone, mu... musíme něco udělat... něco...
+932	06.90|13.50|Tohle je zlé... Mu... Musíme... Zničte ty dvaačtyřicítky!
+933	13.50|19.50|Běž! Nicholsi! Hoď dýmovnici a zlikviduj ty kulomety!
+934	19.50|21.30|Vezmi si dva chlapy!
+935	05.00|07.50|Pane! Křižovatku mají pod palbou.
+936	07.50|12.70|Nedá se projít, ale viděl jsem kavárnu a řeznictví.|Odtud bychom je mohli obejít.
+937	13.80|18.80|Situace je taková: Ta dvaačtyřicítka drží pod palbou celé náměstí.|Musíme ji obejít.
+938	19.10|22.20|Seržante! Kavárnou, nebo řeznictvím?
+939	23.00|29.90|Seržante? Seržante! Sakra. Nicholsi, jdeš první.|Nenech se nachytat na otevřeném prostranství.
+940	03.0|03.6|Aaa!
+941	04.9|06.6|Klid, Huxley, klid!
+942	07.1|07.8|Držím tě.
+943	09.0|11.7|S takovou nohou se Huxley přes most nedostane.
+944	13.8|16.2|To znamená, že ženista tu bombu nezneškodní, seržante.
+945	17.0|17.4|Seržante!
+946	18.6|23.1|Huxley, ty letecké bomby, mají rozpojovací obvod?
+947	23.0|24.5|Myslím, že ne, seržante!
+948	25.4|27.6|Takže jsou to jen obyčejné nevybuchlé bomby?
+949	27.7|28.0|Jo.
+950	28.2|29.7|Guzzo, jdeš se mnou.
+951	Pokračuj s družstvem v čištění města.
+952	30.0|30.6|Zapomeň na to.
+953	31.2|33.6|Dixi, úplně se zbláznil!!
+954	33.9|34.6|Je to sebevražda!
+955	35.5|38.3|Možná ne, seržant býval ženista.
+956	39.3|40.8|Nicholsi! Kryj seržanta!
+957	41.5|42.8|Rád jsem vás poznal.

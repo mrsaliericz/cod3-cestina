@@ -1,0 +1,651 @@
+2534	Nový text
+2535	Jako divák nemůžeš používat hlasový chat.
+2536	DIVÁK
+2537	Stížnost byla podána
+2538	Stížnost zamítnuta
+2539	Na hostitele serveru si nelze stěžovat
+2540	Zabil tě spoluhráč, hostitel serveru
+2541	Podat stížnost na hráče %s za zabití spoluhráče?
+2542	Stiskni '%s' pro ANO, nebo '%s' pro NE
+2543	HLASOVÁNÍ
+2546	- Stiskni [%s] pro sledování dalšího hráče
+2547	- Stiskni [%s] pro sledování předchozího hráče
+2548	- Stiskni [%s] pro konec sledování
+2549	sleduješ
+2550	Zabil jsi hráče %s
+2551	SPOLUHRÁČ
+2552	neznámý
+2553	Úkoly mise
+2554	Pozastaveno
+2555	se přejmenoval na
+2556	Spojení přerušeno
+2557	Stiskni [%s] pro skok
+2558	Stiskni [%s] pro postavení
+2559	Stiskni [%s] pro přikrčení
+2560	Stiskni [%s] pro zalehnutí
+2561	Hráčů: %s
+2562	Hráčů: %s
+2563	Diváci
+2564	Skóre
+2565	Smrti
+2566	Zabití
+2567	Odezva
+2568	[HOLD_USE] pro výměnu
+2569	za
+2570	Stiskni POUŽÍT [%s] pro sebrání lékárničky
+2571	[HOLD_USE] pro použití MG42
+2572	[HOLD_USE] pro použití děla Flak 88
+2573	[HOLD_USE] pro použití protitankové pušky PTRS-41
+2574	[HOLD_USE]  pro sebrání: %s
+2575	Sebrána munice: %s
+2576	zemřel
+2577	zblízka
+2578	sebevražda
+2579	pád
+2580	rozdrcení
+2581	utonutí
+2582	sliz
+2583	Čeká se, až server načte novou mapu
+2584	zásah do hlavy
+2585	Tady nejde zalehnout
+2586	[HOLD_USE] pro použití Flakvierlingu
+2587	[HOLD_USE] pro zmocnění se MG42
+2588	Zdraví
+2589	Hostitelský server
+2590	Tahle zbraň nemá jiný režim střelby.
+2591	[HOLD_USE] pro použití ráže .42
+2592	[HOLD_USE] pro použití ráže .50
+2593	[HOLD_USE] pro použití ráže .30
+2594	[HOLD_USE] pro použití MG34
+2595	[HOLD_USE] pro použití BM37
+2596	[HOLD_USE] pro použití Hotchkissu
+2598	Připoj ovladač zpět k portu
+2600	 a stiskni START pro pokračování.
+2601	[HOLD_USE] pro nastoupení do džípu
+2602	[HOLD_USE] pro použití Vickersu
+2603	[HOLD_USE] pro použití minometu
+2604	[HOLD_USE] pro použití děla Pak 43
+2605	Připoj znovu ovladač pro Xbox 360
+2606	Připoj znovu ovladač pro Xbox a stiskni START pro pokračování.
+2607	Podrž [USE] pro sebrání: %s
+2608	Podrž [USE] pro použití ráže .42
+2609	Podrž [USE] pro použití ráže .50
+2610	"Vedeme válku, abychom mohli žít v míru." \n - Aristotelés
+2611	"V míru synové pohřbívají otce, ale ve válce otcové pohřbívají syny." \n - Kroisos
+2612	"Oni vůbec nechtěli mír; chtěli být ušetřeni války - jako by nepřítomnost války byla totéž co mír." \n - Dorothy Thompsonová
+2613	"Znám válku jako málokdo z dnes žijících a nic mi není odpornější." \n - generál Douglas MacArthur
+2614	"Nic nevede k míru tak spolehlivě jako dobrá připravenost čelit nepříteli." \n - George Washington
+2615	"Musím studovat politiku a válku, aby moji synové měli svobodu studovat matematiku a filozofii..." \n - John Adams
+2616	"Válka je zhoubná nemoc, hloupost, vězení a bolest, kterou působí, se nedá vypovědět; ale válka byla náš úděl a naše dějiny, místo, kde jsme museli žít." \n - Martha Gellhornová
+2617	"Buď je zastaralá válka, nebo lidé." \n - R. Buckminster Fuller
+2618	"Skutečná a trvalá vítězství jsou vítězství míru, ne války." \n - Ralph Waldo Emerson
+2619	"Mají-li přijít těžkosti, ať přijdou za mého života, aby mé dítě mělo mír." \n - Thomas Paine
+2620	"Doufám... že lidstvo, když si říká rozumné, bude mít nakonec dost rozumu, aby své spory řešilo bez podřezávání krků..." \n - Benjamin Franklin
+2621	"Každá generace je asi odsouzena vybojovat si svou válku... přijít o tytéž staré iluze a poučit se z týchž starých lekcí sama." \n - Philip Caputo
+2622	"Nenávidím muže, kteří by poslali mládež do války, aby za ně bojovala a umírala; pýchu a zbabělost těch starců, kteří vedou války, v nichž musí umírat chlapci." \n - Mary Roberts Rinehartová
+2623	"K nejhorším zločinům se odvážilo pár lidí, víc si jich přálo a všichni je trpěli." \n - Tacitus
+2624	"Vojenská sláva - ta lákavá duha, která stoupá z krvavých přeháněk - to hadí oko, které okouzluje, aby ničilo..." \n - Abraham Lincoln
+2625	"Válka je strach zahalený do odvahy." \n - generál William Westmoreland
+2626	"Nikdy nevěřte, že nějaká válka bude hladká a snadná, ani že kdo se vydá na tu podivnou plavbu, dokáže odhadnout přílivy a hurikány, které potká..." \n - sir Winston Churchill
+2627	"Národy jsou stejně jako jednotlivci trestány za své prohřešky." \n - Ulysses S. Grant
+2628	"Válka nedělá z chlapců muže, dělá z mužů mrtvé." \n - Ken Gillespie
+2629	"Války nás neučí milovat nepřátele, ale nenávidět spojence." \n - W. L. George
+2630	"Vždyť co může válka zplodit než další nekonečnou válku?" \n - John Milton
+2631	"Až válečný buben umlkl a bitevní prapory byly svinuty; v parlamentu lidstva, ve federaci světa." \n - Alfred Tennyson
+2632	"Státník, který podlehne válečné horečce... už není pánem politiky, ale otrokem nepředvídatelných a neovladatelných událostí." \n - sir Winston Churchill
+2633	"Skutečnou mírou člověka není, kde stojí ve chvílích pohodlí, ale kde stojí v časech zkoušek a sporů." \n - Martin Luther King ml.
+2634	"Doufám, že naše moudrost poroste s naší mocí a naučí nás, že čím méně svou moc použijeme, tím bude větší." \n - Thomas Jefferson
+2635	"Ta válka... byla zbytečná a dalo se jí předejít, kdyby obě strany projevily shovívavost a moudrost." \n - Robert E. Lee
+2636	"Válka zůstává rozhodujícím selháním lidstva." \n - John Kenneth Galbraith
+2637	"Všechny národy chtějí mír, ale chtějí mír, který jim vyhovuje." \n - admirál sir John Fisher
+2638	"Skutečnou zkouškou moci dnes není schopnost vést válku, ale schopnost jí zabránit." \n - Anne O'Hare McCormicková
+2639	"Válka není cílem sama o sobě, leda při katastrofickém pádu do naprostého zatracení." \n - Lois McMaster Bujoldová
+2640	"Válka je řemeslo barbarů." \n - Napoleon Bonaparte
+2641	"V očích budovatelů říší nejsou lidé lidmi, ale nástroji." \n - Napoleon Bonaparte
+2642	"V republice hrobu není hodnost, postavení ani výsada." \n - John James Ingalls
+2643	"Žádná sláva v bitvě nestojí za krev, kterou si vyžádá." \n - Dwight D. Eisenhower
+2644	"Ve válce nejsou nezranění vojáci." \n - José Narosky
+2645	"Jak krutá věc je válka... plní naše srdce nenávistí místo lásky k bližním a pustoší líbeznou tvář tohoto krásného světa." \n - Robert E. Lee
+2646	"Představte si válku jako ruskou ruletu. Je to hazard, kde je hlavní výhrou váš život." \n - Ramman Kenoun
+2647	"Mír a přátelství s celým lidstvem je naše nejmoudřejší politika a přeji si, aby nám bylo dovoleno ji uplatňovat." \n - Thomas Jefferson
+2648	"Mír má vyšší zkoušky mužnosti, než jaké kdy poznala bitva." \n - John Greenleaf Whittier
+2649	"Usilujeme o mír, protože víme, že mír je podnebím svobody." \n - Dwight D. Eisenhower
+2650	"Válka je věčnost vměstnaná do zběsilých minut, které naplní celý život sny a nočními můrami." \n - John Cory
+2651	"Války jsou špatná dláta na tesání mírových zítřků." \n - Martin Luther King ml.
+2652	"Nic kromě prohrané bitvy nemůže být ani zpola tak smutné jako bitva vyhraná." \n - vévoda z Wellingtonu
+2653	"Nenávidím válku tak, jak to dokáže jen voják, který ji prožil, jen ten, kdo viděl její brutalitu, marnost a hloupost." \n - Dwight D. Eisenhower
+2654	"Všechny války se vedou pro peníze." \n - Sókratés
+2655	"Síla přemůže všechno, ale její vítězství netrvají dlouho." \n - Abraham Lincoln
+2656	"Vrcholem umění je podrobit si vojska nepřátel, aniž byste s nimi museli bojovat..." \n - Sun-c'
+2657	"Většina hádek je ve své chvíli nevyhnutelná a později neuvěřitelná." \n - E. M. Forster
+2658	"Je to mládež, kdo musí zdědit útrapy a zármutek... které po válce zůstanou." \n - Herbert C. Hoover
+2659	"Věc není nutně pravdivá jen proto, že za ni někdo zemře." \n - Oscar Wilde
+2660	"Válka je hlavně seznam omylů." \n - Winston Churchill
+2661	"Co se týče generálů, ve čtyřech letech, s papírovými čepicemi a dřevěnými meči, jsme generálové všichni. Jen někteří z toho nikdy nevyrostou." \n - sir Peter Ustinov
+2662	"Války se neplatí za války, účet přijde později." \n - Benjamin Franklin
+2663	"Trvá dvacet i víc let míru, než vznikne muž; stačí dvacet vteřin války, aby byl zničen." \n - král Baudouin I. Belgický
+2664	"Ještě jedno takové vítězství a jsme ztraceni." \n - Pyrrhos z Épeiru
+2665	"Civilizované společnosti neustále hrozí rozpad kvůli tomuto prvotnímu nepřátelství lidí vůči sobě navzájem..." \n - Sigmund Freud
+2666	"Trvalý řád nelze nastolit bajonety." \n - Ludwig von Mises
+2667	"Oko za oko, a všichni budeme slepí." \n - Mahátma Gándhí
+2668	"Šlachami války jsou nekonečné peníze." \n - Marcus Tullius Cicero
+2669	"Politika je lůno, v němž se válka vyvíjí." \n - Carl P. G. von Clausewitz
+2670	"Veškeré válčení je založeno na klamu." \n - Sun-c'
+2671	"Nesnáším, když říkají: 'Dal život za svou vlast.' Neumírají pro čest a slávu své vlasti. My je zabíjíme." \n - kontradmirál Gene R. LaRocque
+2672	"Ano, milujeme mír, ale nejsme ochotni nechat se za něj zranit, jako jsme ochotni za válku." \n - John Andrew Holmes
+2673	"Svět je nebezpečné místo ne kvůli těm, kdo páchají zlo, ale kvůli těm, kdo se dívají a nic nedělají." \n - Albert Einstein
+2674	"Ó míre! Kolik válek se vedlo ve tvém jménu." \n - Alexander Pope
+2675	"Válka: ubohé ponížení všech předstírání civilizace." \n - generál Omar N. Bradley
+2676	"Ohlédni se do minulosti, na proměny říší, které povstaly a padly, a předvídáš i budoucnost." \n - Marcus Aurelius
+2677	"Za války zákony mlčí." \n - Quintus Tullius Cicero
+2678	"Pouze padlý nepřítel může znovu povstat, ale usmířený je opravdu přemožen." \n - Johann Christoph Schiller
+2679	"Když vypukne válka, lidé říkají: "Je to moc hloupé, dlouho to nepotrvá." Jenže i když je válka "moc hloupá", v trvání jí to nebrání." \n - Albert Camus
+2680	"Víra v možnost krátké rozhodující války je zřejmě jednou z nejstarších a nejnebezpečnějších lidských iluzí." \n - Robert Lynd
+2681	"Mír má svá vítězství, neméně slavná než válka." \n - John Milton
+2682	"Nikdy nezpůsob nepříteli malou ránu." \n - Niccolo Machiavelli
+2683	"Tebe válka možná nezajímá, ale válku zajímáš ty." \n - Lev Trockij
+2685	Změny nastavení hry více hráčů ovlivní jen aktuální hru.
+2686	TAŽENÍ
+2692	OVLADAČ
+2697	SPRÁVCE PROFILŮ
+2698	VYTVOŘIT PROFIL
+2699	ZMĚNIT PROFIL
+2704	ZVOL OBTÍŽNOST
+2705	OBRAZ
+2707	PŘEDVOLBY RYCHLÉHO ZÁPASU
+2709	HRATELNOST
+2710	MOŽNOSTI HRY VÍCE HRÁČŮ
+2711	MENU MOŽNOSTÍ
+2712	~cross VYBRAT ~menu_back ZPĚT
+2713	~cross VYBRAT ~square SMAZAT ~menu_back ZPĚT
+2714	~cross VYBRAT
+2715	~cross ZAMĚNIT ~menu_back ZPĚT
+2716	~both_lr PŘEPNOUT ~cross VYBRAT ~menu_back ZPĚT
+2717	AUTOMATICKÉ UKLÁDÁNÍ
+2718	PŘILNAVÉ MÍŘENÍ
+2719	PŘEVRÁTIT MÍŘENÍ
+2720	VODOROVNÁ CITLIVOST
+2721	SVISLÁ CITLIVOST
+2722	VIBRACE
+2723	Zapne nebo vypne vibrace ovladače.
+2724	KONFIGURACE OVLADAČE
+2726	ZAMĚŘOVACÍ KŘÍŽ
+2727	OZNAČENÍ SPOJENCŮ
+2728	KANÁLY
+2729	HLASITOST
+2730	OBNOVIT VÝCHOZÍ
+2731	ZAP./VYP.
+2740	STANDARDNÍ
+2741	VELIKOST OBRAZU
+2742	ROZLIŠENÍ
+2743	JAS
+2744	KONFIGURACE
+2745	OBNOVIT VÝCHOZÍ
+2746	Opravdu chceš zrušit všechny změny?
+2747	POUŽÍT A ODEJÍT
+2748	Stiskni tlačítko START
+2749	AUTOŘI
+2751	MEZERA
+2753	HOTOVO
+2754	NOVÝ
+2756	MOST V MAYENNE
+2757	CESTA NA FALAISE
+2758	KŘIŽOVATKA
+2759	RUKOJMÍ
+2760	KORIDOR SMRTI
+2761	ODEJÍT DO HLAVNÍHO MENU?
+2763	ZKUSIT ZNOVU
+2764	POKRAČOVAT BEZ ULOŽENÍ
+2766	ÚTOK
+2767	MÍŘENÍ
+2768	ÚDER ZBLÍZKA
+2769	GRANÁT
+2770	PŘEPÍNAT MÍŘENÍ
+2771	SPRINT (JEN MP)
+2772	POUŽÍT
+2773	DALŠÍ ZBRAŇ
+2774	NABÍT
+2775	PAUZA
+2776	NAHORU/SKOK
+2777	ZVEDNOUT SE
+2778	NAKLONIT VLEVO
+2779	NAKLONIT VPRAVO
+2780	SKRČIT SE
+2781	STISKNI ~cross PRO SPUŠTĚNÍ HRY
+2782	NABÍJÍŠ ...
+2793	KONCEPTY
+2795	PŘÁTELÉ
+2796	ZOBRAZOVAT ONLINE (TEĎ JSI OFFLINE)
+2797	ZOBRAZOVAT OFFLINE (TEĎ JSI ONLINE)
+2798	ODHLÁSIT SE
+2799	PŘIHLÁSIT SE
+2801	PŘIHLÁŠENÍ SELHALO
+2802	NEPŘIHLÁŠEN: JE NUTNÝ KÓD
+2803	NEPŘIHLÁŠEN
+2807	ALTERNATIVNÍ OVLÁDÁNÍ TANKU
+2808	MOŽNOSTI XBOX LIVE
+2810	HLASITOST SLUCHÁTEK
+2811	CITLIVOST MIKROFONU
+2813	NENÍ
+2814	VYBER ZBRAŇ
+2815	ZMĚNIT TÝM
+2816	SEZNAM HRÁČŮ
+2817	MOŽNOSTI HOSTITELE
+2818	VYVOLAT HLASOVÁNÍ
+2819	HLASOVAT
+2820	HLAS ZAZNAMENÁN
+2821	SEBEVRAŽDA
+2823	PŘEPÍNÁNÍ MÍŘENÍ
+2826	(STISK)
+2841	TESTOVACÍ ÚROVEŇ
+2842	POUŽÍT/NABÍT
+2844	POŠKOZENÁ DATA
+2845	~cross VYBRAT ~square SPRAVOVAT ~menu_back ZPĚT
+2846	OPRAVDU SE CHCEŠ ODHLÁSIT?
+2847	SBĚRATELSKÁ EDICE
+2848	BONUSY
+2849	VYTVOŘIT NÁZEV RELACE
+2850	PŘEDCHOZÍ ZBRAŇ
+2851	NAJÍT NÁZEV RELACE
+2857	VYTVOŘIT NOVÝ PROFIL
+2858	PRÁZDNÉ
+2859	PRO POKRAČOVÁNÍ VYBER PROFIL, NEBO VYTVOŘ NOVÝ
+2860	ROZLOŽENÍ ANALOGOVÝCH PÁČEK
+2861	ROZLOŽENÍ PÁČEK
+2864	OBLÍBENÁ TŘÍDA
+2865	PROFIL VYBRÁN \nCo chceš s tímto profilem udělat?
+2866	UPRAVIT MOŽNOSTI PROFILU
+2867	PŘEJMENOVAT PROFIL
+2868	SMAZAT PROFIL
+2869	MOŽNOSTI / UPRAVIT PROFIL
+2870	MOŽNOSTI / HRATELNOST
+2871	ÚPRAVA HRATELNOSTI PRO
+2872	Opravdu chceš tento profil smazat? Všechna nastavení (včetně uloženého postupu) budou ztracena.
+2874	Opravdu chceš tuto uloženou pozici smazat? 
+2876	POZOR \nNejsi přihlášen k hráčskému profilu. \nPokud se nepřihlásíš, nepůjde ukládat postup. \n \nChceš pokračovat? \n
+2879	ZOBRAZIT
+2880	NEZOBRAZOVAT
+2881	NEUKLÁDAT AUTOMATICKY
+2884	Nastavení předvoleb rychlého zápasu.
+2885	Nastavení předvoleb okamžité akce.
+2894	Zobrazí 4 různé konfigurace a umožní jednu vybrat.
+2895	Zobrazí 4 různá rozložení páček a umožní jedno vybrat.
+2902	Při zapnutí se tank otáčí a jede ve směru, kterým tlačíš.
+2903	Při zapnutí se tank otáčí a jede ve směru, kterým tlačíš analogovou páčku.
+2904	Při zapnutí se tank otáčí a jede ve směru, kterým tlačíš páčku.
+2905	Při zapnutí se tank otáčí a jede ve směru, kterým tlačíš páčku.
+2906	PŮVODNÍ PRO LEVÁKY
+2907	PRO LEVÁKY
+2908	PŮVODNÍ
+2909	Nejpoužívanější rozložení páček.
+2910	Podobné starším hrám Call of Duty. Pro leváky.
+2911	Nejpoužívanější rozložení páček. Pro leváky.
+2912	Podobné starším hrám Call of Duty.
+2913	TAKTICKÉ
+2914	Nejpoužívanější rozložení tlačítek.
+2915	Nejpoužívanější rozložení tlačítek. Pro leváky.
+2916	Podobné jiným střílečkám z vlastního pohledu.
+2927	4:3 ( NORMÁLNÍ )
+2928	16:9 ( ŠIROKOÚHLÝ )
+2930	480P ( VYSOKÉ ROZLIŠENÍ )
+2939	MOŽNOSTI / ROZLOŽENÍ ANALOGOVÝCH PÁČEK
+2940	MOŽNOSTI / ROZLOŽENÍ PÁČEK
+2949	~start POKRAČOVAT   ~menu_back ZPĚT DO HRY VÍCE HRÁČŮ
+2951	MOŽNOSTI / VYTVOŘIT PROFIL
+2952	NÁZEV PROFILU MŮŽE MÍT NEJVÝŠE 15 ZNAKŮ
+2953	TOHLE JE NOVÝ TEXT
+2954	ZOBRAZIT
+2955	Nastavení rozlišení hry.
+2956	Zobrazí obrazovku pro nastavení jasu televizoru.
+2957	SEM PŘIJDOU CELKOVÉ POKYNY
+2958	FILTRY RYCHLÉHO ZÁPASU
+2960	Při vypnutí musíš pro míření držet spoušť.
+2961	POZOR \nVybrané úložiště už obsahuje uloženou hru. \nTa bude přepsána a veškerý její postup bude ztracen. \n \nChceš pokračovat?
+2962	Ano, přepsat můj postup
+2963	Ne, zpět do menu
+2964	Vybrat jiné úložiště
+2965	PROFILY
+2967	Výchozí úložiště není dostupné.
+2968	Zkusit znovu uložit
+2969	Pokračovat bez úložiště
+2970	Odejít do menu bez uložení
+2971	Vybrat úložiště
+2972	Pro nové hráče
+2973	Výchozí obtížnost
+2974	Jen pro zkušené hráče!
+2975	NASTAVIT GAMU
+2976	NASTAVIT JAS
+2977	Posouvej jezdec, dokud nejtmavší logo sotva neuvidíš.
+2978	Nastav televizor tak, abys nejtmavší logo sotva viděl.
+2979	VAROVÁNÍ \nUložený kontrolní bod bude přepsán. \nPokračovat?
+2980	POZOR \nVýchozí úložiště nemá dost místa pro uložení postupu.
+2981	POZOR \nPři zápisu do výchozího úložiště došlo k chybě.
+2982	POZOR \nUložená hra je poškozená a nelze ji použít. \n
+2983	Ukládání obsahu. Nevypínej konzoli.
+2984	Profil načten
+2985	POZOR \nPřihlášený hráčský profil nemá oprávnění hrát hru více hráčů.
+2986	Nastavení celkové hlasitosti.
+2987	POZOR \nJsi přihlášen jako host. Pro hru jednoho hráče musíš hostovský profil odhlásit. \n
+2988	POZOR \nChystáš se opustit aktuální hru. Neuložený postup bude ztracen. \n \nChceš pokračovat?
+2989	Ano
+2990	Ne
+2991	POZOR \nVerze této uložené hry není slučitelná s aktuální verzí Call of Duty 3. Nelze ji načíst.
+2992	Návrat na hlavní panel Xbox 360
+2993	POZOR \nChystáš se vrátit na hlavní panel Xbox 360. Neuložená data budou ztracena. \n \nChceš pokračovat?
+2994	Pokračovat od posledního uloženého kontrolního bodu?
+2995	Hráčský profil se změnil.
+2996	POZOR \nVrátíš se do menu. \nNeuložená data budou ztracena. \n \nChceš pokračovat?
+2997	POZOR \nNevybral jsi úložiště nebo už vybrané není dostupné. Během hry budeš vyzván k výběru úložiště pro uložené hry. \n \nChceš úložiště vybrat teď?
+2998	Ne, úložiště vyberu později.
+2999	Pokračovat bez uložení
+3000	Přepsat poškozenou uloženou hru
+3001	POZOR \nChystáš se přepsat uloženou hru. Veškerý postup a nastavení budou ztraceny. \n \nChceš pokračovat?
+3002	Ano, přepsat uloženou hru.
+3003	Ne, nepřepisovat uloženou hru.
+3004	Možnosti Xbox Live
+3005	SEZNAM HRÁČŮ
+3006	Nepřežiješ!
+3007	~menu_back POKRAČOVAT
+3008	HLASOVÝ VÝSTUP: reproduktory TV
+3009	HLASOVÝ VÝSTUP: Xbox Communicator
+3011	VAROVÁNÍ \nHra skončí pro všechny místní hráče. \nPokračovat?
+3012	Ukládání profilu
+3013	Úkoly aktualizovány.
+3014	Úkol splněn.
+3015	Úkol nesplněn.
+3016	MISE SELHALA
+3017	Pro sebrání jiných granátů musíš mít vybrané granáty.
+3018	Pro sebrání jiné pistole musíš mít vybranou pistoli.
+3019	Pro sebrání jiné hlavní zbraně musíš mít vybranou hlavní zbraň.
+3020	Pro sebrání jiných dýmovnic musíš mít vybrané dýmovnice.
+3021	Sebrána munice pro %s
+3022	Víc munice neuneseš: %s
+3023	Získáno zdraví: %s
+3024	Obtížnost: Zelenáč
+3025	Obtížnost: Běžná
+3026	Obtížnost: Ostřílený
+3027	Obtížnost: Veterán
+3028	Obtížnost: Neznámá
+3029	Čas úrovně
+3030	Chybný slot klienta:
+3031	Klient %s není aktivní
+3032	Uživatel %s není na serveru.
+3033	Hráč %s vyvolal hlasování.
+3034	Klient není na serveru.
+3035	Byla na tebe podána stížnost. (Do vyhození zbývá: %s)
+3036	VAROVÁNÍ
+3037	byl vyhozen za příliš mnoho stížností.
+3038	Neprobíhá žádné hlasování.
+3039	Už jsi hlasoval.
+3040	Jako divák nemůžeš hlasovat.
+3041	Hlas odevzdán.
+3042	Na tomto serveru není hlasování povoleno.
+3043	Hlasování už probíhá.
+3044	Vyčerpal jsi maximální počet hlasování.
+3045	Jako divák nemůžeš vyvolat hlasování.
+3046	Neplatný příkaz hlasování.
+3047	Příkazy hlasování:
+3048	Neplatný typ hry.
+3049	nextmap není nastaveno.
+3050	Na tomto serveru nejsou povoleny cheaty.
+3051	Pro použití příkazu musíš být naživu.
+3052	použití
+3053	změněno na
+3055	Hlasový chat ignorován
+3056	Ochrana proti spamu
+3057	Drž svou pozici.
+3058	Drž tuhle pozici.
+3059	Pojď sem.
+3060	Kryj mě.
+3061	Hlídej místo.
+3062	Najdi a znič.
+3063	Hlášení.
+3064	Neznámý příkaz %s
+3073	Hlasování neprošlo.
+3074	Hlasování prošlo.
+3075	Spojenci
+3076	Osa
+3077	Typ hry: %s
+3078	Restart mapy
+3080	Další mapa
+3081	Vyhodit hráče: %s
+3082	Uložená hra je zastaralá nebo poškozená.
+3083	Hlasování by nezměnilo typ hry ani mapu.
+3084	Divák
+3085	Mrtvý
+3086	Nedostatek volného místa. Uvolni na herním disku alespoň 5 MB.
+3087	Varování: Za nečinnost budeš brzy vyhozen.
+3088	Vyhozen ze serveru za nečinnost.
+3089	Neplatné heslo.
+3090	S používaným diskem je problém.
+3091	Může být špinavý nebo poškozený.
+3092	Chyba přihlášení
+3093	Nesprávný počet přihlášených profilů. Musí být přihlášen aspoň jeden.
+3094	Přihlásit profil
+3095	Odejít na hlavní panel
+3097	Připrav se máchnout sekerou
+3098	Stiskni ~circle pro máchnutí.
+3099	Stiskni ~triangle pro máchnutí.
+3100	Stiskni ~cross pro máchnutí.
+3101	Stiskni [BATTLE_ACTION_BUTTON] pro nápřah.
+3102	Stiskni [BATTLE_ACTION_BUTTON] pro máchnutí páčidlem.
+3103	Stiskni ~cross pro uchopení páky.
+3104	Stiskni ~circle pro zatažení za páku.
+3105	Stiskni ~triangle pro zatažení za páku.
+3106	Stiskni ~cross pro zatažení za páku.
+3107	Střídavě tiskni ~l1 a  ~r1.
+3108	Opakovaně tiskni ~cross.
+3109	Stiskni ~circle pro postup.
+3110	Stiskni ~triangle pro postup.
+3111	Stiskni ~cross pro postup.
+3112	Stiskni ~circle pro dokončení.
+3113	Stiskni ~triangle pro dokončení.
+3114	Stiskni ~cross pro dokončení.
+3115	Stiskni ~circle pro šplhání.
+3116	Stiskni ~triangle pro šplhání.
+3117	Stiskni ~cross pro šplhání.
+3118	Stiskni ~r1 pro výstřel z minometu.
+3119	Stiskni ~circle pro vložení pojistky.
+3120	Stiskni ~triangle pro vložení pojistky.
+3121	Stiskni ~cross pro vložení pojistky.
+3122	Stiskni ~circle pro vytažení pojistky.
+3123	Stiskni ~triangle pro vytažení pojistky.
+3124	Stiskni ~cross pro vytažení pojistky.
+3125	Stiskni ~cross pro otočení ventilem.
+3126	Otáčej pravou páčkou po směru hodinových ručiček.
+3127	Otáčej pravou páčkou po směru hodinových ručiček.
+3128	Otáčej pravou analogovou páčkou po směru hodinových ručiček.
+3129	Otáčej pravou páčkou proti směru hodinových ručiček.
+3130	Otáčej pravou páčkou proti směru hodinových ručiček.
+3131	Otáčej pravou analogovou páčkou proti směru hodinových ručiček.
+3132	Páčidlem hýbej pravou páčkou nahoru a dolů.
+3133	Páčidlem hýbej pravou páčkou nahoru a dolů.
+3134	Páčidlem hýbej pravou analogovou páčkou nahoru a dolů.
+3135	Páčidlem hýbej rychlým pohybem ovladače nahoru a dolů.
+3136	Hýbej pravou páčkou doleva a doprava.
+3137	Hýbej pravou páčkou doleva a doprava.
+3138	Hýbej pravou analogovou páčkou doleva a doprava.
+3139	Vesluj půlkruhovým pohybem \npravé páčky.
+3140	Vesluj půlkruhovým pohybem \npravé páčky.
+3141	Vesluj půlkruhovým pohybem \npravé analogové páčky.
+3142	Drž ovladač na boku a dělej krouživý pohyb.
+3143	UKLOUZL JSI!
+3144	VESLUJ DÁL!
+3145	Stiskni [USE] pro zrušení
+3146	Stiskni ~cross
+3147	Stiskni [BATTLE_ACTION_BUTTON] pro úder.
+3148	Minul jsi
+3149	[HOLD_VERB_GRENADE] pro sebrání odjištěného granátu
+3150	Pravou páčkou nastavuješ sklon \nLevou páčkou nastavuješ směr
+3151	Sebral jsi odjištěný granát. Stiskni [VERB_GRENADE] pro hod
+3152	Call of Duty 3 - hra více hráčů
+3153	[HOLD_USE] pro sebrání lékárničky
+3154	[HOLD_USE] pro sebrání: %s
+3155	[HOLD_USE] pro sebrání munice: %s
+3156	[HOLD_USE] pro výměnu: %s za %s
+3157	[HOLD_AIM] pro rozložení zbraně
+3159	Mise selhala
+3160	Zemřel jsi
+3161	Kontrolní bod dosažen
+3162	Střelba do vlastních se netrpí!
+3163	Vstoupil jsi do minového pole a zemřel
+3164	Vjel jsi do minového pole a zemřel
+3165	Voj.
+3166	Por.
+3167	Des.
+3168	Ser.
+3169	Načítání ...
+3170	Pohni levou páčkou
+3171	Použij levou analogovou páčku
+3172	Pohni pravou páčkou
+3173	Použij pravou analogovou páčku
+3174	Pohni oběma páčkami
+3175	Použij obě analogové páčky
+3176	O dva roky dříve
+3203	Podrž levou páčku pro rozložení zbraně
+3204	Podrž pravou páčku pro rozložení zbraně
+3205	levou páčku
+3206	pravou páčku
+3207	Najdi si úkryt, než utržíš další zranění.
+3208	Džíp SAS
+3209	Stiskni
+3210	Podrž
+3211	levou páčku
+3212	pravou páčku
+3213	ZABIL TĚ GRANÁT
+3214	GRANÁT HOĎ DŘÍV, NEŽ VYPRŠÍ ČASOVAČ ROZBUŠKY
+3215	PO VYPRŠENÍ ČASOVAČE GRANÁT VYBUCHNE
+3216	Dávej pozor na ukazatel nebezpečí granátu.
+3217	Když se zobrazí tato ikona 
+3218	[VERB_ACTIVATE] pro sebrání odjištěného granátu.
+3219	[VERB_GRENADE] pro hození zpět, než vybuchne.
+3220	Podrž [USE] pro sebrání munice: %s
+3221	Podrž [USE] pro výměnu: %s za %s
+3222	Podrž [AIM] pro rozložení zbraně
+3223	Podrž [USE] pro použití MG42
+3224	Pohni levou páčkou
+3225	Pohni pravou páčkou
+3226	Pohni oběma páčkami
+3227	Podrž [AIM] pro rozložení zbraně
+3228	Dostupné bloky
+3229	Pokračovat bez uložení
+3230	Smazat
+3231	Naformátovat paměťovou kartu
+3232	Zkontrolovat znovu
+3233	Zkusit znovu
+3240	Začneš-li novou hru, neuložený postup bude ztracen. Pokračovat?
+3241	Načteš-li hru, neuložený postup bude ztracen. Pokračovat?
+3242	Opravdu chceš pokračovat bez uložení?
+3244	Zrušit načítání a vrátit se do hlavního menu?
+3245	Zrušit ukládání a vrátit se do hlavního menu?
+3251	Uložení proběhlo úspěšně
+3252	Načtení proběhlo úspěšně
+3253	Formátování proběhlo úspěšně
+3254	Přepsání proběhlo úspěšně
+3255	Tvůj Xbox nemá dost volných bloků pro uložení hry. Musíš uvolnit
+3256	Prázdná pozice
+3257	Prázdný soubor
+3259	Veškerý postup v této úrovni bude ztracen. Opravdu chceš odejít na hlavní panel Xboxu?
+3260	Přijdeš o veškerý postup v této úrovni. Pokračovat?
+3261	Opravdu chceš tuto uloženou hru přepsat?
+3262	Opravdu chceš tento uložený soubor přepsat?
+3263	Ukládání profilu. Nevypínej konzoli Xbox.
+3266	Ukládání profilu. Nevypínej prosím konzoli Xbox.
+3268	Načítání profilu. Nevypínej konzoli Xbox.
+3270	Kontrola pevného disku. Nevypínej konzoli Xbox.
+3272	Formátování pevného disku. Nevypínej konzoli Xbox.
+3274	Profil nelze uložit. 
+3276	Profil nelze načíst. 
+3277	Na pevném disku není žádná uložená hra.
+3279	Tato uložená hra je poškozená. Smazat ji?
+3280	Tato uložená hra je porušená. Smazat porušenou hru?
+3281	Uvolnit více bloků
+3283	Zrušit
+3284	Ukončit
+3285	Formátovat
+3286	Uložit
+3287	Smazání proběhlo úspěšně
+3288	Uložit postup?
+3289	Mazání hry. Nevypínej konzoli Xbox.
+3292	Neuložený postup v této úrovni bude ztracen.  \nOpravdu chceš ukončit hru \na vrátit se do hlavního menu?
+3293	Pokračovat bez formátování
+3294	Zpět do hlavního menu
+3295	Pokračovat bez načtení
+3296	Profil nelze přepsat. 
+3297	Data se změnila. Přepsat předchozí data Call of Duty 3?
+3298	Zrušit ukládání?
+3299	dalších bloků.
+3301	Profil je zřejmě poškozený a nelze ho použít.  
+3302	Smazat poškozené soubory
+3303	Neuložený postup v této úrovni bude ztracen. Opravdu se chceš připojit k této hře?
+3304	Opravdu se chceš odhlásit?
+3305	profil vybrán.
+3306	hráčský profil vybrán.
+3307	Není načten žádný hráčský profil.
+3308	PRÁVĚ UPRAVUJEŠ
+3309	ÚPRAVA OVLÁDÁNÍ PRO
+3310	ÚPRAVA PŘEDVOLEB PRO
+3312	Uložit změny? 
+3314	Název souboru už existuje. Vytvořit nový název?
+3315	Přijdeš o postup od posledního kontrolního bodu. Pokračovat?
+3318	UKLÁDÁNÍ
+3319	Tato uložená hra je porušená.
+3320	POZOR \nPřihlášením hráčského profilu se hra vrátí do menu. Veškerý postup v úrovni \nbude ztracen! \n \nOpravdu chceš pokračovat?
+3321	POZOR \nPřihlášení hráčského profilu ukončilo aktuální hru. Teď se vrátíš do menu. Veškerý postup v úrovni byl ztracen.
+3323	Přepsat poškozené uložené profily? Budeš-li pokračovat bez uložení, nepůjde ukládat žádný postup. \n
+3324	Opravdu chceš uložit?
+3326	Přepsat \n
+3327	Název profilu už existuje. Vytvoř nový název. \n
+3328	Hra ukládá data, dokud je na obrazovce tato ikona. Nevypínej napájení, když bliká kontrolka pevného disku.
+3846	POUŽÍT
+3847	ULOŽIT POSLEDNÍ KONTROLNÍ BOD
+3848	AUTOMATICKÉ UKLÁDÁNÍ ZAPNUTO
+3849	VYBRAT ÚLOŽIŠTĚ
+3850	PŘIHLÁSIT HRÁČSKÝ PROFIL
+3851	Protipěchotní mina
+3852	Puškový granát
+3869	Puška MAS36
+3870	Samopal MAS38
+3871	Pistole MAS1935
+3872	M1919A6 ráže .30
+3873	Ráže .30
+3885	TRENCHGUN (UKOŘISTĚNÝ)
+3892	Kar98k s optikou
+3893	KAR98K S OPTIKOU
+3894	Tříštivý granát
+3895	TŘÍŠTIVÝ GRANÁT
+3896	PUŠKOVÝ GRANÁT
+3897	Lepivý granát
+3898	LEPIVÝ GRANÁT
+3899	Dýmovnice
+3900	Rychlé dávky
+3901	Pomalé dávky
+3902	Dalekohled
+3903	Dávky
+3904	Jednotlivě
+3905	Odpočet v ruce
+3906	Držet pojistku
+3907	Munice
+3908	Brašnová nálož
+3909	MINY
+3910	BRAŠNOVÁ NÁLOŽ
+3911	OZNAČIT HRÁČE
+3912	DĚLOSTŘELECTVO
+3913	DODÁVKA MUNICE
+3914	OŽIVIT
+3915	~cross VYBRAT         ~menu_back ZPĚT
+3916	Střelec
+3917	Zdravotník
+3918	Bojovník Maquis
+3919	Kulometčík
+3920	Odstřelovač
+3921	Ženista
+3922	Samopalník
+3923	Dvojice Coltů .45
+3924	Dvojice pistolí MAS1935
+3925	Dvojice Waltherů P-38
+3929	Brokovnice M1897
+3931	FG42 s optikou
+3932	Lee Enfield s optikou
+3933	Vlajka
+3934	Transportér Kangaroo

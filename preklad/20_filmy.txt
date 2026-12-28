@@ -1,0 +1,515 @@
+3329	00.20|12.50|4. června 1940. Nacistická vojska vstupují do Paříže. Do deseti dnů|ovládají celé město.
+3330	13.90|23.50|Do 13. června 1940 jsou Pařížané evakuováni a nacisté hlídají|zákaz vycházení pro hrstku těch, kdo zůstali.
+3331	24.70|32.20|Někdejší Město světel čeká, až dorazí Spojenci a zaženou stín,|který na Paříž padl.
+3332	33.10|43.30|Hrdinství Dne D však bude marné, pokud Spojenci neudrží území|za plážemi Normandie.
+3333	06.00|11.70|Osvobození Saint Lô je stejně rozhodující jako Normandie|a otevírá cestu na Paříž.
+3334	13.40|16.20|Americká armáda proráží na jihozápad,
+3335	16.60|20.70|zatímco Britové, Kanaďané a Poláci postupují od severovýchodu.
+3336	23.70|30.50|Německem ovládané území uprostřed vejde ve známost jako|Falaiská kapsa.
+3337	33.40|39.40|Kapsa zažije jedny z nejkrutějších bojů poslední velké války.
+3338	40.50|45.20|Ten chlap mi strčí bouchačku do obličeje. To podle tebe nestačí,|aby mě od téhle jednotky přeložili?
+3339	45.40|47.10|Nezkoušel jsi napsat svému kongresmanovi?
+3340	47.40|49.30|Jo. Fakt zatraceně vtipný.
+3341	49.40|56.00|Seberte se. Jedeme do St. Germain. Devadesátá má málo lidí,|takže nás zařadí k nim.
+3342	59.30|61.80|Vypadá to, že ti to přeložení schválili.
+3343	00.60|03.40|Doyle! Posloucháš mě, Doyle?!
+3344	04.20|14.50|Takže, jak jsem říkal, Frantíci umějí jen dvě věci: vzdávat se|a líbat. Nenudím tě, seržante?
+3345	16.70|20.00|Jak se vede, Beattie? Zase se flákáš?
+3346	20.10|22.40|Trhni si, ty tlustej skotskej pitomče!
+3347	24.10|27.80|Jsem tu docela oblíbenej, jak asi vidíš.
+3348	33.40|38.50|Keithi, pomoz Wilkinsovi, ano? Ten kluk nerozezná|prdel od lokte.
+3349	38.80|40.60|Zatraceně rád tě zase vidím.
+3350	40.10|44.40|Wilkinsi, ty zatracenej pitomče. Co to děláš, příteli?
+3351	44.10|48.70|Dáreček pro skopčáky. Říkáme jí Věra.|Její dvojče tamhle je Lynn.
+3352	49.40|54.30|Jako obvykle. Výsadek před úsvitem. Náš člověk na zemi|je LaRoche z Maquis.
+3353	54.30|55.80|Na Francouze slušný chlap.
+3354	56.10|61.30|Zavede nás k francouzskému odboji. Protimluv jako vyšitý,|ale nikoho jiného nemáme.
+3355	62.20|64.90|Za hodinu startujeme, tak si vezměte výstroj a nastupte.
+3356	66.80|70.40|Připoutejte se, hoši. Už jsme skoro na místě seskoku.
+3357	70.70|73.50|Už to letí! Střílejí po nás!
+3358	74.20|78.20|Neudržím ho, pane! Musíme skočit hned!
+3359	00.90|01.80|Jestli znovu nabije...
+3360	11.40|12.90|Skvělé načasování, majore.
+3361	13.20|18.90|Poděkujte tomu tichému. A nejen za tu záchranu. Sehnal taky|plány skopčáckého skladu paliva.
+3362	19.10|20.60|Nebo líčí past.
+3363	21.10|22.40|LaRoche mu věří.
+3364	22.80|24.10|Tak to je aspoň jeden z nás.
+3365	26.50|30.90|Marcel je jeden z našich nejspolehlivějších mužů, desátníku.
+3366	32.00|34.10|To toho moc neznamená.
+3367	35.40|38.00|Když jsme vám zachránili život, docela jsme vám byli dobří.
+3368	38.00|40.50|Příště možná tak štědří nebudeme.
+3369	45.10|49.00|Nepotřebuju sebevražednou misi, abych dostal metál, víš?
+3370	49.30|55.00|Za to, že děláš svou práci, ti metál nikdo nenabízí, Huxi.|Tak co, načetl sis ty letecké bomby?
+3371	55.20|58.40|Jo, ty věci jsou celkem nebezpečné, seržante.
+3372	58.70|60.80|Váš seržant sedí vepředu.
+3373	63.10|69.60|Tak jo, poslouchejte. Máme obsadit most, zatímco konvoj bude|na druhé straně dělat návnadu.
+3374	70.30|72.00|Takže žádná podpora tanků.
+3375	72.00|79.20|Skopčáci most odpálí, jakmile uvidí tank. Proto tady Huxley|ty bomby zneškodní, než je stihnou odpálit.
+3376	80.10|81.90|Kdo ten geniální plán vymyslel?
+3377	82.30|86.10|Generál George S. Patton. Máš snad problém i s ním?
+3378	86.40|89.70|Ne. Hlavně když ty rozkazy nejsou od McCullina.
+3379	89.90|95.30|Od něj žádné rozkazy nejsou. Sakra, už dva dny neřekl|ani slovo.
+3380	95.70|100.10|Co kdyby ses míň staral o seržanta a víc o ty bomby,|balíku?
+3381	99.90|101.70|Jo, už na tom dělám.
+3382	21.80|22.50|Franku!
+3383	24.00|24.50|Franku...
+3384	24.60|28.60|Řekni... Guzzovi... řekni mu...
+3385	31.00|33.10|Řekni mu, ať jde do háje.
+3386	42.80|44.60|Vedl sis dobře, seržante.
+3387	47.50|50.40|Hej, seržante. Jak dlouho tu ještě vlastně budeme?
+3388	50.70|53.80|Aspoň dokud to tvoje příšerné hraní neprozradí naši pozici.
+3389	Pánové! 
+3390	54.30|64.70|Čeká nás nejodvážnější ofenziva proti nepříteli.|Buď sláva, nebo slavná smrt.
+3391	64.50|66.00|A můžeme si vybrat?
+3392	65.90|67.60|Trochu úcty k poručíkovi!
+3393	67.40|68.60|Co je to za ucho?
+3394	68.80|71.80|Vojín Leslie Baron. Ale další představování počká.
+3395	72.30|78.30|Němci se stáhli na hřeben.|My jim ho vezmeme.
+3396	80.70|87.50|Tak jo, slyšeli jste poručíka, pohyb! Cole, k té padesátce.|Petersone! Začněte nakládat munici!
+3397	87.80|91.10|A někdo vypněte to zatracené rádio! Tohle není hudba do boje!
+3398	00.20|07.70|Kanaďané dál tlačí na jih po cestě na Falaise a nutí Němce|ustupovat k městu,
+3399	08.20|13.50|zatímco polská 1. obrněná divize kryje jejich západní křídlo.
+3400	13.70|19.40|Čtyři národy společně zatlačují Němce do úzkého koridoru
+3401	19.70|26.80|a svírají je mezi Američany na jihu a britskou, kanadskou|a polskou armádou na severu.
+3402	26.70|31.00|Aby plán vyšel, spolupráce musí být dokonalá. Jako balet.
+3403	31.60|33.50|Jenže vojáci nejsou tanečníci.
+3404	34.30|39.90|Tak možná nečekejme. Možná jděme rovnou po Richterovi|a jeho tancích. Jsme nejblíž.
+3405	40.20|45.30|Blízko je nebezpečné. Richter má výhodu. V tancích i zásobách.
+3406	45.20|47.30|Tak Richterovi přetneme zásobování.
+3407	47.70|50.50|S tím spoléháme na Brity.
+3408	52.80|53.80|Tak jo.
+3409	57.20|61.80|LaRoche, Doyle a desátník Keith zlikvidují vnější obranu|a otevřou hlavní bránu.
+3410	65.70|67.40|Až bude brána otevřená, vyrazíme dovnitř.
+3411	69.80|75.00|2. sekce bude držet vchod, zatímco 1. sekce zničí všechno,|co by se skopčákům mohlo hodit.
+3412	78.80|83.30|Keithi, hlavně koukejte projít přes ty zatracené hlídky|co nejrychleji.
+3413	83.30|87.40|S radostí. Dejte si pozor na ty... cibuložrouty.
+3414	90.00|91.80|Votre mere a le syphilis, mon ami.
+3415	92.00|94.50|Jo, taky hodně štěstí, Frantíku.
+3416	94.90|95.70|Vyrážíme!
+3417	01.30|02.10|Kde jsi sakra byl?!
+3418	02.10|04.40|Odešel jsem, když jste umisťovali nálože.
+3419	04.30|06.50|Jsi zatracenej zbabělec, to jsi!
+3420	08.00|09.60|Seber se, Doyle. Jdeme zpátky dovnitř.
+3421	10.70|12.20|Pak budete mrtví všichni tři.
+3422	13.20|14.70|Co to má sakra znamenat?
+3423	17.10|19.20|Mluv anglicky, proboha!
+3424	19.10|21.10|Němci Ingrama na místě zastřelí.
+3425	22.70|24.20|Jako zastřelili tady tvého kámoše?
+3426	30.20|35.40|To si piš, že si myslím, že jsi "un collaborateur".
+3427	36.80|39.70|Váš major... je mrtvý.
+3428	40.70|45.00|A my budeme taky, jestli tu zůstaneme a budeme na sebe|mířit zbraněmi a obviňovat se!
+3429	54.40|57.30|Sedm zářezů za sedm dní.
+3430	57.30|59.40|Budeme potřebovat víc barvy!
+3431	60.10|64.50|Později. Přilétá letecká podpora. Pronikneme do města.
+3432	66.30|69.70|Lov začíná. Že, Bohatere?
+3433	08.30|09.10|Je to on?
+3434	09.50|12.40|Koukni na ten tank. To je Richterovo číslo.
+3435	12.50|16.90|To je on. Ta svině, co nás vyhnala z vlasti.
+3436	17.80|19.80|Papá? Myslel jsem, že budeš šťastnější.
+3437	20.30|21.80|Kdo říká, že nejsem?
+3438	26.50|29.00|Za tohle tě povýší!
+3439	29.10|31.60|Za tohle povýší nás všechny!
+3440	34.90|39.40|Nechtěl jsem to povýšení. Aspoň ne takhle.
+3441	39.90|42.70|Rozumím, Dixi. Teda seržante.
+3442	43.00|44.80|Nech to na "Dixi", jo?
+3443	44.70|45.80|Jasně, seržante.
+3444	45.80|48.30|Myslel jsem, že tuhle oblast Francouzi už vyčistili.
+3445	48.20|55.10|A pěkně to odflákli. V lese je pořád plno min a zátarasů.|2. prapor nemůže dál, dokud ho nevyčistíme.
+3446	55.50|58.10|Není to spíš práce pro ženisty, šéfe?
+3447	58.30|62.20|To teda je. Ale o těch, co sem prapor poslal, už dva dny|nikdo neslyšel.
+3448	63.40|67.80|Vezmi si dva chlapy a kryj nám bok. Jdeme tudy nahoru.
+3449	03.40|04.50|Zátaras je pryč!
+3450	05.20|07.40|Zbytek lesa je taky čistý, Dixi.
+3451	07.80|10.60|Guzzo, zavolej velení. Oblast je čistá.
+3452	11.20|13.90|To je to samé velení, co říkalo, že je oblast už čistá?
+3453	14.20|16.20|Už mě ta tvoje huba fakt unavuje, Guzzo.
+3454	16.30|19.20|Seržant to možná snášel, ale já nebudu. Rozumíš mi?
+3455	20.20|23.30|Jo. Rozumím. Seržante.
+3456	24.80|26.90|O tohle sis koledoval, Guzzo.
+3457	33.30|35.40|Co jsem slyšel, byl to pořádnej sprdunk.
+3458	36.10|41.30|Američané mají právo se zlobit. Tuhle řeku jsme měli|obsadit už před pár dny.
+3459	41.30|45.80|Velení je moc opatrné. Odvážnému štěstí přeje.
+3460	47.00|49.90|Těžko, když nám skopčáci drží konvoje pod palbou.
+3461	50.40|56.50|To skončí s naším příchodem, seržante. Skončí to,|až se tam dostaneme.
+3462	02.00|07.30|Bohatere! Kde je Bohater?
+3463	07.20|12.30|Ve Firefly. Myslí si, že se zadrhává řízení. Nezadrhává.
+3464	12.40|13.60|Snad máš pravdu.
+3465	15.30|21.10|Máme nové rozkazy. Teď obsadíme Mont Ormel.
+3466	21.00|23.70|My? Takže jenom my?
+3467	23.80|26.20|Kanaďané jdou hned za námi.
+3468	27.30|28.50|Takže jenom my.
+3469	28.40|30.10|Co je vlastně Mont Ormel?
+3470	30.90|31.90|Palcát.
+3471	02.00|04.00|Tak jo! Ke mně, nástup!
+3472	06.50|07.90|Tak jo. Dobrá práce.
+3473	08.30|09.00|Dixon.
+3474	09.10|10.50|Prapor, na vysílačce.
+3475	11.20|18.10|Dixon... dobře. Řeknu jim to. Ano. Děkuju, pane.
+3476	20.10|22.60|Mám pro vás dobrou a špatnou zprávu, hoši.
+3477	23.20|25.30|Kanaďané obsadili řeku Laison.
+3478	25.70|28.40|Poláci pronikli do Vimoutiers na severu.
+3479	28.60|33.80|Zkrátka, skopčáci jsou pěkně v pytli. Ustupují zpátky|k Chambois.
+3480	36.70|38.00|A ta špatná zpráva?
+3481	38.80|42.00|Chambois... tam jdeme teď my.
+3482	48.80|49.90|Je to sebevražda.
+3483	50.00|51.30|Nemáme na to dost lidí.
+3484	51.70|55.00|S takovou kuráží se až divím, že se vaše země|vůbec vzdala.
+3485	55.00|59.30|O kuráž tu nejde. Váš major Ingram je se vší|pravděpodobností mrtvý.
+3486	59.50|63.90|Kašlu na pravděpodobnost. Jestli je sebemenší šance,|že žije, dostanu ho ven.
+3487	63.90|66.00|Není žádná a zabijou i vás.
+3488	66.00|72.30|Nejen mě, Frantíku. Doyle jde se mnou. Jdeme, Doyle.|Uděláme to, i kdybychom na to měli být sami.
+3489	74.00|75.10|Nevím, co říkáte.
+3490	00.00|02.50|Isabelle! Ne!
+3491	11.00|15.40|Je mi to líto, Marceli. Byla to statečná holka.
+3492	24.30|26.60|Statečná jako každý z vás Maquis.
+3493	30.10|33.20|Hlavu vzhůru, muži. Jsou naši připraveni?
+3494	33.30|35.60|Může být někdo připravený na pochod do pekla?
+3495	35.70|38.00|Té osádce tanku dochází čas, seržante.
+3496	38.70|39.20|Pane!
+3497	43.00|47.60|Zpráva od velení. Poláci obsadili kótu 262, ale přišli|o radistu.
+3498	49.20|51.10|Máme větší problémy, vojíne!
+3499	51.60|56.20|Tohle je další, pane. Velení chce, abychom Polákům|poslali na pomoc radistu.
+3500	56.90|58.90|No tak běžte!
+3501	60.20|60.60|Pane?
+3502	61.10|64.40|Na co čekáte? Mont Ormel je nejmíň den jízdy odsud.
+3503	65.50|70.80|Ach, Barone, Barone, dělám vám laskavost. Jedna naše osádka|tanku se ztratila.
+3504	71.20|76.20|Jedeme je zachránit. Je to nebezpečná věc. U toho byste|být nechtěl.
+3505	77.30|84.20|Nejsem zbabělec, poručíku. Mám chránit vysílačku, naše jediné|spojení s velením, a...
+3506	84.40|88.70|Teď máte být vysílačkou Poláků. Odchod, vojíne.
+3507	91.30|93.70|Máte rozkazy, vojáku.
+3508	95.90|97.40|Nebyl jste na něj trochu tvrdý?
+3509	97.20|103.10|Mám větší starosti než tohle. Připravte se, naši chlapi|na nás čekají.
+3510	02.80|03.50|Co se děje?
+3511	04.30|06.50|Asi vadná rozbuška. Počkejte tady.
+3512	06.60|07.70|Seržante, ne, počkejte...
+3513	07.60|12.00|Jestli je vadná rozbuška, jsou vadné i nálože...|a všichni jsme mrtví.
+3514	12.10|12.70|Jonathane...
+3515	24.50|26.5|Je v pořádku! Poručíku! 
+3516	15.00|16.00|Ježíši...
+3517	27.00|29.50|Výborně! Cole! Můžete se postavit, vojíne?
+3518	30.00|32.00|Opatrně...
+3519	32.40|36.80|Bon, na chvíli jsme mysleli, že jsme vás ztratili.|Jako Callarda.
+3520	40.20|45.80|Navrhnu ho na Viktoriin kříž... a vás na povýšení.|Desátníku.
+3521	47.40|50.70|Tak jo! Někdo se spojte s velením!
+3522	50.90|56.20|Můžou poslat tanky přes St. Lambert. Pošleme Polákům|nějaké posily, co?
+3523	Kde jsou sakra ty posily?!
+3524	02.60|12.30|Je to tak. Utíkají. Dokázali jsme to. Dokázali!
+3525	12.50|14.40|Omlouvám se, že jsme přišli trochu pozdě.
+3526	14.70|16.70|Chci čas, abych posbíral své muže.
+3527	16.60|19.00|Myslel jsem, že jsem vaše družstvo viděl nahoře v sídle...
+3528	19.30|24.70|Ty mrtvé. Nechci, aby je pohřbili tady.|Chci je vzít domů.
+3529	25.00|26.80|To si rozhodně zasloužili.
+3530	27.50|30.00|Veliteli Jaccowiczi... jste v pořádku?
+3531	30.40|34.80|Brzy budu doma. Brzy se vzdají.
+3532	35.60|40.40|Skopčáci? To sotva, dokud mají kudy ven.
+3533	41.00|42.20|A to je kudy?
+3534	42.90|43.80|Chambois.
+3535	46.70|50.10|Dejte tam na tu pozici třicítku! Huxley! Sežeň další|pytle s pískem.
+3536	Od majora Holdena.
+3537	50.60|58.30|Od majora Holdena. Poláci a Kanaďané obsadili kótu 262.|Skopčáci ustupují. A pořádně.
+3538	58.90|59.90|Směrem k nám?
+3539	60.30|62.50|Do posledního, zatracení.
+3540	65.30|66.50|Budeme potřebovat víc munice.
+3541	23.0|29.0|Já jsem Guzzo. Jedno pravidlo: mrtvý jsi mi k ničemu.
+3542	33.1|36.0|Co to bylo za povzbuzení?
+3543	36.10|39.85|Jestli chcete inspiraci, vojíne... přečtěte si básničku.
+3544	42.00|46.90|Kanadské a americké posily pomáhají uzavřít Falaiskou kapsu
+3545	47.20|51.30|a odříznout ustupujícím německým vojákům všechny únikové cesty.
+3546	58.00|61.80|O čtyři dny později Spojenci osvobodí Paříž
+3547	62.30|66.00|a tím končí bitva o Normandii.
+3548	.2|2.9|Přidělili nás k rotě nahoře v živých plotech
+3549	3.9|10.4|a ta zrovna dostala pěkný výprask|na kótě číslo [všechno byla kóta s číslem]
+3550	10.7|14.5|nevím, 122 nebo tak... to bylo jedno.
+3551	15.1|17.3|Byli jsme jedni z prvních, kdo přišli jako náhrada,
+3552	19|22.8|a tím to celé začalo.
+3553	23.7|25.4|Byli jsme hluboko v živých plotech,
+3554	25.9|31.3|což je nejlepší místo na světě pro obranu a nejhorší|na světě pro útok,
+3555	32.1|35.4|zvlášť když jsou tam ti, na které útočíte, už rok nebo dva,
+3556	36|36.8|znají každý kout...
+3557	37.4|38.8|A všechno mají zastřílené...
+3558	39.7|43.4|Když jste seděli na jednom místě moc dlouho, dostali jste|minu do zadní kapsy,
+3559	43.6|45.3|levé nebo pravé, to bylo jedno.
+3560	47.6|48.4|Dokud jsme se odtamtud nedostali
+3561	48.6|55|a nevyrazili přes zemi s generálem Pattonem, viselo to|na vlásku...
+3562	57|62.7|První akce, kterou jsem fakt zažil, byl ostrov Seves a to... 
+3563	64.2|65.6|nebyla dobrá zkušenost.
+3564	67.1|70.1|Šli jsme přes Bourg-St-Leonard,
+3565	70.2|73|to si pamatuju, protože nás tam pořádně ostřelovali.
+3566	73.8|75.9|Fakt se snažili udržet průchod otevřený.
+3567	76.7|78.6|Falaiská kapsa bylo místo, kde 
+3568	79.1|83|tři nebo čtyři hlavní silnice vedly přes velké zvlněné kopce, 
+3569	83.2|85.1|oni jim říkali hory, my kopce.
+3570	85.6|87.4|Všechny vedly stejným místem 
+3571	87.8|91.6|u města Chambois, které tvořilo tu takzvanou kapsu, 
+3572	92.7|93.4|Falaiskou kapsu.
+3573	94|96.8|Snažili se z ní dostat všechno, co mohli.
+3574	98|100|Byl to nejhorší zmatek, jaký jste kdy viděli,
+3575	100.8|102.6|takový masakr jsem nikdy neviděl.
+3576	103.9|106.9|Postoupili jsme do města Chambois,
+3577	107.6|111.5|prošli jím a rozložili se na kraji sadu.
+3578	111.6|115.8|Dorazili jsme tam v noci a rozmístili kulomety, aby kryly pole,
+3579	115.9|119.3|odkud se dalo nejspíš čekat útok.
+3580	119.7|122.6|Přes pole byl slyšet velký hluk,|ale nepoznali jsme, co to je,
+3581	123.1|123.9|už se stmívalo.
+3582	124.3|127.8|Tak jsme se utábořili a šli spát, měli jsme za sebou dlouhou cestu.
+3583	128.9|132|Když jsme za úsvitu vstali, byl tam hluk ještě větší...
+3584	132.3|134.3|Najednou nám to došlo, 
+3585	134.5|135.7|když už jsme pořádně viděli, 
+3586	136.6|139.6|že všechen ten hluk dělají Němci!
+3587	140.6|145.1|A k tomu tam řadí tanky a staví děla.
+3588	145.5|150.8|No, začali jsme střílet na náklaďáky a auta a tak| a na lidi, které jsme viděli pobíhat.
+3589	151.5|152.5|Tanky manévrovaly...
+3590	153|155.3|a za chvíli jely přes pole na nás.
+3591	157.3|158.2|Jedna z věcí, které se naučíte,
+3592	159.5|164.2|je nestřílet kulomety ráže .30 na hodně velké tanky!
+3593	165|166|Má to několik důvodů...
+3594	166.6|167.9|Za prvé si vás všimnou...
+3595	168.7|170|což fakt nechcete.
+3596	170.8|174.4|Za druhé je to naštve... a to je ještě horší!
+3597	175.1|176.8|A za třetí to vůbec k ničemu není...
+3598	178.2|179.4|funguje jen to první a druhé.
+3599	180.3|183.1|Ale postříleli jsme pěchotu, která je podporovala...
+3600	183.8|184.4|to jsme mohli.
+3601	185.9|187|Pár náklaďáků za nimi
+3602	187.1|188.4|se nám podařilo zapálit,
+3603	189.7|193.2|ale když se tanky přiblížily, nemohli jsme dělat nic.
+3604	193.7|195.9|Poručík, co byl s námi,
+3605	196.2|196.9|a seržant říkali:
+3606	197.1|200.5|"Klid, klid... než budou úplně blízko."
+3607	201.5|202.6|Protože když jsou úplně blízko, 
+3608	203.2|204.7|moc dobře nevidí, 
+3609	205.5|207|a když jste jim postříleli pěchotu...
+3610	208.6|210.2|Počkali jsme, až byli skoro u nás,
+3611	210.3|212.1|skoro mezi námi, a pak jsme zdrhli.
+3612	212.6|215.7|Vrátili jsme se přes potok a rozložili se na farmě.
+3613	216.9|218.5|Tanky tam chvíli kroužily,
+3614	218.8|220.9|ale bez podpory byly zranitelné,
+3615	221.1|224|tak couvly a vrátily se přes pole.
+3616	224.8|227.5|Brzy se zase seřadily a vyrazily znovu
+3617	228.8|232.5|a my stříleli, na co se dalo, a pak zase zdrhli...
+3618	233.9|236.2|zpátky tam, kde jsme měli stíhače tanků.
+3619	237.9|241.8|Konečně nám došlo, že Shermany osmaosmdesátku nepřestřílejí.
+3620	242.6|244.7|Přivedli jsme je až k příkopu,
+3621	245.4|249.9|ale přes ten sad a všechny kůlny a věci tam neviděli.
+3622	251.1|252|Křičeli jsme na ně:
+3623	252.3|254|"Dostaňte ty tanky od nás!" A oni na to:
+3624	254.2|255.5|"Když je nevidíme, nemůžeme na ně střílet!"
+3625	257.1|258.2|No a pak přišel ten nápad, 
+3626	261.2|263.9|možná první příznak šoku nebo co, já nevím... 
+3627	266.6|269.9|"Já vidím, kde jsou, a vidím vás...
+3628	270.5|273.9|Když vám ukážu, kde jsou, vystřelíte naslepo?...
+3629	274.8|275.5|A pak to opravíme..."
+3630	277.4|278.1|A oni řekli: "Jasně."
+3631	278.5|281.8|Tak dobře, zaměřil jsem to sám a řekl:
+3632	281.8|283|"Vidíte tu malou budovu 
+3633	283.7|286|skoro celou z volně skládaných kamenů, 
+3634	286.5|288.2|hned za ní je velký tank."
+3635	288.9|291.1|"Zamiřte na mě a já se postavím do přímky,
+3636	291.5|292.6|pak uhnu z cesty (!)
+3637	293.8|294.8| a vy vystřelte."
+3638	295.4|296.1|Ti chlapi byli dobří... 
+3639	296.7|299.5|Poslali přes tu budovu protipancéřový granát
+3640	300.1|301.7|a za ním tříštivý.
+3641	304.5|306.5|Nikdy neparkovali na otevřeném místě,
+3642	306.4|308.6|stáli za keři nebo tak něco, 
+3643	309.2|315.1|a oni zničili dva tanky a třetí zahnali...| Takže to fungovalo.
+3644	309.2|315.1|a oni zničili dva tanky a třetí zahnali... |Takže to fungovalo.
+3645	316|319.1|Pořád jsem byl uprostřed,
+3646	320|320.9|připadal si pěkně chytrý, 
+3647	323|324.8|schovaný za jabloní.
+3648	327.2|329|No... třetí tank jsem neviděl,
+3649	329.2|331.9|nebo čtvrtý, nebo kolikátý to byl.
+3650	333.7|335.3|Střelil mě rovnou skrz tu jabloň... 
+3651	337.3|339.1|Francouzské jabloně nestojí za nic (!)
+3652	340.8|343.9|Kulka prošla stromem a skoro celou mou nohou,
+3653	344.1|346.6|aniž trefila něco důležitého.
+3654	348.8|351|Jaký je to pocit? Nedoporučuju ho, 
+3655	351.8|353.2|jako rána perlíkem,
+3656	354|356.3|a upřímně, nevěděl jsem, jestli nohu mám,
+3657	356.5|361.1|nemám, jestli je zlomená, nebo můžu běžet jako o život.
+3658	362.5|364.8|Tank jede za mnou, přestal střílet,
+3659	365.4|367|asi mě chtěl přejet, nevím,
+3660	367.7|369.3|možná myslel, že střílet už nemusí...
+3661	372.3|377.2|Rychlé rozhodnutí: buď poběžím jako o život, nebo je konec.
+3662	378.5|381.4|Vystřelil jsem odtamtud jako kulka.
+3663	382.4|385.3|Zaběhl jsem za roh budovy a spadl na další tank.
+3664	386.8|391.5|To je jedna z těch takzvaně veselých věcí, na které později|rádi vzpomínáte.
+3665	392.6|392.9|"BUM!"
+3666	393|397.1|Narazil jsem do té věci, musel to být hrozný rámus...
+3667	397.9|399.5|Spadl jsem, podíval se nahoru
+3668	399.6|404.2|a ve věži byl Němec a snažil se pochopit, co se děje...
+3669	404.3|406|Asi velitel tanku, myslím.
+3670	407.9|409.3|Jednou díkybohu za výcvik, 
+3671	409.4|414.5|pořád jsem měl pušku, vzpamatoval jsem se dřív než on a střelil ho.
+3672	414.7|419.6|On udělal "žuch" dolů do tanku a já "fííí" - zase - |zpátky k mámě. 
+3673	419.9|424.6|Máma, to byli ti dva stíhači tanků... A tank hned za mnou...
+3674	425.7|429.7|Říkali, že jsem byl tak patnáct metrů od příkopu
+3675	429.8|431.3|a "fííí", už jsem v něm byl.
+3676	432.2|437.9|Choulil jsem se mezi mrtvými koňmi, krávami a Němci|v potoce na dně.
+3677	438.5|442.5|Když se kouř rozplynul, zničili pár tanků,
+3678	445.1|447.2|ostatní poškodili, tak odjeli.
+3679	449.7|451.5|Slezli do příkopu a vytáhli mě...
+3680	452.4|455.5|Říkali, že mě museli polít vodou, než se ke mně|vůbec mohli přiblížit.
+3681	456.4|457.4|Jsem hluchý jako poleno.
+3682	459.7|460.7|Dostali mě nahoru,
+3683	461.1|467|prohlédli mě a kromě díry v noze jsem na tu rychlost,|jakou jsem přiběhl, nebyl na tom zle.
+3684	470.6|474.2|Umyli mě, šel jsem na obvaziště,
+3685	475.5|480.6|doktor na to plácl velkou náplast a řekl: |"Chcete do nemocnice?"
+3686	481.8|484.1|Já řekl: "Ne, ještě se můžu hýbat...!"
+3687	485.8|487.9|Když uzavřeli kapsu a začali brát zajatce,
+3688	488.1|493.6|jakmile jsme jim rozstříleli poslední tanky, |začaly se objevovat bílé vlajky.
+3689	494.3|496.7|Měli jsme spoustu zraněných a tak,
+3690	497.5|500.7|a problém byl, že když je poslali do nemocnice,|už jsme je nedostali zpátky.  
+3691	502.3|503.7|Hodně se na sebe upnete.
+3692	505.5|506.8|Říká se, že rodinná pouta jsou silná, 
+3693	507|512.3|ale pouta s lidmi, se kterými takhle sloužíte,|jsou snad nejsilnější ze všech.
+3694	.4|4.4|Když nás seřadili k postupu na Falaise,
+3695	5.8|9.9|měli jsme vepředu tankovou jednotku.
+3696	10.1|12.6|Včetně britských tanků Churchill, 
+3697	12.8|13.9|přivedli i ty,
+3698	14.1|19.5|a postavili tanky po deseti vedle sebe.
+3699	23|24.6|Churchilly měly plamenomety,
+3700	25.1|26.1|za sebou táhly nádrž,
+3701	26.6|28.3| obrněnou nádrž s hořlavinou.
+3702	29|30.2|Hadice vedla skrz tank, 
+3703	30.6|32.7|vepředu tu hořlavinu chrlily ven
+3704	33|35.8|a dostřelily na sto padesát až dvě stě metrů,
+3705	36.7|39.8|a ta hořlavina před nimi prostě všechno spálila.
+3706	42.5|49.4|Za nimi jely Shermany a pak| vozidla Bren Carrier,
+3707	49.5|51.8|to byla britsko-kanadská jednotka, 
+3708	52|55.6|celopásové obrněné vozy, nahoře otevřené.
+3709	58|60.4|Za nimi jela nepancéřovaná vozidla a v nich my všichni,
+3710	60.9|64.3| já byl vlastně v průzkumné četě, nemuseli jsme| být vepředu,
+3711	64.5|69.6|jeli jsme vzadu v nepancéřovaném voze jako| zbytek divize,
+3712	70.5|71.7| tedy aspoň zbytek Argyllů.
+3713	73.6|76.3|Tak jsme jeli v těch vozech rovnou přes krajinu,
+3714	76.4|77.8|asi třicet, čtyřicet kilometrů.
+3715	78.7|80.9|Bylo to prostě, já nevím, 
+3716	81.1|84.1|byla to legrace vidět to všechno seřazené a v pohybu.
+3717	86.4|87.8|Bylo to jako na Divokém západě, 
+3718	89|94.5|chlapi stříleli z pušek, hulákali| a užívali si to.
+3719	95.5|97.9|Vepředu mezitím spalovali Němce,
+3720	98|100.4|jak s těmi tanky jeli a brali to rovnou přes krajinu.
+3721	101.6|106.4|Byl to vážně pohled, jaký už asi nikdy neuvidím,
+3722	106.7|107.5|a taky neviděl.
+3723	108.5|110.9|Ale fakt to stálo za to vidět.
+3724	112.4|119.7|Obyčejný německý voják byl jako kdokoli jiný.|Byli to prostě chlapi.
+3725	121|124.5|Dalo se s nimi vyjít a někteří byli rádi,|že je zajali.
+3726	126.2|127|Ale ne SS.
+3727	127.3|128.4|Němečtí vojáci sami
+3728	128.7|130.3|se SS báli.
+3729	131.4|133.4|Protože když dostali rozkaz neustupovat, 
+3730	133.6|136.3|měli za sebou SS, aby dohlédli, že neustoupí.
+3731	136.4|137.8|Víte, stříleli i vlastní lidi.
+3732	138.8|142.9|Tuhle P38 jsem vzal jednomu důstojníkovi, byli jsme na pročesávání.
+3733	145.3|146.6|Chystal jsem se jít nahoru, 
+3734	147.1|149.8| byli jsme rozestavení asi padesát až sedmdesát| metrů od sebe, 
+3735	153|156.2|narazil jsem na cestu, příjezdovou cestu
+3736	156.6|160.8|do stodoly, a chtěl jsem se jít podívat,| jestli tam někdo není.
+3737	163.2|165.1|Najednou na mě někdo zavolal z příkopu: 
+3738	165.7|170.2|"Nechoďte tam, radši pojďte sem dolů ke mně."|  Hodně lámanou angličtinou.
+3739	172.2|174|Skočil jsem k němu do příkopu
+3740	175.1|179.6|a byl to veterinář. Studoval v Anglii.
+3741	182.7|184.3|Proto ta lámaná angličtina.
+3742	187.6|191.9|Vzal jsem mu pistoli a on řekl:
+3743	192.1|198|"V té stodole jsou tři esesáci a mě zabijou stejně|rychle jako vás."
+3744	199.1|201.8|Tak jsem párkrát vystřelil, aby přišli ostatní,
+3745	202.6|204|a dostali jsme ty tři esesáky ven.
+3746	206.2|209.2|Jeden z kluků tam hodil granát| a dostal je ven,
+3747	209.6|210.9|nikoho nezranil, ale dostal je ven.
+3748	212.1|216|Jindy, další den, jsme byli zase na pročesávání
+3749	216.6|218.4|a narazili jsme na celou četu SS.
+3750	219.5|221|Trochu jsme si s nimi zabojovali. 
+3751	221.3|222.8|Zabili jsme dva, než se vzdali.
+3752	225.1|225.8|Ale byli hrozní,
+3753	225.8|227.8|byli prostě fakt, ale fakt zlí.
+3754	228.5|231.2|Myslím, že se s nimi těžko jednalo.
+3755	231.9|234.9|Nebyli přátelští, nic, prostě fakt zlí.
+3756	236|236.8|Ve Falaiské kapse, 
+3757	237.3|239|když se Němci snažili prorazit,
+3758	239.2|243.7|to byl nejhorší výjev, jaký jsem kdy viděl| a jaký kdy chci vidět.
+3759	244.7|249.1|Němci se pořád snažili dostat ven| a oni je kosili i s koňmi,
+3760	249.6|250.8| Němci používali hodně koní, 
+3761	252.3|257.7|koně tam leželi na hromadách, těla taky| a oni se pořád snažili prorazit.
+3762	258.3|261.4|Byl to opravdu děsivý zážitek.
+3763	262.6|264.4|Byli jsme roztroušení po okolí...
+3764	265.8|268.2|Vlastně tam, kde jsme byli, 
+3765	270.2|272.7|pořád leželi Němci z předchozí bitvy.
+3766	273.2|276.2|A taky to bylo v noci 
+3767	276.5|279.4|a my byli vlastně kolem nějakého statku.
+3768	283.7|289|Později, když jsme Němce zastavili,
+3769	290.4|294.4|jsme se vraceli a byla taková tma, že jste si skoro|neviděli na ruku.
+3770	295.6|296.4|A nikdy nezapomenu, 
+3771	297|302|jak jsme s jedním chlapem šli zpátky ke stodole|a narazili přímo do krávy!
+3772	303.9|305|Vyděsila nás k smrti,
+3773	305.3|307.2| protože jsme nevěděli, že tam je.
+3774	307.8|309.2|Neviděli jsme ji, taková byla tma.
+3775	310.1|311.4|Bylo to neobvyklé, protože vždycky,
+3776	311.8|314.8|většinou, v noci něco vidíte, ale tohle byla hodně|tmavá noc.
+3777	316.6|320.1|Dostali jsme rozkaz se stáhnout, protože se vědělo,
+3778	320.3|322.6|že to Němci v jednu chvíli vzdali.
+3779	323.7|326.7|Než jsme došli do Německa, průzkumná četa|dost prořídla.
+3780	328.5|331|Z původních asi třiceti chlapů
+3781	331.3|335.9|nás v Německu bylo už jen kolem deseti.
+3782	336.9|338.7|Ztráty byly dost těžké.
+3783	342.6|347.9|Často říkám, že už bych to nikdy neudělal, nikdy|se znovu nepřihlásil. 
+3784	349.2|352.8|Ale tu zkušenost bych nevyměnil za nic, co jsem kdy měl,
+3785	352.9|353.8|za nic, co jsem kdy udělal.
+3786	354.1|356.6|Myslím, že těch pět let v armádě
+3787	358.1|364.1|mě naučilo víc, než bych se kdy naučil|v jakékoli škole.
+3788	.7|6.6|V tanku Sherman jsem byl střelec hlavního děla.
+3789	9.9|13.6|Celá posádka nás bylo pět - velitel tanku,
+3790	14.3|17.6|já jako střelec, pak nabíječ a radista
+3791	19.5|23.8|a dole vepředu řidič a druhý řidič, 
+3792	24.8|27.7|který měl dole taky kulomet.
+3793	28.5|36.9|Úplně na začátku jsem byl v bitvě nedaleko Caen.
+3794	38.8|39.9|Bylo to trochu "roztřesené"...
+3795	41.1|43.8|Po pár dnech si zvyknete.
+3796	45.1|49.8|Takže když vidíte zabité lidi, zabité vojáky, nereagujete.
+3797	50.8|53.9|Třesete se jen první den.
+3798	54.6|58.9|A potom už to nic není.
+3799	59.2|63.7|Protože jste jiný, myslím tím, že si zvyknete.
+3800	64.5|70|Dokud jsme nedošli na kótu 262 - Falaise... 
+3801	70.9|72.7|To bylo peklo.
+3802	74.7|80.5|Nevím, kolik vozidel jsme zničili, ztratili jsme|pět tanků.
+3803	81.7|86.7|Můj tank dostal dva protitankové zásahy 
+3804	86.8|94.6|a jeden trefil převodovku, odkud všude vytekl |olej
+3805	95|96.1| a začalo hořet.
+3806	96.9|99.8|Takže v tanku hořel olej, 
+3807	100.9|107.4|hlavní řidič byl mrtvý a druhý vedle něj|taky.
+3808	112.8|121.8|Byl jsem v šoku a neměl sílu cokoli udělat... 
+3809	122.1|124.1|Byl jsem napůl mimo a nevěděl, co dělat.
+3810	125.8|129|První se dostal ven nabíječ,
+3811	130|132.5|velitel z tanku vyskočil.
+3812	133.7|137.6|Nabíječ a radista vedle mě, ten se dostal ven.
+3813	138.3|142.9|Já se jen stěží dostal k věži, 
+3814	143.1|148|k otvoru nahoře, a on mi pomohl ven.
+3815	149|156.4|Chytil mě za paže a pomohl mě vytáhnout.
+3816	157.1|159.6|Ale nechal mě napůl viset.
+3817	160.6|165.3|Spadl, protože se sám popálil víc, plameny šlehaly|tím otvorem
+3818	165.8|168.8|a mně hořely nohy, než jsem se dostal ven.
+3819	170.3|172.8|Jednu věc si pamatuju dodnes...  
+3820	174|176.7|Na chvíli jsem přemýšlel: "Co je těžší?
+3821	177.6|180.7|Nohy, nebo hlava?"
+3822	181.7|184.8|Když budou těžší nohy, sklouznu zpátky.   
+3823	185.5|188|Neměl jsem sílu se pohnout...
+3824	188.4|191.1|Když hlava, tak možná...
+3825	191.6|198.9|Tak jsem spadl k tanku, ztratil paměť a vědomí|a to bylo všechno.
+3826	199.7|205.8|Když jsem se probral, byl jsem možná tři sta,
+3827	206.1|210.4|možná pět set metrů odtamtud v lese 
+3828	211.5|216.4|a někdo mě přikryl nějakou dekou.
+3829	217.4|224.1|Ale všude jsem měl krev a byl jsem popálený,|vlasy mi shořely.
+3830	224.2|227|Co ze mě zbylo, je na téhle straně.
+3831	227.6|234.6|Ale tahle strana byla úplně spálená, kalhoty|na jedné noze...
+3832	235.3|239.2|Zkrátka, nohy jsem měl hodně popálené.
+3833	240.4|243.9|Pár hodin jsem ležel, leželi jsme|v jednom parku,
+3834	245.6|251.5|leželi jsme v jednom parku, možná nás bylo|čtyřicet nebo třicet, 
+3835	252.5|253.3|a přišli Němci...
+3836	254|256.4|Kopali a trochu bili 
+3837	256.9|261.1| jednoho důstojníka, protože měli pocit, že umí|německy.  
+3838	264.2|269.5|Ptali se ho, jestli mluví německy a tak,|a on řekl:
+3839	269.7|274.2| "Ne, ne." Ale oni si s ním jen hráli a trvalo to|asi hodinu.
+3840	274.8|278.8|Pak konečně přišla naše jednotka a oni utekli.
+3841	282.6|291.8|Můj boj byl krátký, protože mezi Caen a Falaise|to bylo přes měsíc... 
+3842	293.2|295|A to bylo všechno...
+3843	60.00|64.00|Obsadit Palcát je jedna věc, teď ho musíme udržet.

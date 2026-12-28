@@ -1,0 +1,150 @@
+1194	Operace Totalize
+1195	Cesta na Falaise, Francie
+1196	1. srpna 1944
+1197	23:50
+1198	Vyčisti cestu od nepřátel.
+1199	Zlom odpor ve vesnici.
+1200	Připoj se ke konvoji.
+1201	Uteč z vinice.
+1202	Obejdi dělostřeleckou baterii.
+1203	Zmocni se osmaosmdesátek. (zbývají 3)
+1204	Zmocni se severovýchodní osmaosmdesátky.
+1205	Zmocni se jižní osmaosmdesátky.
+1206	Zmocni se severní osmaosmdesátky.
+1207	Vyčisti areál továrny od nepřátel.
+1208	Vyčisti jihozápadní roh.
+1209	Vyčisti severozápadní roh.
+1210	Vyčisti severovýchodní roh.
+1211	Vyčisti jihovýchodní roh.
+1212	Připrav areál továrny na protiútok.
+1213	Jeřábem zablokuj severozápadní vjezd.
+1214	Otevři ventil u severovýchodního vjezdu.
+1215	Umísti nálož u jihovýchodního vjezdu.
+1216	Ubraň areál továrny před protiútokem.
+1217	Umlč kulomety pálící na pěchotu.
+1218	Umlč minomety pálící na konvoj.
+1219	Umlč první kulomet.
+1220	Umlč druhý kulomet.
+1221	Umlč třetí kulomet.
+1222	Zastav první obsluhu minometu.
+1223	Zastav druhou obsluhu minometu.
+1224	Zastav třetí obsluhu minometu.
+1225	Cole.
+1226	Musím uznat, že je to sakra podívaná.
+1227	4|Radši koukejte na cestu.
+1228	Léčka! Pozor!
+1229	Léčka! Oči na stopkách!
+1230	5|Zastavte ty skopčáky, než nám hodí do Kangaroo granát!
+1231	4|Nepusťte ty skopčáky na dohoz granátu!
+1232	Pozor! Kangaroo není krytý!
+1233	4|Ať nám sem ti skopčáci nehodí granát!
+1234	Pozor! Granát!
+1235	Zlikvidujte ty granátníky!
+1236	Zlikvidujte ten Panzerschreck!
+1237	Panzerschreck! Okno vpravo nahoře!
+1238	Panzerschreck! V prvním patře!
+1239	Zastřelte toho s Panzerschreckem, vojáku!
+1240	V té stodole je osmaosmdesátka!
+1241	Osmaosmdesátka! Pozor!
+1242	Zlikvidujte obsluhu děla!
+1243	Obsluha děla! Zlikvidujte je!
+1244	Všichni ven!
+1245	Vysedat! Běžte!
+1246	Vysedat! Pohyb! Pohyb!
+1247	Vylezte! Pohyb!
+1248	Pohyb, Cole, nebo jste mrtvý!
+1249	Když tu zůstanete, zastřelí vás!
+1250	Ven z transportéru, Cole!
+1251	Pohyb, Cole! To je rozkaz!
+1252	7|Musíme z té vinice vypadnout! Hlavu dolů!|Kryjte se dýmovnicemi!
+1253	Na co čekáte?!
+1254	Běžte tou rourou!
+1255	Nebojte. Ta roura vás bude krýt.
+1256	Tiger! Za námi!
+1257	Pohyb! Pohyb! Pohyb!
+1258	Utíkejte! Tiger za námi!
+1259	Tiger za zády! Pryč odsud!
+1260	Naši! Lezou přes zeď!
+1261	Máme podporu!
+1262	Posily jsou tady!
+1263	Posily! Už bylo na čase!
+1264	8|Dobrá práce, muži! Skopčáci teď drží naše tanky! Musíme obejít|děla na tom hřebeni, aby naši mohli postoupit. Jdeme na to!
+1265	Zpátky!
+1266	Kryjte se!
+1267	Nálože umístěny!
+1268	8|Postupujte do kopce! Podpořte tanky! Cole! Situace je taková:|Musíme zajistit obě cesty nahoru. Jdete první.
+1269	5|Á, Baron. Chyběl jste nám. Dobře jsme se vyspali?
+1270	Poručíku! Poručíku!
+1271	Ale já... Pane, byl jsem u vysílačky...
+1272	Měl jste být u kulometu.
+1273	5|Ale... ale... Volal prapor. Skopčáci si zřídili velitelské stanoviště|v továrně kousek odsud.
+1274	Tak tam se postavíme protiútoku skopčáků. Nevytratí se tiše do noci. Ani vy byste neměl, Barone. Tak jo. Vyrážíme.
+1275	Je to tady! Vyčistěte ty budovy!
+1276	Prozkoumejte ty budovy!
+1277	Prohledejte ty budovy!
+1278	Vyčistěte tyhle budovy!
+1279	5|Dobrá práce, muži. Seržante Callarde, zajistěte vjezdy.
+1280	Provedu. Cole, jdete se mnou!
+1281	6|Dovnitř vedou čtyři cesty. Tři zablokujeme a skopčáci budou muset|jít tudy, kudy chceme my.
+1282	5|Dejte nálož dolů k patě. Já se postarám o vnitřek.
+1283	5|Já dám nálože dovnitř. Vy dejte jednu zvenku k patě.
+1284	4|Cole! Mám nápad! Otočte tím ventilem!
+1285	4|Cole! Otočte tím ventilem! Mám nápad!
+1286	4|Otočte tím ventilem! Mám plán!
+1287	4|Otočte tím ventilem a ustupte!
+1288	Ustupte!
+1289	5|Jestli tudy skopčáci zkusí poslat tanky, budou mít smůlu.
+1290	Zablokujeme tu díru.
+1291	Shoďte ten náklad sem! Budu vás krýt!
+1292	Použijte tamten jeřáb! Budu vás krýt!
+1293	Budu vás krýt! Shoďte ten náklad sem!
+1294	Budu vás krýt! Použijte jeřáb!
+1295	To je ono! Připravte se na protiútok!
+1296	A je to!
+1297	5|To jsou tři! Teď obsadíme zbylá dvě postavení.
+1298	Dobrá práce! Teď počkáme!
+1299	Už jedou! Hanomag od východu!
+1300	Hanomag na jihu!
+1301	Německé posily!
+1302	Posily! Nepovolte!
+1303	Mám nápad! Cole, kryjte mě!
+1304	Kryjte mě, Cole!
+1305	Ústup! Do hlavní budovy! Běžte!
+1306	Ustupte do hlavní budovy!
+1307	Ustupte do prostřední budovy!
+1308	Zpátky do továrny! Běžte!
+1309	Ustupte do továrny! Běžte! Běžte!
+1310	Továrna! Běžte do továrny!
+1311	Cole! Dejte na ty tanky nálože!
+1312	Cole! Zničte ty tanky!
+1313	Cole! Vyhoďte ty tanky do vzduchu!
+1314	Cole! Umístěte nálože na ty tanky!
+1315	[HOLD_USE] pro použití jeřábu.
+1316	[HOLD_USE] pro otočení ventilem.
+1317	[HOLD_USE] pro umístění výbušnin.
+1318	Zmocni se osmaosmdesátek. (zbývají 2)
+1319	Zmocni se osmaosmdesátek. (zbývá 1)
+1320	Zmocni se osmaosmdesátek. (zbývá 0)
+1321	Braň severovýchodní roh.
+1322	Ustup do továrny.
+1323	Kryj seržanta Callarda.
+1324	Odolej protiútoku, dokud nedorazí posily.
+1325	Panzerschreckem znič panzer.
+1326	Pomoz seržantu Callardovi umístit výbušniny na panzer.
+1327	Umísti výbušniny na Tiger.
+1328	Vyčisti prostřední budovu od nepřátel.
+1329	09.8|11.1|Poručíku! Poručíku!
+1330	11.4|13.0|Á, Baron. Chyběl jste nám.
+1331	13.6|14.5|Dobře jsme se vyspali?
+1332	14.7|17.8|Ale já... pane, já... byl jsem u vysílačky...
+1333	18.0|19.1|Měl jste být u kulometu!
+1334	19.7|21.0|Volal prapor...
+1335	21.1|24.1|Skopčáci si zřídili velitelské stanoviště v továrně kousek odsud.
+1336	25.5|28.4|Tak tam se postavíme protiútoku skopčáků!
+1337	5|Panzer! Severovýchodní budova!|Cole, vezměte Panzerschreck a zničte ho!
+1338	Došla nám munice do Panzerschrecku! 
+1339	5|Cole, obejděte ten Tiger a dejte na něj nálož! Přilákám jeho palbu.
+1340	5|Callarde! Dejte nálože na záď toho tanku. Cole, jděte s ním!
+1341	29.1|31.8|Nevytratí se tiše do noci.
+1342	33.0|34.2|Ani vy byste neměl, Barone!
+1343	35.1|36.8|Tak jo, muži! Vyrážíme!

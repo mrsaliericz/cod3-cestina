@@ -1,0 +1,113 @@
+2544	ANO
+2545	NE
+2689	NOVÁ HRA
+2690	POKRAČOVAT
+2691	VÝBĚR KAPITOLY
+2693	HRA VÍCE HRÁČŮ
+2694	HRA JEDNOHO HRÁČE
+2695	BONUSOVÝ MATERIÁL
+2696	ULOŽIT PROFIL
+2700	LEHKÁ
+2701	NORMÁLNÍ
+2702	TĚŽKÁ
+2703	VETERÁN
+2706	ZVUK
+2708	OVLÁDÁNÍ
+2725	TITULKY
+2732	ZAP.
+2733	VYP.
+2762	ULOŽIT A POKRAČOVAT
+2765	UKONČIT
+2783	RESTARTOVAT ÚROVEŇ
+2784	RESTARTOVAT OD KONTROLNÍHO BODU
+2785	ÚKOLY
+2786	POKROČILÉ MOŽNOSTI
+2787	HRA POZASTAVENA
+2788	~start POKRAČOVAT
+2789	~menu_back ZPĚT
+2790	POSTAVY
+2791	ZBRANĚ
+2792	VOZIDLA
+2794	BONUSOVÉ MATERIÁLY
+2804	PŘIHLÁŠENO MÍSTNĚ
+2805	PŘIHLAŠOVÁNÍ...
+2806	PŘIHLÁŠEN: 
+2809	NAČÍTÁNÍ
+2812	STISKNI START
+2822	~start NEBO ~menu_back POKRAČOVAT
+2824	POHYB
+2825	POHLED
+2827	KAPITOLA PRVNÍ
+2828	KAPITOLA DRUHÁ
+2829	KAPITOLA TŘETÍ
+2830	KAPITOLA ČTVRTÁ
+2831	KAPITOLA PÁTÁ
+2832	KAPITOLA ŠESTÁ
+2833	KAPITOLA SEDMÁ
+2834	KAPITOLA OSMÁ
+2835	KAPITOLA DEVÁTÁ
+2836	KAPITOLA DESÁTÁ
+2837	KAPITOLA JEDENÁCTÁ
+2838	KAPITOLA DVANÁCTÁ
+2839	KAPITOLA TŘINÁCTÁ
+2840	KAPITOLA ČTRNÁCTÁ
+2843	BONUSOVÉ MATERIÁLY ODEMČENY!
+2852	Nová hra spustí tažení od začátku.
+2853	Pokračovat spustí hru od posledního uloženého kontrolního bodu.
+2854	Výběr kapitoly umožní začít od začátku kterékoli dříve odemčené kapitoly.
+2855	PROFIL
+2856	VÝCHOZÍ
+2862	ROZLOŽENÍ PÁČEK
+2863	ROZLOŽENÍ TLAČÍTEK
+2873	SMAZAT
+2875	ZRUŠIT
+2877	ZAPNOUT
+2878	VYPNOUT
+2882	Nastavení hratelnosti.
+2883	Nastavení ovladače.
+2886	Nastavení zvuku.
+2887	Nastavení obrazu.
+2888	Určuje, zda má hra jednoho hráče automaticky ukládat postup.
+2889	Zobrazuje titulky ve filmech a herních scénách. Platí jen pro hru jednoho hráče.
+2890	Při vypnutí ti při míření na nepřátele nepomůže zaměřovací kříž. Platí jen pro hru jednoho hráče.
+2891	Při zapnutí budou spojenci označeni malou ikonou v zaměřovači. Platí jen pro hru jednoho hráče.
+2892	Zpomalí pohyb při míření na nepřátele, abys je mohl lépe sledovat. Platí pro hru jednoho i více hráčů.
+2893	MOŽNOSTI / OVLÁDÁNÍ
+2896	Zobrazí 4 různá rozložení páček a umožní jedno vybrat.
+2897	Zobrazí 4 různá rozložení tlačítek a umožní jedno vybrat.
+2898	Nastavení vodorovné citlivosti.
+2899	Nastavení svislé citlivosti.
+2900	Volba normálního nebo převráceného ovládání.
+2901	ALTERNATIVNÍ OVLÁDÁNÍ TANKU
+2917	MOŽNOSTI / ZVUK
+2918	VÝSTUP
+2919	HUDBA
+2920	EFEKTY
+2921	Volba zvukového výstupu.
+2922	Nastavení hlasitosti hudby.
+2923	Nastavení hlasitosti efektů.
+2925	MOŽNOSTI / OBRAZ
+2926	Nastavení poměru stran obrazu
+2931	~both_lr VYBRAT ~menu_back ZPĚT
+2932	POHYB VPŘED
+2933	ÚKROK \nVLEVO / VPRAVO
+2934	POHYB VZAD
+2935	POHLED NAHORU
+2936	POHLED DOLŮ
+2937	OTÁČENÍ \nVLEVO / VPRAVO
+2938	MOŽNOSTI / ROZLOŽENÍ PÁČEK
+2941	MÍŘENÍ
+2942	DALEKOHLED
+2943	HERNÍ MENU
+2944	STŘELBA
+2945	NABÍT / POUŽÍT
+2946	PŘIKRČIT / LEHNOUT
+2947	SKOK
+2948	VÝMĚNA ZBRANĚ
+2950	DÝMOVNICE
+2959	MOŽNOSTI / ROZLOŽENÍ TLAČÍTEK
+2966	MOŽNOSTI
+3844	POKRAČOVAT
+3845	RESTARTOVAT OD KONTROLNÍHO BODU
+4162	ZPĚT
+4907	NAČÍTÁNÍ...

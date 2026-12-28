@@ -1,0 +1,279 @@
+1821	PALCÁT
+1822	MONT ORMEL, FRANCIE
+1823	5:00
+1824	Braň frontovou linii.
+1825	Nech se od Kowalského vysadit na Firefly.
+1826	Znič blížící se nepřátelské tanky.
+1827	Sejdi se s ostatními na východní frontě.
+1828	Postupuj k severnímu bunkru.
+1829	Postupuj na západní frontu.
+1830	Jdi za Ulanem nebo Rudinským.
+1831	Běž s Ulanem do zákopů.
+1832	Kryj své družstvo.
+1833	Postupuj zákopem na západ.
+1834	Braň se německému postupu.
+1835	Pokračuj na západ.
+1836	Naváděj dělostřelbu pro vojína Barona.
+1837	Zadrž postup německé pěchoty.
+1838	Ustup na kótu 262.
+1839	Braň se, dokud nedorazí posily.
+1840	Chraň Ulana.
+1841	Nahlas souřadnice jižního dělostřelectva.
+1842	Připoj se k Papá Jackovi.
+1843	Běž k panskému sídlu.
+1844	Ukryj se v panském sídle.
+1845	Naváděj dělostřelbu z balkonu.
+1846	Nepusť panzery k zákopům.
+1847	Braň kótu 262.
+1848	[HOLD_BINOCS] pro použití dalekohledu
+1849	[VERB_ATTACK] pro přivolání palby
+1850	Míň mluvit, víc bojovat! K tankům!
+1851	Slyšeli jste ho! K tankům!
+1852	Bohatere! Do tanku!
+1853	Vlez do toho zatraceného tanku!
+1854	Do tanku! Pohyb!
+1855	Tank! Běž!
+1856	Dělej! Nemáme moc času!
+1857	Tank na jihu.
+1858	Cíl na jihu.
+1859	Tank na západě.
+1860	Cíl na západě.
+1861	Tank na východě.
+1862	Cíl na východě.
+1863	Tank vlevo od tebe.
+1864	Cíl vlevo!
+1865	Tank vpravo od tebe.
+1866	Cíl vpravo.
+1867	Soustřeď se na ten tank.
+1868	Zaměř ten tank.
+1869	Miř na ten tank.
+1870	Dostaň ten tank.
+1871	Ničí nám tanky.
+1872	Ať se každá rána počítá.
+1873	Každá rána se musí počítat.
+1874	Šetři munici.
+1875	Tank prorazil západní linii!
+1876	Skopčák prorazil západní linii!
+1877	Západní linie! Tank prorazil!
+1878	Západní linie! Skopčák právě prorazil!
+1879	Dostáváme zásahy!
+1880	Máme potíže!
+1881	Už to letí!
+1882	Máme těžké poškození!
+1883	Do zákopů! Běžte!
+1884	Musíme ze zákopů ven a připojit se k Papá Jackovi.
+1885	Připojte se k Papá Jackovi! Běžte!
+1886	Ven ze zákopů! Najděte Papá Jacka!
+1887	Musíme odsud a připojit se k Papá Jackovi!
+1888	Běžte na východ!
+1889	Běžte zákopem dolů!
+1890	Pryč odsud!
+1891	Musíme odsud pryč!
+1892	Skopčáci na západě!
+1893	Němci na dvanácti hodinách!
+1894	Zaplavují nám zákopy!
+1895	Němci postupují!
+1896	Dochází nám munice!
+1897	Ha! Koukejte, jak se krčí!
+1898	Nezastavujte! Pohyb!
+1899	Je jich moc! Berou nám kopec!
+1900	Všichni do zákopu!
+1901	Už to letí! Kryjte...!
+1902	Kowalski! Ty svině ho zabily!
+1903	Dostali i Papá Jacka!
+1904	Přežiju to. Pokračujte přes kopec!
+1905	Situace je taková: Musíme posílit západní křídlo, protože|skopčáci začínají prorážet.
+1906	Ale ten kulomet nás drží při zemi.
+1907	Zkusíme je vzít do kleští. Rozdělte se. Ulane, dolů zákopy. Rudinsky, kryj nás odstřelovačkou z těch křoví nahoře. Já vezmu Novaka a obejdu to z boku. Bohatere, podpoř Ulana, nebo Luckyho.
+1908	Odstřelovačka! Kryj nás palbou!
+1909	Vezmi si tuhle odstřelovačku!
+1910	Odstřelovačka. Snad máš dobrou mušku.
+1911	Použij tohle. Teď jsi odstřelovač, co?
+1912	Miř na skopčáky, co běží do kopce.
+1913	Zkus trefit ty, co běží do kopce.
+1914	Nepusť skopčáky do zákopů.
+1915	Ať se skopčáci nedostanou do zákopů.
+1916	Němci za námi!
+1917	Skopčáci postupují za námi!
+1918	Skopčáci nám jdou do zad!
+1919	Němci zezadu!
+1920	Pryč od té věže!
+1921	Drž se dál od děla toho tanku!
+1922	Kanaďané poslali radistu. Je na severním hřebeni.
+1923	Vojín Leslie Baron. Kanadská 4. obrněná, hlásím se...
+1924	Vysílačka funguje? Použij ji.
+1925	Němci jsou hned za mn...
+1926	Vysílačka. Potřebujeme dělostřelbu, hned. Bohatere, půjdeš s...
+1927	Baron. Leslie Baron.
+1928	Běž s tímhle Kanaďanem.
+1929	Nenechte ty tanky ujet!
+1930	Tanky nám ujíždějí!
+1931	Skopčáci nám ujíždějí!
+1932	Skopčáci jsou v pohybu!
+1933	Nepusťte ty tanky dál!
+1934	Víc doleva!
+1935	Potřebujeme víc palby vlevo!
+1936	Víc doprava!
+1937	Potřebujeme víc palby vpravo!
+1938	Běžte do druhého bunkru!
+1939	Druhý bunkr!
+1940	Přesuňte se do druhého bunkru!
+1941	Kryjte se v tom druhém bunkru!
+1942	Ústup!
+1943	Ustupte na kopec!
+1944	Na kopec!
+1945	Postupují! Ústup!
+1946	Skopčáci prorazili obranu!
+1947	Prorazili naši obranu!
+1948	Skopčáci jsou na úpatí kopce!
+1949	Jsou na úpatí kopce!
+1950	Polní nemocnice je pod palbou!
+1951	Chraňte polní nemocnici!
+1952	Zůstaň tady! Seženu pomoc!
+1953	Zůstaň! Zajistím krycí palbu!
+1954	Seženu pomoc! Zůstaň!
+1955	Hned se vrátím s pomocí!
+1956	Staví tam kulomety MG42! Tudy!
+1957	Na kopec, Bohatere!
+1958	Ustup ke kulometům, Bohatere!
+1959	Bohatere! Ústup ke kulometům!
+1960	Bohatere! Zpátky ke kulometům!
+1961	Na jihu postupují tanky!
+1962	Tanky na jihu!
+1963	Běž k nemocnici!
+1964	Běž na obvaziště!
+1965	Běž přes bunkry!
+1966	Projdi bunkry!
+1967	Probij se nahoru za bránu!
+1968	Běž po cestě nahoru!
+1969	Po cestě nahoru! Pohyb!
+1970	Běž k tomu kulometnému hnízdu!
+1971	Držte linii, dokud nedorazí posily!
+1972	Držte pozici, než se vrátí!
+1973	Držte dál! Získáváme půdu!
+1974	Držte se! Tuhle půdu nedáme!
+1975	Posily! Držte dál!
+1976	Držte se! Posily jsou na cestě!
+1977	Tak, Kanaďane, kde máš zbytek kamarádů?
+1978	Nebojte, zelené světlice brzy uvidíte.
+1979	Skopčáci táhnou přes Palcát. Musíme tenhle stupeň udržet.|Beru Gorského a Krola kolem kopce, budeme vás krýt palbou.
+1980	Bohatere! Ke mně!
+1981	Barone! Kryj se!
+1982	Musím navádět dělostřelbu! Bohatere! Ke mně!
+1983	Nehýbej se! Barone, zůstat tam je sebevražda!
+1984	Nejsem zbabělec! Své místo neopustím!
+1985	To tvoje místo za chvíli rozstřílejí na kusy!
+1986	Mám navádět dělostřelbu! Před tím neuteču!
+1987	Utíkáš před kulkami, ne před prací.
+1988	Já nikam neutíkám. Já se neboj...!
+1989	Hloupý Kanaďan! Je mrtvý, Bohatere! Ale jeho vysílačku snad zachráním.|Kryj mě!
+1990	Mám ji! Dávej mi cíle, Bohatere!
+1991	Co se stalo tomu Kanaďanovi?
+1992	Hloupost.
+1993	Škoda. Každý chlap by se hodil.
+1994	Myslím, že slyším, jak Kanaďané začínají prorážet.
+1995	Kanaďané jsou na cestě.
+1996	Snad tu Kanaďané budou brzy.
+1997	Kanaďané by tu radši měli být brzy.
+1998	Jestli Kanaďané nedorazí brzy, najdou tu už jen Němce.
+1999	Kanaďané by měli radši dorazit brzy.
+2000	Bohatere! Jdeme na Palcát krýt Kanaďany!|Jdeme!
+2001	Podívejte! Podívejte! Kanaďané prorážejí!
+2002	Kde jsou zelené světlice?
+2003	Záleží na tom?
+2004	Kanaďané měli ohlásit příchod zelenými světlicemi,|abychom...
+2005	To nejsou Kanaďané!
+2006	Ústup! Ustupte k domu!
+2007	Rudinsky! Lucky!
+2008	Je mrtvý, Ulane. A my budeme taky, když neustoupíme!
+2009	Ulane! Vezmi Bohatera a hlaste cíle z balkonu!
+2010	Bohatere! Ty a Ulan hlaste cíle z balkonu!
+2011	Ulane! Ty a Bohater běžte nahoru! Budeme vás krýt a vy hlaste cíle!
+2012	Bohatere! Ulane! Nahoru, hlásit cíle! Budeme vás krýt odsud!
+2013	Ulane! Naváděj dělostřelbu shora! Bohatere, běž s ním!
+2014	Potřebujeme dělostřelbu! Ulane! S Bohaterem hlaste cíle!
+2015	Tanky postupují!
+2016	Nepusťte tanky k úpatí!
+2017	Zastavte ty tanky!
+2018	Potřebujeme na ty tanky dělostřelbu!
+2019	Koukejte na úpatí kopce!
+2020	Hlídejte úpatí kopce!
+2021	Jsou moc blízko! Zabije to i nás!
+2022	Takhle blízko dopadneme jako Baron!
+2023	Rozbombardují i nás!
+2024	Takhle blízko jsme v dosahu!
+2025	To je konec! Jsme mrtví!
+2026	Jdeme dolů z kopce! Za mnou!
+2027	Za mnou! Dolů z kopce!
+2028	Dolů z Palcátu! Se mnou!
+2029	Bojujte dál! Dolů z Palcátu!
+2030	Jsem v pořádku, ale vysílačka je mrtvá.
+2031	Vysílačka je pryč!
+2032	Už nemáme podporu!
+2033	Přišli jsme o podporu!
+2034	Sakra! Vysílačka nefunguje!
+2035	Vysílačka je v háji!
+2036	Kde jsou Kanaďané?!
+2037	Kde jsou naše posily?!
+2038	Bojujte dál!
+2039	Nevzdávejte se!
+2040	Ulane, zavolej jim: Potřebujeme Kanaďany!
+2041	Tenhle kopec neztratíme!
+2042	Neustoupíme! Nevzdáme se!
+2043	Zelené světlice! Zelené světlice!
+2044	Kanaďané!
+2045	No to je dost!
+2046	Koukejte na to, hoši...
+2047	Braň úpatí Mont Ormelu
+2048	Uteč ze zákopů.
+2049	Běž na východ skrz německý postup
+2050	Dalekohledem vyhledej tanky na úpatí kopce
+2051	Zaměř tanky na západní cestě.
+2052	Zaměř tanky v severním průsmyku.
+2053	Uteč z východního bunkru.
+2054	Ustup k polní nemocnici.
+2055	Braň polní nemocnici.
+2056	Braň se postupu z jihu.
+2057	Ustup přes polní nemocnici.
+2058	Naváděj dělostřelbu pro Ulana.
+2059	Vstup s Ulanem do východních zákopů.
+2060	Zaměř tanky na poli.
+2061	Zaměř blížící se družstva.
+2062	Znič Panther na kopci
+2063	Přežij nepřátelský nápor.
+2064	[VERB_USE] pro vysazení na Firefly.
+2065	02.90|05.20|Už to letí! Kryjte se!
+2066	06.00|06.70|Kowalski!
+2067	07.50|09.80|Kowalski! Ty svině ho zabily!
+2068	09.80|11.50|Dostali i Papá Jacka!
+2069	11.50|16.80|Přežiju to. Pokračujte přes kopec!
+2070	01.40|06.90|Situace je taková: Musíme posílit západní křídlo,|protože skopčáci začínají prorážet.
+2071	06.90|08.90|Ale ten kulomet nás drží při zemi.
+2072	08.90|16.20|Zkusíme je vzít do kleští. Rozdělte se. Ulane, dolů zákopy.|Rudinsky, kryj nás odstřelovačkou z těch křoví nahoře.
+2073	16.20|21.10|Já vezmu Novaka a obejdu to z boku.|Bohatere, podpoř Ulana, nebo Luckyho.
+2074	03.00|06.10|Vojín Leslie Baron. Kanadská 4. obrněná, hlásím se...
+2075	06.10|07.60|Vysílačka funguje? Použij ji.
+2076	07.60|09.10|Němci jsou hned za mnou.
+2077	10.30|15.60|Vysílačka. Potřebujeme dělostřelbu, hned. Bohatere, půjdeš s...
+2078	15.60|17.60|Baron. Leslie Baron.
+2079	17.60|18.60|Běž s tímhle Kanaďanem.
+2080	01.90|03.70|Barone! Kryj se!
+2081	03.70|07.40|Musím navádět dělostřelbu! Bohatere! Ke mně!
+2082	07.40|11.80|Nehýbej se! Barone, zůstat tam je sebevražda!
+2083	11.80|15.00|Nejsem zbabělec! Své místo neopustím!
+2084	15.00|17.90|To tvoje místo za chvíli rozstřílejí na kusy!
+2085	17.90|22.00|Mám navádět dělostřelbu! Před tím neuteču!
+2086	22.00|25.30|Utíkáš před kulkami, ne před prací.
+2087	25.30|28.40|Já nikam neutíkám. Já se nebojím!
+2088	29.40|37.30|Hloupý Kanaďan! Je mrtvý, Bohatere! Ale jeho vysílačku|snad zachráním. Kryj mě!
+2089	01.80|05.70|Podívejte! Podívejte! Kanaďané prorážejí!
+2090	05.70|07.70|Kde jsou zelené světlice?
+2091	07.70|09.00|Záleží na tom?
+2092	09.00|13.50|Kanaďané měli ohlásit příchod zelenými světlicemi,|abychom...
+2093	15.60|17.70|To nejsou Kanaďané!
+2094	17.70|20.70|Ústup! Ustupte k domu!
+2095	Bohatere! Hlas cíle pro děla!
+2096	Poskytni Kanaďanům dělostřeleckou podporu
+2097	Zaútoč na Panther Panzerschreckem
+2098	[VERB_USE] pro vysazení na Firefly
+2099	[HOLD_ACTIVATE] pro vysazení na Firefly

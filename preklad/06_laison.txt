@@ -1,0 +1,101 @@
+1093	ŘEKA LAISON
+1094	POBLÍŽ FALAISE, FRANCIE
+1095	14. SRPNA 1944
+1096	Najdi minomety pálící na konvoj.
+1097	Kryj se se zbytkem družstva.
+1098	Zlikviduj Němce na břehu řeky.
+1099	Zlikviduj Němce za kopcem.
+1100	Připoj se k družstvu v truhlárně.
+1101	Zvol směr útoku.
+1102	Zaútoč na dům horní cestou.
+1103	Zaútoč na dům prostřední cestou.
+1104	Vyčisti prostor za domem.
+1105	Zlikviduj Němce v záloze.
+1106	Vyčisti postavení děl Flak 88.
+1107	Vyčisti a znič první postavení Flaku.
+1108	Vyčisti a znič druhé postavení Flaku.
+1109	Vyčisti a znič třetí postavení Flaku.
+1110	[HOLD_ACTIVATE] pro umístění výbušnin.
+1111	Probij se do kopce a vyčisti postavení minometů.
+1112	Zlikviduj Němce před zákopy.
+1113	Zlikviduj Němce v přední linii u minometů.
+1114	Vyčisti postavení minometů.
+1115	Znič a vyčisti vozový park.
+1116	Minometem znič cíle ve vozovém parku. (zbývají 3)
+1117	Minometem znič cíle ve vozovém parku. (zbývají 2)
+1118	Minometem znič cíle ve vozovém parku. (zbývá 1)
+1119	Minometem znič cíle ve vozovém parku.
+1120	[HOLD_ACTIVATE] pro vysazení.
+1121	Zlikviduj zbývající Němce ve vozovém parku.
+1122	Znič německé dělostřelectvo bránící přechod přes řeku.
+1123	Umísti výbušniny na tank Tiger.
+1124	Zlikviduj doprovod Tigeru.
+1125	Zlikviduj Němce před panským sídlem.
+1126	Zlikviduj Němce v panském sídle.
+1127	Zlikviduj Němce bránící Flak.
+1128	Připoj se k družstvu
+1129	Pohyb! Přes řeku!
+1130	Tlačte je dál!
+1131	Pohyb, nebo se utopíte!
+1132	Kupředu, muži!
+1133	Na druhou stranu! Běžte!
+1134	Callarde! Hoď na to postavení granát!
+1135	Provedu.
+1136	Ustupují za kopec! Držte se jich!
+1137	Oči na stopkách. Skopčáci můžou být hned za tím kopcem.
+1138	Mějte oči všude, hoši. Skopčáci se můžou schovávat hned|za tím hřebenem.
+1139	Barone!
+1140	Ano, pane. Cokoli potřebujete, pane.
+1141	Potřebuju, abyste občas vystřelil ze své zbraně.|Zapojte se do boje, vojáku.
+1142	Ale já... Nechtěl jsem riskovat, že trefí vysílačku.
+1143	Vaše starost o majetek Jeho Veličenstva je obdivuhodná, ale ať vás|nevyřadí z celé války, vojíne.
+1144	Tak, rozdělíme se na dvě...
+1145	Skopčáci!
+1146	Situace je taková: V tom domě před námi se to Němci jen hemží. Půlka družstva na něj zaútočí, zbytek ho obejde zleva po té cestě. Cole, jdete první... Allez!
+1147	Postupujte dál!
+1148	Pokračujte!
+1149	Jen dál!
+1150	Útočí na konvoj dole u řeky. Barone, Petersone, jděte|s ním! Callarde, Cole, vy se mnou
+1151	Musíme ta postavení vyčistit!
+1152	Vyčistěte ta postavení!
+1153	Pozor na ty dvaačtyřicítky!
+1154	Bacha na ty dvaačtyřicítky!
+1155	Dobrá práce, Cole! Obsaďte ten kopec!
+1156	Výborně, Cole! Postupujte na ten kopec!
+1157	Postupujte k postavení minometů!
+1158	Jen dál! Zničte ty minomety!
+1159	Cole! Palte na ten vozový park!
+1160	Cole! Zničte ten vozový park!
+1161	Cole! Pošlete pár min na ty náklaďáky!
+1162	Cole! Zamiřte na ty náklaďáky!
+1163	Tiger! Kryjte se!
+1164	Tank! Kryjte se!
+1165	Cole! Dejte nálože na záď toho Tigeru!
+1166	Cole! Dejte nálože zezadu na ten tank!
+1167	Konvoj by se měl pokoušet přejet řeku kousek před námi.
+1168	Tlačte dál kupředu. Zlomte každý odpor.
+1169	Pokračujte, muži.
+1170	Konvoj by měl být před námi.
+1171	Tamhle jsou ty osmaosmdesátky! Postupujte!
+1172	Flak, co drží konvoj, je u toho domu!
+1173	Musíme vyčistit ten dům a vyřadit Flak 88!
+1174	Vyčistěte ten dům! Zničte ten Flak 88!
+1175	Vyčistíme dům, zničíme Flak a konvoj může jet!
+1176	Tamhle je osmaosmdesátka! Zlikvidujte obsluhu!
+1177	Střílejte na obsluhu té osmaosmdesátky!
+1178	To je to dělo! Střílejte na obsluhu!
+1179	Zlikvidujte obsluhu osmaosmdesátky!
+1180	Tak jo, muži, nástup!
+1181	Dobrá práce, Cole. Výborně. Baron by se od vás mohl učit.
+1182	Naše tanky mají volnou cestu, brzy bude celá oblast naše.
+1183	02.20|03.00|Barone!
+1184	04.10|06.00|Ano, pane. Cokoli potřebujete, pane.
+1185	06.70|10.50|Potřebuju, abyste občas vystřelil ze své zbraně.|Zapojte se do boje, vojáku.
+1186	10.50|13.10|Ale já... Nechtěl jsem riskovat, že trefí vysílačku.
+1187	13.10|18.80|Vaše starost o majetek Jeho Veličenstva je velmi obdivuhodná,|ale ať vás nevyřadí z celé války, vojíne.
+1188	19.20|24.20|Situace je taková: V tom domě před námi se to Němci jen hemží.
+1189	24.20|28.90|Půlka družstva na něj zaútočí, zbytek ho obejde zleva po té cestě.
+1190	29.00|31.30|Cole, jdete první... Allez!
+1191	02.70|04.60|Tak jo, muži, nástup!
+1192	10.20|14.80|Dobrá práce, Cole. Výborně. Baron by se od vás mohl učit.
+1193	17.90|22.30|Naše tanky mají volnou cestu, brzy bude celá oblast naše.

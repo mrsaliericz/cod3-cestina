@@ -1,0 +1,127 @@
+1344	ČERNÝ BARON
+1345	ST. AIGNAN-DE-CRAMESNIL, FRANCIE
+1346	8. SRPNA 1944
+1347	12:30
+1348	Drž se své bojové skupiny.
+1349	Znič co největší část prchajícího německého konvoje.
+1350	Znič tanky Panzer IV.
+1351	Obejdi a znič tanky Tiger.
+1352	Vyčisti farmu od německé pěchoty.
+1353	Zabij Černého barona!
+1354	Skopčáci ustupují!
+1355	Koukejte, jak ti zbabělci utíkají!
+1356	Zbabělí skopčáci utíkají!
+1357	Chtějí utéct, ale my je stejně dostaneme!
+1358	Pobijeme je všechny!
+1359	Nenechte je utéct!
+1360	Za Polsko!
+1361	Tři panzery!
+1362	Á! Konečně pořádný boj!
+1363	Konečně je do čeho střílet!
+1364	Pozor! Skopčáci našli odvahu!
+1365	Další čtyři!
+1366	Další skupina!
+1367	Další tanky!
+1368	Další panzery!
+1369	Jeden je dole!
+1370	Jeden je pryč!
+1371	Zbývá jeden!
+1372	Ještě tři!
+1373	Zbývají tři!
+1374	Zbývají dva!
+1375	Ještě dva!
+1376	Vlevo!
+1377	Vpravo!
+1378	Pozor!
+1379	Dostaňte ty svině!
+1380	Chcípněte, skopčáci!
+1381	Všechny je postřílím!
+1382	4|Pozor, hoši! Tigery mají nejtlustší kůži a nejostřejší zuby!
+1383	Bohatere! Doprava! Doprava! Obejdeme je!
+1384	Doleva!
+1385	Doprava!
+1386	Ne, Bohatere! Rovně je to sebevražda!
+1387	4|Bohatere, ne! Čelně to nepřežijeme!
+1388	Doprava, Bohatere! Doprava!
+1389	Doleva, Bohatere! Doleva!
+1390	Děkujeme!
+1391	Konečně! Pomoc!
+1392	Zaměřte toho skopčáka!
+1393	Zničte ten tank!
+1394	Teď! Pal!
+1395	Palte na ten Tiger!
+1396	Není čas! Střílej!
+1397	Střílej!
+1398	Dochází nám čas!
+1399	Co to?
+1400	Panzerschreck!
+1401	Úhybný manévr!
+1402	Zničte ta děla!
+1403	Zaměřte ta děla!
+1404	Opětujte palbu!
+1405	Protitanková palba! Pozor!
+1406	Richterův tank!
+1407	Černý baron!
+1408	Chci si na Richtera vystřelit!
+1409	Tank té zrůdy Richtera!
+1410	Stůjte! Počkejte na leteckou podporu!
+1411	Letecká podpora je na cestě! Čekejte!
+1412	Trpělivost. Letecká podpora je na cestě.
+1413	Počkejte na leteckou podporu!
+1414	Jo!
+1415	Ha!
+1416	To je odplata, skopčáci!
+1417	Zbabělec utíká!
+1418	Za ním!
+1419	Ustupuje!
+1420	Jen dál! Nenechte Richtera utéct!
+1421	Přišel čas pomsty!
+1422	Teď si Richter Poláky zapamatuje!
+1423	Pozor. Tady jsou lidi.
+1424	Opatrně. Je tu těsno.
+1425	Pozor. Tady je těsno.
+1426	Opatrně. Tady je málo místa.
+1427	Tlačte dál!
+1428	Nenechte Richtera utéct!
+1429	Ne, neutečeš nám, Richtere!
+1430	To je všechno, co umíš, skopčáku?!
+1431	4|Vidíte ho? Je na druhé straně těch budov!
+1432	4|Na druhé straně těch budov! Máme ho!
+1433	4|Na druhé straně těch budov! Je čas!
+1434	Je to Richter! Objeďte ty budovy!
+1435	Objeďte to! Richter nás ještě nevidí!
+1436	Objeďte ho! Jeďte!
+1437	Tanky!
+1438	Pozor! Máme společnost!
+1439	Pozor na ty tanky!
+1440	Tanky vlevo!
+1441	Objeďte ty budovy!
+1442	Vezměte to kolem těch budov!
+1443	Objeďte to!
+1444	Hřbitov! Příhodné.
+1445	Tady Richtera pohřbíme!
+1446	Prásk, bum! Zamiřte na ty nádrže!
+1447	Nádrže s palivem! Střílejte na ně!
+1448	Střílejte na nádrže s palivem!
+1449	Nádrže s palivem! Zaměřte je!
+1450	Palte dál! Ještě není konec!
+1451	Ještě máme munici! Střílejte dál!
+1452	Ještě není konec! Pal!
+1453	Nevzdáme se! Střílejte dál!
+1454	Střílejte dál! Zasáhněte je!
+1455	Bojujeme dál! Střílejte!
+1456	[USE_LEFT_STICK_NOLEGACY] pro jízdu a zatáčení tanku.
+1457	[USE_RIGHT_STICK_NOLEGACY] pro otáčení věže a míření.
+1458	[HOLD_ALIGNTURRET] pro srovnání tanku podle věže.
+1459	Ikona tanku u kompasu ukazuje natočení věže vůči korbě.
+1460	[VERB_COAXIAL] pro střelbu z kulometu.
+1461	[VERB_ATTACK] pro výstřel z děla.
+1462	Ukazatel pod zaměřovačem zobrazuje průběh nabíjení děla.
+1463	Tlačítkem R3 přepneš pohled kamery.
+1464	Stiskem pravé páčky přepneš pohled kamery.
+1465	Stiskem pravé páčky přepneš pohled kamery.
+1466	Sherman M4A3
+1467	Pronásleduj Barona městem.
+1468	Objeď prostřední budovu a dostaň se Baronovi do boku.
+1469	Zamiř na záď Baronova tanku a pal!
+1470	V té budově jsou Němci! Zabijte ty svině!

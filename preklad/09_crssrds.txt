@@ -1,0 +1,86 @@
+1471	KŘIŽOVATKA
+1472	LE BOURG ST. LEONARD, FRANCIE
+1473	18. SRPNA 1944
+1474	Najdi si úkryt.
+1475	Postupuj s družstvem po cestě.
+1476	Projdi městem.
+1477	Zachraň družstvo pod palbou.
+1478	Obejdi opevněný dům.
+1479	Zachraň Dixona.
+1480	Setkej se s Huxleym.
+1481	Znič německé Flakvierlingy.
+1482	Probij se k protiletadlovým dělům.
+1483	Postupuj ke křižovatce.
+1484	Vyčisti dům přes ulici.
+1485	Zlom odpor na křižovatce.
+1486	Vyčisti dvůr.
+1487	Přiveď Dixonovi zdravotníka.
+1488	Vyčisti přízemí.
+1489	Zabij granátníky skrz proražený strop.
+1490	Vezmi schody útokem a vyčisti první patro.
+1491	Zlikviduj zbylou pěchotu u děl.
+1492	Zadrž postup Němců, než Dixona ošetří.
+1493	Tak to byla naše cesta ven.
+1494	Nemá někdo světlice?
+1495	Nečekal jsem, že nás dostanou vlastní bomby.
+1496	Ne nadarmo se tomu říká "přátelská palba".
+1497	A do háje.
+1498	Skvělé načasování!
+1499	Mají ty chlapy v mířidlech!
+1500	Obejděte je! Pohyb!
+1501	Nicholsi! Pálí jak šílení! Přestaň spát!
+1502	Tudy je to moc horké, Nicholsi!
+1503	Ten kulomet moc pálí, Nicholsi! Musíme to obejít!
+1504	Ten kulomet má cestu pod palbou! Najdi jinou cestu!
+1505	Zablokováno. Budeme muset najít jinou cestu.
+1506	Hledejte jinou cestu ven.
+1507	Dixon! Zasáhli Dixona!
+1508	Zasáhli Fazekase! Myslím, že je mrtvý!
+1509	Aaa!
+1510	Kriste! Pryč od toho okna!
+1511	Ty pitomej, lehkomyslnej parchante!
+1512	Nehýbej se.
+1513	Máme raněného! Máme raněného! Okamžitě potřebujeme zdravotníka! Přepínám! Nejbližší zdravotník je přes půl města. Můžete ho dostat k nám? Přepínám. Vypadá to dost zle. Asi ho nemůžeme přenést.
+1514	Hej, chlapi, tady jsme!
+1515	Fakt bys měl do polní nemocnice.
+1516	Na to zapomeň, doktore. Díky. Seberte se! Vyrážíme!
+1517	Vyber si cestu.
+1518	Zatracení skopčáci mají naše děla.
+1519	Už ne dlouho. Situace je taková: Zkusíme je vzít do kleští. Jeden tým půjde přes ty domy. Druhý půjde ulicí. Třetí to vezme přes ten dvůr. Nicholsi, jdeš první.
+1520	Tak jo. Nástup.
+1521	Zase zatracenej sklep.
+1522	Je tu pekelné vlhko.
+1523	Věděl jsem, že to město nedají tak lehko.
+1524	Berou roha!
+1525	Ustupují!
+1526	Tlačí nás zpátky!
+1527	A už se nevracejte!
+1528	Tak jo! Ke mně! Nástup!
+1529	Tak jo. Dobrá práce.
+1530	Dixon.
+1531	Prapor na vysílačce.
+1532	Dixon... Dobře. Řeknu jim to. Ano. Děkuju, pane.
+1533	08.90|10.80|Zatracení skopčáci mají naše děla.
+1534	10.80|12.70|Jo, ale už ne dlouho.
+1535	12.70|16.60|Situace je taková: Zkusíme je vzít do kleští.
+1536	16.60|23.60|Jeden tým půjde přes ty domy. Druhý půjde ulicí.|Třetí to vezme přes ten dvůr.
+1537	23.60|25.60|Nicholsi, jdeš první.
+1538	01.10|02.70|Tak to byla naše cesta ven.
+1539	02.70|04.30|Nemá někdo světlice?
+1540	08.70|11.00|Nečekal jsem, že nás dostanou vlastní bomby.
+1541	11.00|13.30|Ne nadarmo se tomu říká "přátelská palba".
+1542	16.30|18.00|A do háje.
+1543	19.30|20.60|Skvělé načasování!
+1544	02.20|04.30|Dixon! Zasáhli Dixona!
+1545	04.30|05.80|Pryč od toho okna!
+1546	06.00|09.60|Sakra! Ty pitomej, lehkomyslnej parchante!
+1547	10.00|11.70|Dobře, nehýbej se.
+1548	14.00|18.50|Máme raněného! Okamžitě potřebujeme zdravotníka! Přepínám!
+1549	20.30|21.90|Do prdele!
+1550	22.60|25.10|Můžete ho dostat k nám? Přepínám!
+1551	26.10|29.40|Vypadá to dost zle. Asi ho nemůžeme přenést.
+1552	30.80|35.00|Zadržte je! Klidně tím skopčáckým kulometem!
+1553	36.10|37.20|Zdravotník!
+1554	39.00|42.00|Vypadá dost zle. Vykrvácí nám!
+1555	13.70|16.30|Fakt bys měl do polní nemocnice.
+1556	17.60|24.80|Na to zapomeň, doktore. Díky. Seberte se! Vyrážíme!

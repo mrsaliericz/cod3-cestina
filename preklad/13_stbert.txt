@@ -1,0 +1,210 @@
+2100	[HOLD_USE] pro sebrání páčidla
+2101	Koridor smrti
+2102	St. Lambert Sur Dives, Francie
+2103	20. srpna 1944
+2104	14:00
+2105	Najdi a zachraň pohřešovanou osádku tanku.
+2106	Odraz německou léčku.
+2107	Zaútoč na stodolu.
+2108	Uteč na bezpečnější místo.
+2109	Braň se nepřátelům.
+2110	Běž na dvorek.
+2111	Zaútoč na dvorek.
+2112	Prozkoumej tank Sherman.
+2113	Uteč na bezpečné místo.
+2114	Najdi cestu ze dvora.
+2115	Zlikviduj německou pěchotu.
+2116	Setkej se s osádkou tanku.
+2117	Vyjdi na ulici.
+2118	Zneškodni první kulomet v budově.
+2119	Zneškodni druhý kulomet v budově.
+2120	Zneškodni kulomet na střeše přes ulici.
+2121	Sejdi se s ostatními v hostinci.
+2122	Znič 1. minomet.
+2123	Braň hostinec.
+2124	Projdi budovami a obejdi Tiger.
+2125	Otevři dveře páčidlem.
+2126	Odsuň regál, který blokuje východ.
+2127	Seskoč do sklepa.
+2128	Zajisti sklep.
+2129	Nastraž výbušninu.
+2130	Ukryj se na bezpečném místě.
+2131	Zlikviduj Němce útočící na hostinec ze severu.
+2132	Zlikviduj Němce útočící na hostinec z jihu.
+2133	Vylom dveře.
+2134	Znič 2. minomet.
+2135	Znič 3. minomet.
+2136	Skopčáci! Zlikvidujte je!
+2137	Stůjte, muži. Slyšíte to, seržante?
+2138	V té stodole něco je. Zní to německy.
+2139	Tiger!
+2140	Kryjte se! Kryjte se!
+2141	Kryjte se za stodolou!
+2142	Ústup! Za stodolu!
+2143	Běžte za stodolu!
+2144	Kryjte se stodolou!
+2145	To je naše podpora!
+2146	Tabernak! Postupujte dál! Pohyb!
+2147	Honem, pojďte sem!
+2148	Cole! Pojďte sem!
+2149	Pojďte sem, Cole!
+2150	Pojďte sem! Pohyb!
+2151	To je ten tank! Prozkoumejte ho, Cole!
+2152	Tamhle je ten tank! Cole. Průzkum.
+2153	Náš pohřešovaný tank. Cole. Prozkoumejte ho.
+2154	Ten tank. Cole. Podívejte se, jestli někdo přežil.
+2155	Sakra, náš Sherman je v háji!
+2156	Do zákopu! Honem!
+2157	Do příkopu, Cole!
+2158	Cole, do příkopu!
+2159	Cole, do zákopu!
+2160	Do zákopu, Cole!
+2161	Velitel toho tanku je vytrvalý.
+2162	Ten Tiger je vytrvalý.
+2163	Ten tank se jen tak nevzdá, co?
+2164	Velitel toho tanku je pěkně umanutý.
+2165	Jsme tu jako na střelnici! Do toho domu!
+2166	Pryč z otevřeného prostoru! Do toho domu!
+2167	K tomu domu! Pohyb!
+2168	Do toho domu! Běžte!
+2169	Hele! Jeden z osádky tanku!
+2170	Tamhle je jeden z osádky tanku!
+2171	Vypadá to na jednoho z osádky tanku!
+2172	Skvělé načasování! Pomoc se bude hodit!
+2173	Říkali jsme si, kdy dorazí kavalerie!
+2174	Líp jste to načasovat nemohli!
+2175	Konečně! Někdo od nás!
+2176	Seržante. Rád vidím, že jste v pořádku.
+2177	Skopčákům za to vděčit nemusím. Zato tady vašemu muži moc.
+2178	Cole je dobrý chlap. To jste všichni, kdo přežili?
+2179	7|Skopčáci vzali zajatce. Drží je v hostinci kousek odsud, mezi|dvaačtyřicítkami. Nemohli jsme se k nim dostat.
+2180	Teď vám pomůžeme my.
+2181	Cole! Otevřete ty dveře.
+2182	Cole! Otevřete tyhle dveře!
+2183	Použijte tamtu sekeru!
+2184	Vezměte tu sekeru a na ty dveře s ní!
+2185	Honem, Cole! Skopčáci tu budou každou chvíli!
+2186	Máchněte tou sekerou! Němce máme za zády!
+2187	Použijte tu sekeru! Němci tu budou každou vteřinu!
+2188	Na co čekáte?! Použijte tu sekeru!
+2189	Vypadá to, že Tiger uvízl.
+2190	Vypadá to, že tam ten Tiger uvízl.
+2191	Přímo se tam nedostaneme. Musíme je obejít.
+2192	Cole! Jdete s námi.
+2193	Výborně, Cole.
+2194	Dobrá práce, Cole.
+2195	Dobrá práce. Ještě jeden.
+2196	Skvěle. Ještě jeden.
+2197	Velmi dobře. Teď ten druhý.
+2198	Pěkně! Jděte na ten druhý!
+2199	Přes ulici je kulomet!
+2200	Nahoře na střeše! Další kulomet!
+2201	Pořád tu jsou nějaké dvaačtyřicítky! Zničte je!
+2202	Ještě vám zbývají dvaačtyřicítky! Zničte je!
+2203	Sraz v hostinci! Pohyb!
+2204	Ustupte do hostince! Běžte!
+2205	Pojďte! Hostinec je čistý!
+2206	Hostinec je čistý! Ke mně!
+2207	Hostinec je zajištěný. Nástup!
+2208	Výborně, Cole! Teď do hostince.
+2209	6|Seberte zbraně a munici. Zaujměte pozice.|Někdo kryjte to okno.
+2210	Pane.
+2211	Co je?
+2212	6|No... máme, pro co jsme přišli, pane. Tedy tu osádku tanku.|A říkal jsem si...
+2213	Vyklopte to, vojíne. Tlačí mě čas.
+2214	Říkal jsem si, proč se nestahujeme, pane.
+2215	Protože tohle město dobudeme.
+2216	Já... Myslel jsem, že na to nemáme dost lidí, pane.
+2217	9|Dejte těm tankistům zbraně a máme. Poláci uvízli na Mont Ormelu a drží ten kopec zuby nehty. Budou potřebovat posily a ty musí projít tímhle městem. Rozumíte?
+2218	Minomety! Tři obsluhy!
+2219	Zlikvidujte je!
+2220	Skopčákům se ten nápad asi nelíbí!
+2221	Hodili dýmovnice!
+2222	Dávejte pozor!
+2223	Buďte ve střehu!
+2224	Pozor!
+2225	Házejí dýmovnice!
+2226	Mějte oči všude!
+2227	Oči na stopkách!
+2228	Soustřeďte se, hoši!
+2229	Nepřátelé uvnitř!
+2230	Skopčáci jsou tady!
+2231	Lezou okny!
+2232	Hlídejte okna!
+2233	Okno vpravo!
+2234	Okno vlevo!
+2235	Skopčáci vpravo!
+2236	Skopčáci vlevo!
+2237	Zadní část hostince!
+2238	Přední část hostince!
+2239	Vzadu!
+2240	Vepředu!
+2241	Běžte doleva!
+2242	Běžte doprava!
+2243	Teď jdou zepředu!
+2244	Jsou ve dveřích!
+2245	Posily zepředu!
+2246	Prorazili přední dveře!
+2247	Prorazili předek!
+2248	Skopčáci zepředu!
+2249	Skopčáci v předních dveřích!
+2250	Dostali se přes přední dveře!
+2251	Němci jsou v hostinci!
+2252	Skopčáci jsou v hostinci!
+2253	Ustupují!
+2254	Utíkají před námi!
+2255	Máme je! Přidejte!
+2256	Tlačte na ně!
+2257	Za nimi!
+2258	Nepovolujte!
+2259	Máme je!
+2260	Dokážeme to!
+2261	Držte se jich!
+2262	Běžte za nimi!
+2263	Ven z hostince! Vyčistěte ulici!
+2264	Ven za nimi! Vyčistěte ulici!
+2265	Musíme ten Tiger obejít!
+2266	Cole! Jdete s námi! Doprava! Jdete první!
+2267	Ulice je moc nebezpečná! Do té budovy!
+2268	Vraťte se! Je to moc nebezpečné!
+2269	Dveře jsou zatlučené! Najděte něco, čím je vylomit!
+2270	Na ty dveře použijte páčidlo!
+2271	Najděte páčidlo!
+2272	Je to slepá ulička! Dveře jsou zablokované!
+2273	4|Za knihovnou jsou dveře! Odsuňte ji!
+2274	Na co čekáte? Odsuňte tu knihovnu!
+2275	Honem do vedlejší místnosti!
+2276	Vedlejší místnost, honem!
+2277	To páčidlo! Na ty dveře s ním!
+2278	Páčidlo! Použijte ho!
+2279	Za knihovnou jsou dveře! Odsuňte ji!
+2280	Dolů! Do sklepa!
+2281	5|Vypadá to, že ze sklepa udělali muniční sklad.
+2282	6|Opatrně se střelbou. Jedna zbloudilá kulka a celé to tu|vyletí do vzduchu.
+2283	Ten Tiger je přímo nad námi.
+2284	Myslím, že ten Tiger je přímo nad námi.
+2285	5|Je tu dost výbušnin, abychom je odrovnali nadobro.
+2286	Dobrý nápad. Dejte nálož na ty sudy.
+2287	Honem! Nemáme moc času!
+2288	Už je dlouho neudržíme! Nastražte bombu!
+2289	Pohyb, Cole! Umístěte ty nálože!
+2290	Dochází nám čas, Cole!
+2291	01.30|03.10|Seržante. Rád vidím, že jste v pořádku.
+2292	04.10|07.90|Skopčákům za to vděčit nemusím. Zato tady vašemu muži moc.
+2293	11.40|20.30|Skopčáci vzali zajatce. Drží je v hostinci kousek odsud,|mezi dvaačtyřicítkami. Nemohli jsme se k nim dostat.
+2294	20.30|21.90|Teď vám pomůžeme my.
+2295	00.60|04.10|Seberte zbraně a munici. Zaujměte pozice.|Někdo kryjte to okno.
+2296	04.60|05.00|Pane.
+2297	05.00|05.60|Co je?
+2298	05.60|08.60|No... máme, pro co jsme přišli, pane. Tedy tu osádku tanku.|A říkal jsem si...
+2299	08.30|10.00|Vyklopte to, vojíne. Tlačí mě čas.
+2300	09.60|11.80|Říkal jsem si, proč se nestahujeme, pane.
+2301	11.50|13.20|Protože tohle město dobudeme.
+2302	12.90|15.20|Já... Myslel jsem, že na to nemáme dost lidí, pane.
+2303	15.10|21.10|Dejte těm tankistům zbraně a máme. Poláci uvízli na Mont Ormelu|a drží ten kopec zuby nehty.
+2304	21.10|28.20|Budou potřebovat posily a ty musí projít tímhle městem.|Rozumíte?
+2305	03.50|06.10|Vypadá to, že ze sklepa udělali muniční sklad.
+2306	06.50|09.10|Je tu dost výbušnin, abychom je odrovnali nadobro.
+2307	09.70|11.90|Dobrý nápad. Dejte nálož na ty sudy.
+2308	08.00|11.00|Cole je dobrý chlap... to jste všichni, kdo přežili?
+2309	22.9|25.0|Cole, otevřete ty dveře!

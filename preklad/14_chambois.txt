@@ -1,0 +1,223 @@
+2310	UZAVŘENÍ KAPSY
+2312	13:00
+2313	[HOLD_ACTIVATE] pro vysazení
+2314	Braň Chambois.
+2315	Braň se z ulice.
+2316	Braň se kulometem ráže .30.
+2317	Ustup.
+2318	Ustup na místo srazu.
+2319	Braň místo srazu.
+2320	Ustup do kostela.
+2321	Sejdi se s ostatními před kostelem.
+2322	Zlikviduj útočící Němce.
+2323	Přesuň se.
+2324	Přesuň se na jižní okraj města.
+2325	Braň jižní okraj města.
+2326	Zadrž Němce.
+2327	Chraň Guzza před kulometem, než označí cíle.
+2328	Zachraň Guzza.
+2329	Postupuj s Dixonem.
+2330	Kryj Dixona.
+2331	Zlikviduj zbývající nepřátele.
+2332	Přesuň se na sever.
+2333	Vyraz s družstvem.
+2334	Kryj vojáka s protitankovou zbraní.
+2335	Zlikviduj Němce na křídle.
+2336	Připoj se ke spřátelenému družstvu.
+2337	Zatlač Němce zpátky.
+2338	Přesuň se na severní okraj města.
+2339	Munici! Potřebujeme víc munice!
+2340	Kde je munice?!
+2341	Potřebuju zásobník!
+2342	Soustřeďte palbu!
+2343	Kde je sakra dělostřelectvo?!
+2344	Za dvě minuty!
+2345	Jdou další!
+2346	Pořád jdou další!
+2347	Dělostřelectvo za minutu!
+2348	Za minutu začne pálit dělostřelectvo!
+2349	Dělostřelectvo za třicet vteřin!
+2350	Ještě třicet vteřin do dělostřelby!
+2351	Držte dál!
+2352	Vydržte, než přijde podpora!
+2353	Vydržte! Podpora je na cestě!
+2354	Podpora je na cestě! Držte se!
+2355	Tak jo, chlapi, dobrá práce, ale přijdou další.
+2356	Chlapi, moc si nevěřte. Skopčáci se jen tak nevzdají.
+2357	Tak jo, nabít a oči na stopkách. Přijdou další.
+2358	Tak jo, ať nikdo neusne. Tak lehké to nebude.
+2359	Třicítka v tom domě potřebuje střelce!
+2360	Někdo k té třicítce!
+2361	V tom domě je třicítka!
+2362	Dostane se někdo k té třicítce v domě?!
+2363	Jo! Tumáte, zatracení skopčáci!
+2364	Udavte se tím!
+2365	Tak co, chutná vám to?!
+2366	Přesně tak! Tumáte, vy zkur...
+2367	Koho to dostalo? Koho to dostalo?! Hlaste se!
+2368	6|Huxley! Teď sem pošlou tanky.|Najdi nám protitankové zbraně! Pohyb!
+2369	Musíme vydržet, než se Huxley vrátí!
+2370	Držte pozici! Huxley se vrátí s tou bazukou!
+2371	Huxley se vrací! Držte pozici!
+2372	Vydržte, než se Huxley vrátí!
+2373	Kde je sakra Huxley s tou bazukou?
+2374	Ústup! Ustupte na místo srazu!
+2375	Držte tuhle pozici!
+2376	Nebojte, chlapi! Kavalerie je tady!
+2377	Do krytu! Kryjte se!
+2378	Do kostela! Poklusem! Pohyb! Guzzo! Zařiď nám leteckou podporu!
+2379	Vstávej, nebo jsi mrtvý!
+2380	Potřebujeme leteckou podporu, hned! Značíme svou pozici dýmem.
+2381	Není teď blbá chvíle říct, že mám klaustrofobii?
+2382	Drž hubu, Huxley.
+2383	Zůstaň se mnou, kámo...
+2384	Ameryčan. Co s námi? Co s námi udělat?
+2385	Pro začátek tě naučíme anglicky, Adolfe. A teď drž hubu.
+2386	Zabijou nás! Naše vlastní bomby!
+2387	4|Má pravdu. Jestli se to stane znovu, končím s voláním letecké podpory...
+2388	Ne, bude to dobrý. Jen klid, jo?
+2389	Tamhle je naše cesta ven!
+2390	A teď pojďme najít ten panzer!
+2391	Aspoň naše bomby trefily něco užitečného.
+2392	Počkat. Slyšíte něco?
+2393	5|To je rota Baker! Na druhé straně města potřebují posily.
+2394	Slyšeli jste! Poklusem! Pohyb!
+2395	Vy jste od devadesáté?
+2396	Tudy?
+2397	Ten chlap nás zavede k rotě Baker!
+2398	Rota Baker potřebuje posily. Ten chlap nás k nim zavede.
+2399	Někdo vezměte odstřelovačku!
+2400	Potřebujeme další leteckou podporu!
+2401	Opakuju: Na naši pozici postupují tanky!|Potřebujeme leteckou podp...
+2402	Sakra! Zasáhli vysílačku!
+2403	Nemá někdo světlice?
+2404	Zapomeň na to. Když půjdeš značit cíle světlicemi, zabijou tě.
+2405	Hele, lepší než aby mě přejely ty tanky. Dej mi ty světlice.
+2406	5|A koukej se rychle vrátit. Sežeňte mi spojku!|Cíle značíme světlicemi!
+2407	Guzzo! Krycí palbu! Vrať se, Guzzo!
+2408	Kryjte Guzza! Letadla zničí všechno u těch světlic!
+2409	A teď se vrať, ty idiote!
+2410	Do prdele!
+2411	Guzzo je na zemi!
+2412	Zasáhli Guzza!
+2413	Postřelili Guzza!
+2414	Guzzo je postřelený!
+2415	Někdo zničte ten kulomet!
+2416	Musíme zničit ten kulomet!
+2417	Ten kulomet drží Guzza při zemi!
+2418	Ten kulomet má Guzza v mířidlech!
+2419	Ten kulomet Guzza rozseká!
+2420	Musíme zničit ten kulomet, než Guzza zabije!
+2421	Kryjte Guzza!
+2422	Nicholsi! Kryj Guzza!
+2423	Guzzo má potíže!
+2424	Guzzo tam leží na ráně!
+2425	6|Nicholsi! Guzzo leží hned vedle světlice! Musíme ho dostat pryč,|než přiletí letadla! Za mnou!
+2426	Dělej, Nicholsi! Možná je to blbec, ale je to náš blbec. 
+2427	Nicholsi! Na tohle nemáme čas!
+2428	Sakra, Nicholsi, Guzzovi dochází čas!
+2429	Pohyb, Nicholsi!
+2430	Dělej, Nicholsi! On by to pro tebe udělal!
+2431	Poklusem, vojíne! Letí další vlna!
+2432	Pohyb! Další nálet zasáhne Guzza!
+2433	Dělej! Další nálet nepřežije!
+2434	Pohyb! Bomby se blíží!
+2435	To byla pěkná pitomost, Guzzo.
+2436	Jako bych to nevěděl.
+2437	Dělej, Nicholsi!
+2438	Zůstaň s námi, Nicholsi!
+2439	Nicholsi! Dělej!
+2440	Zpátky k barikádě, Nicholsi!
+2441	Zpátky k družstvu, Nicholsi!
+2442	Klid, chlapče. Pojď, pomalu si lehni, jo?
+2443	ÁÁÁ!
+2444	Dixon je na zemi!
+2445	Zasáhli Dixona!
+2446	Postřelili seržanta!
+2447	Seržant je postřelený!
+2448	Zdravotník! Zdravotník! Dixon je postřelený!
+2449	Kde je sakra ten zdravotník?!
+2450	Zdravotník je mrtvý!
+2451	Ty neumřeš... No tak, Dixi...
+2452	McCullin... McCullin...
+2453	Neumřeš jako on, Dixi...
+2454	McCullin ti vzkazuje... mám ti vyřídit... Že máš jít|do háje. Ale jsi dobrej, Guzzo. Jsi dobrej.
+2455	Dejte mi někdo obvaz na nohu.
+2456	Kdo tady velí?
+2457	Co potřebujete, vojíne?
+2458	5|Skopčáci ustupují. Vaše družstvo potřebují na druhé straně města,|ať je vyženete.
+2459	Jdete s námi. Palebná síla se bude hodit.
+2460	Vy ostatní, doplňte munici. Výstroj nechte tady. Jen zbraně a náboje.
+2461	Situace je taková: Zničíme ten tank. Bazuka ulicí.|Družstvo přes domy vlevo. Nicholsi, jdeš první.
+2462	Skopčáci chtějí naše obejít! Jdeme!
+2463	Připojte se k tomu druhému družstvu!
+2464	5|Dobrá práce. Skopčáci se naposled tlačí na východní straně města.|Tak ať to odsýpá.
+2465	Nalevo právě prošlo družstvo!
+2466	Soustřeďte se na náš úsek! Bravo má západ!
+2467	Nepusťte je přes město!
+2468	Zadržte je!
+2469	Naši jim musí být hned za zadkem!
+2470	Naši musí být hned za nimi!
+2471	Přidejte!
+2472	Už je skoro máme!
+2473	Skoro!
+2474	Utíkají!
+2475	Dělejte!
+2476	Chlapi! Koukejte!
+2477	Braň severní okraj města.
+2478	Zlikviduj německé obsluhy minometů.
+2479	Znič německé obrněné vozy.
+2480	Znič německé tanky Tiger.
+2481	Braň Chambois a čekej na posily.
+2482	01.60|03.20|Munici! Potřebujeme víc munice!
+2483	03.10|04.20|Kde je munice?!
+2484	04.20|04.90|Potřebuju zásobník!
+2485	04.80|05.70|Vpravo!
+2486	06.00|07.60|Soustřeďte palbu!
+2487	08.40|09.90|Kde je sakra dělostřelectvo?!
+2488	10.90|12.40|Jdou další!
+2489	01.20|03.30|Potřebujeme další leteckou podporu!
+2490	03.60|09.30|Opakuju: Na naši pozici postupují tanky!|Potřebujeme leteckou podp...
+2491	09.60|11.30|Sakra! Zasáhli vysílačku!
+2492	11.20|12.80|Nemá někdo světlice?
+2493	12.80|15.70|Zapomeň na to. Když půjdeš značit cíle světlicemi, |zabijou tě.
+2494	15.70|18.80|Hele, lepší než aby mě přejely ty tanky.|Dej mi ty světlice.
+2495	19.40|24.10|A koukej se rychle vrátit. Sežeňte mi spojku!|Cíle značíme světlicemi!
+2496	03.30|04.80|Vstávej, nebo jsi mrtvý!
+2497	05.40|10.00|Potřebujeme leteckou podporu, hned! Značíme svou pozici dýmem.
+2498	11.80|13.20|Zůstaň se mnou, kámo...
+2499	13.90|16.30|Ameryčan. Co s námi udělat?
+2500	16.20|18.60|Pojedeš domů v rakvi, Fritzi!
+2501	20.60|23.70|Zabijou nás! Naše vlastní bomby!
+2502	23.50|27.20|Má pravdu. Jestli se to stane znovu,|končím s voláním letecké podpory...
+2503	27.20|28.70|Ne, bude to dobrý. Jen klid, jo?
+2504	29.60|30.70|Tamhle je naše cesta ven!
+2505	04.30|06.10|Kde je sakra ten zdravotník?!
+2506	06.10|07.30|Zdravotník je mrtvý!
+2507	07.30|08.20|Sakra!
+2508	09.40|09.70|Dixi...
+2509	09.70|12.00|McCullin... McCullin...
+2510	12.00|12.90|Zapomeň na něj, Dixi...
+2511	12.90|15.20|McCullin ti vzkazuje...
+2512	15.20|16.90|Neumřeš jako on.
+2513	16.90|20.30|...mám ti vyřídit... Že máš jít do háje.
+2514	20.30|21.50|Zůstaň se mnou, Dixi.
+2515	21.50|23.20|Ale jsi dobrej, Guzzo.
+2516	23.30|25.20|Dixi, no tak, kámo.
+2517	26.10|28.50|Do prdele!
+2518	32.90|35.30|Dejte mi někdo obvaz na nohu.
+2519	35.30|36.60|Kdo tady velí?
+2520	37.70|39.00|Co potřebujete, vojíne?
+2521	39.00|43.00|Skopčáci ustupují. Vaše družstvo potřebují na druhé|straně města, ať je vyženete.
+2522	45.20|47.80|Jdete s námi. Palebná síla se bude hodit.
+2523	49.10|54.50|Vy ostatní, doplňte munici. Výstroj nechte tady.|Jen zbraně a náboje.
+2524	00.00|02.10|To byla pěkná pitomost, Guzzo.
+2525	01.20|04.70|Klid, chlapče. Pojď, pomalu si lehni. Dobrý?
+2526	07.40|10.90|Zdravotník! Zdravotník! Dixon je postřelený!
+2527	[VERB_ATTACK] pro výstřel z Paku 43
+2528	Pravou páčkou míříš nahoru a dolů. \n Levou páčkou se otáčíš doleva a doprava.
+2529	Pravou analogovou páčkou míříš nahoru a dolů. \n Levou analogovou páčkou se otáčíš doleva a doprava.
+2530	Pravou páčkou míříš nahoru a dolů. \n Levou páčkou se otáčíš doleva a doprava.
+2531	Věnováno statečným mužům a ženám, kteří bojovali a padli
+2532	při průlomu z Normandie. Vaše odvaha a oběť vydláždily
+2533	cestu ke svobodě v Evropě.

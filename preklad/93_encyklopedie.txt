@@ -1,0 +1,175 @@
+3937	KONCEPTY
+3938	Zamčeno
+3939	~updown PŘEPNOUT ~menu_back ZPĚT
+3940	~menu_back Zpět
+3941	~both_lr PŘEPNOUT ~cross CELÁ OBRAZOVKA ~menu_back ZPĚT
+3942	~updown PŘEPNOUT ~cross PŘEHRÁT ~menu_back ZPĚT
+3943	Výtvarný styl
+3944	Koncepty postav
+3945	Koncepty úrovní
+3946	FILMY
+3947	Finále
+3948	SPOJENCI
+3949	OSA
+3950	~both_lr PŘEPNOUT ~menu_back ZPĚT
+3951	Samonabíjecí puška ráže .30-06
+3952	M1, dílo Johna Garanda, byla silná, přesná a spolehlivá. Používala osvědčený náboj .30-06 a byla první samonabíjecí puškou ve vojenské výzbroji.
+3953	S granátometem M7
+3954	Granátomet M7 se nasazuje na bajonetový výstupek přes ústí hlavně a umožňuje z M1 Garand střílet 3,5palcové kumulativní granáty s křidélky.
+3956	Odstřelovací puška ráže .30-06 s optikou
+3957	Přesná a silná opakovací puška s účinným dostřelem 550 metrů. Kvůli umístění optiky nad závěrem se náboje musí vkládat po jednom.
+3959	Opakovací puška ráže .303
+3960	Opora britské armády za druhé světové války. Opakovací puška na 10 nábojů je odolná, přesná a spolehlivá.
+3961	Opakovací puška ráže .303 s optikou
+3962	Odstřelovací puška vycházející ze standardní opakovací pušky. Účinný dostřel 730 metrů.
+3964	M1918A2, ráže .30-06
+3965	Automatická puška Browning byla odolný plně automatický lehký kulomet družstva s odnímatelným zásobníkem na 20 nábojů.
+3967	Zákopová brokovnice ráže 12
+3968	Silná opakovací brokovnice ráže 12 na šest nábojů, kterou americké jednotky poprvé dostaly za první světové války k čištění zákopů. Zblízka drtivá.
+3970	Lehký kulomet ráže .303
+3971	Vychází z českého lehkého kulometu ZB vz. 26. Shora se nasazuje zahnutý zásobník na 30 nábojů. 450 ran za minutu, dostřel 270 metrů.
+3973	Samopal ráže .45 ACP
+3974	"Tommy Gun" střílel rychlostí 700 ran za minutu. Válečné M1A1 měly tyčové zásobníky na 20 nebo 30 nábojů a dostávali je hlavně důstojníci a poddůstojníci.
+3976	Samopal ráže 9 mm
+3977	Rychlá a levná zbraň pro britská vojska po Dunkerku. Sten měl vodorovný zásobník na 32 nábojů ráže 9 mm, takže mohl používat ukořistěnou německou munici.
+3979	Kulomet ráže .30
+3980	Spolehlivý, vzduchem chlazený kulomet s pásovým podáváním, který používaly americké jednotky za druhé světové války. 400-600 ran za minutu, účinný dostřel 900 metrů.
+3982	Kulomet ráže .50
+3983	Browning M2 je vzduchem chlazený těžký kulomet s pásovým podáváním, navržený po první světové válce pro vozidla a letadla. 550 ran za minutu, účinný dostřel 2000 metrů.
+3985	Kulomet ráže .303
+3986	Původně letecký kulomet, který britská SAS montovala po dvojicích na džípy pro bleskové přepady. Typický bubnový zásobník na 60/100 nábojů.
+3988	Raketomet ráže 2,36 palce
+3989	Bezzákluzová protitanková zbraň, která z trubky střílí 1,6kg kumulativní rakety. Byla nepřesná a nejlépe se hodila na vzdálenost do 110 metrů.
+3990	MARK II A1 "ANANAS"
+3991	Tříštivý granát
+3992	Ruční granát přezdívaný "ananas" kvůli rýhovanému povrchu. Po vytažení pojistky a uvolnění páky ho lze chvíli podržet, než vybuchne.
+3993	PROTIPĚCHOTNÍ MINA
+3994	Protipěchotní mina
+3995	Snadno přenosná munice, která brání pěchotě ve vstupu. Zakopaná a zakrytá mina vybuchne při tlaku na roznětku. Smrtící okruh 30 metrů.
+3997	Ráže .45 ACP 
+3998	Samonabíjecí pistole, kterou americká armáda zavedla před první světovou válkou. Silná a odolná M1911 má v zásobníku sedm nábojů. Účinný dostřel 15 metrů.
+4000	Houfnice ráže 105 mm
+4001	Standardní střední polní houfnice amerických sil za druhé světové války. Střílí tříštivotrhavou munici ráže 105 mm. Dostřel 10 500 metrů.
+4003	Opakovací puška ráže 7,92 mm
+4004	Standardní německá opakovací puška druhé světové války. Silná a přesná, ale pomalá. Vnitřní zásobník na pět nábojů se plní z pásku. Účinný dostřel 460 metrů.
+4005	Opakovací puška ráže 7,92 mm s optikou
+4006	Čtyřnásobná optika zvyšuje přesnost Kar 98k, ale brání použití nábojového pásku, takže se pět nábojů vkládá po jednom. Účinný dostřel 900 metrů.
+4007	Opakovací puška ráže 7,92 mm s granátometem
+4008	V podstatě Kar98k s nástavcem Schiessbecher, "střelecím pohárkem", který se nasazuje na ústí hlavně a zvláštním nábojem vystřeluje 30mm puškový granát.
+4010	Samonabíjecí puška ráže 7,92 mm
+4011	První úspěšná samonabíjecí puška německé armády za druhé světové války. Vychází z ukořistěných ruských pušek Tokarev SVT40. Rychle se nabíjí odnímatelným zásobníkem na 10 nábojů.
+4013	Útočná puška ráže 7,92 mm (Kurz)
+4014	První útočná puška na světě používala zkrácený německý náboj 7,92 mm v odnímatelném zásobníku na 30 nábojů. 500 ran za minutu. Dostřel 300 metrů.
+4016	(Fallschirmjägergewehr 42) 7,92 mm
+4017	Automatická puška vyvinutá pro německé výsadkáře po invazi na Krétu. Boční odnímatelný zásobník na 20 nábojů. 900 ran za minutu. Účinný dostřel 500 metrů.
+4018	(Maschinenpistole 40) samopal ráže 9 mm
+4019	Nechvalně známý samopal, který německá armáda hojně používala za druhé světové války. Odnímatelný zásobník na 32 nábojů. 500 ran za minutu. Účinný dostřel 100 metrů.
+4020	(Maschinengewehr 34) kulomet ráže 7,92 mm
+4021	Německá armáda ho zavedla roku 1934 jako podpůrnou zbraň družstva. Pás nebo buben s náboji 7,92 mm. 900 ran za minutu. Účinný dostřel 1000 metrů.
+4023	(Maschinengewehr 42) kulomet ráže 7,92 mm
+4024	MG42 z lisované oceli, proslulý typickou kadencí 1200 ran za minutu, měl nahradit MG34. Pásové podávání.
+4025	Protitankový raketomet ráže 88 mm
+4026	Protitankový raketomet pro opakované použití podle ukořistěných amerických bazuk. Střílí rakety ráže 88 mm, které prorazí 200 mm pancíře. Účinný dostřel 180 metrů.
+4028	Raketomet
+4029	Šestihlavňový raketomet, kterému spojenečtí vojáci pod jeho palbou říkali "Ječící mimi". Za deset vteřin vypálí šest 34kg raket ráže 150 mm až na 6,5 kilometru.
+4032	Obávané německé protiletadlové dělo z 30. let, nechvalně proslulé i jako protitankové a polní. Granáty ráže 88 mm prorazily 150 mm pancíře na 2 kilometry.
+4035	Ničivé čtyřhlavňové protiletadlové dělo ráže 20 mm, které německá armáda používala k mnoha účelům. 220-480 ran za minutu. Účinný dostřel 2200 metrů.
+4037	Minomet ráže 81 mm
+4038	Těžký minomet, který německá armáda vyvinula před druhou světovou válkou. Nepřímou palbou střílí 3,5kg miny ráže 81 mm přes 2 kilometry. Účinný okruh výbuchu 50 metrů.
+4040	Trhavý granát
+4041	Standardní ruční granát německé armády po celou druhou světovou válku. Američtí vojáci mu kvůli typickému tvaru říkali "šťouchadlo na brambory".
+4043	Pistole ráže 9 mm
+4044	Služební pistole německé armády za druhé světové války. Bezpečnější, spolehlivější a snáze vyráběná než Luger, který nahradila. Zásobník na 8 nábojů. Účinný dostřel 25 metrů.
+4045	DŽÍP WILLYS
+4046	Víceúčelové vozidlo
+4047	Víceúčelové dopravní a průzkumné vozidlo 4x4, které vyráběly Willys-Overland a Ford. Vzniklo jich přes 600 000.
+4048	ÚTOČNÝ DŽÍP SAS
+4049	Útočné vozidlo
+4050	Džíp Willys, který britská SAS vyzbrojila až 6 rychlopalnými kulomety Vickers K. Sloužil na dálkových hlídkách a shazoval se na padácích pro operace v okupované Francii.
+4052	Nákladní vůz s nosností 2,5 tuny
+4053	Tahoun s pohonem 6x6, přezdívaný "deuce-and-a-half", vozil vojáky i zásoby a tahal těžké náklady na všech bojištích války. Vyrobeno přes 550 000 kusů.
+4055	S řezačem živých plotů
+4056	Lehký tank pro podporu pěchoty. Ocelové nosníky z německých plážových zátarasů, přivařené na příď, mu umožnily prorážet normandské živé ploty.
+4058	"Odsvěcený kněz"
+4059	Hranatý obrněný transportér na základě tanku M4 Sherman. V podstatě samohybné dělo M7 "Priest", ale bez kanonu ráže 105 mm.
+4061	Střední tank
+4062	M4 byl standardní americký střední tank. Výzbrojí i pancířem zaostával za německými středními a těžkými tanky, ale byl spolehlivý a snadno se vyráběl.
+4065	M4 Sherman s britským 17liberním protitankovým dělem (ráže 76,2 mm s vysokou úsťovou rychlostí). Díky němu dokázal porazit i těžší německé tanky Panther a Tiger.
+4067	Bombardér
+4068	Čtyřmotorový těžký bombardér, který britské Královské letectvo za druhé světové války nasazovalo k mnoha úkolům.
+4070	Stíhačka
+4071	Nejdůležitější britský bitevní letoun, který se v normandském tažení roku 1944 hojně používal proti tankům.
+4073	Velká, rychlá a silná stíhačka letectva americké armády, která vynikala v útocích na pozemní cíle. Vydržela obrovské poškození a letěla dál.
+4075	Kübelwagen byl navržen jako malé a lehké vojenské vozidlo. Hbitý, spolehlivý a snadno vyráběný. Za druhé světové války jich německé armádě sloužilo přes 55 000.
+4077	Lehké užitkové vozidlo automobilky Horch, které německá armáda používala v letech 1938 - 1945. Pro 4 - 6 osob.
+4079	Nákladní vůz
+4080	Třítunový vojenský nákladní vůz, který německá armáda za druhé světové války používala k přepravě vojáků a zásob.
+4082	Polopásový transportér
+4083	Otevřený vršek a tenký pancíř tohoto obrněného vozidla chránily před střelbou z ručních zbraní a střepinami jen málo. 12 osob včetně osádky.
+4085	Obrněný automobil
+4086	Lehké obrněné průzkumné vozidlo 4x4, které německá armáda používala v letech 1935 až 1945. 
+4088	Nejběžnější německý tank druhé světové války, zpočátku určený k podpoře pěchoty i tankovým bitvám. V letech 1939 až 1945 vzniklo přes 9000 kusů v mnoha variantách.
+4090	Panther měl čelit ruskému tanku T34. Díky šikmému pancíři a silnému kanonu ráže 7,5 cm s plochou dráhou střely předčil většinu spojeneckých tanků.
+4092	Těžký tank
+4093	Proslulý a obávaný těžký tank (58 tun) měl silný pancíř 102 mm a mocný kanon ráže 88 mm. Na zničení jednoho Tigeru bylo potřeba pět Shermanů s kanonem ráže 75 mm.
+4094	TIGER II "KRÁLOVSKÝ TYGR"
+4095	"Královský tygr" spojil silný pancíř Tigeru se šikmým tvarem Pantheru a byl nejhrozivějším a nejtěžším (70 tun) tankem německé armády za druhé světové války.
+4097	Proslulá a všestranná frontová stíhačka německé Luftwaffe sloužila k vybojování vzdušné nadvlády, doprovodu, stíhání, průzkumu i útokům na pozemní cíle.
+4098	SER. FRANK MCCULLIN 
+4099	29. pěší divize. 37 let, Chicago
+4100	Voják z povolání, ze kterého válka vytloukla i poslední naději. Teď ví, že z ní vede ven jen smrt.
+4101	DES. MIKE "DIX" DIXON
+4102	29. pěší divize. 33 let, San Diego
+4103	Dixona nic nerozhází. Usne kdekoli, vždycky má po ruce úsměv a v boji je pevný jako skála. S McCullinem si navzájem pomohli z pěkných průšvihů.
+4104	SVOB. SALVATORE GUZZO
+4105	29. pěší divize. 28 let, Boston
+4106	Guzzo má podle sebe ve Francii jediný úkol: přežít. Ať to stojí, co to stojí, a ať přitom překročí kohokoli.
+4107	VOJ. LEROY HUXLEY
+4108	29. pěší divize. 27 let, Louisiana
+4109	Doma v Baton Rouge obyčejný zloděj. Teď může být Huxley hrdý, že je dobrý voják, a cestou mu sem tam něco zůstane za nehty.
+4110	MJR. GERALD INGRAM
+4111	Special Air Service. 46 let, Surrey, Anglie
+4112	Ingram bojoval s mnoha hrdiny a přišel o mnoho mužů, takže se na něj těžko dělá dojem. Kdo si ale uznání zaslouží, ten ho dostane.
+4113	DES. DUNCAN KEITH
+4114	Special Air Service. 29 let, East Kilbride, Skotsko
+4115	Keith tě udrží naživu, ale splést si ho s Angličanem tě může stát hlavu, zvlášť jestli jsi Francouz.
+4117	Bojovnice odboje Maquis. 26 let, Lyon, Francie
+4118	Bývala prosté děvče z farmy, ale všechna nevinnost z ní byla vytlučena. Je připravená za věc zemřít, pokud s sebou vezme tři nebo čtyři Němce.
+4120	Francouzská SAS. 38 let, Marseille, Francie
+4121	Pierre a Ingram mají podobné ideály. Spravedlnost, kázeň a po vyhrané bitvě pořádný večírek.
+4123	Bojovník odboje Maquis, 30 let?, severní Francie
+4124	O Marcelovi se ví málo, dokonce ani jeho příjmení. Jednoho dne se připotácel do LaRocheova úkrytu se zásobou německých pušek a střelnou ranou v zádech.
+4125	POR. JEAN-GUY ROBICHAUD
+4126	Kanadští Argyllové. 42 let, Montreal
+4127	Robichaud miluje pozornost a válku bere jako příležitost, aby každý muž zazářil, hlavně on sám. Projev zbabělost a hodí tě psům.
+4128	SER. JONATHON CALLARD
+4129	Argyllové. 37 let, Toronto
+4130	Callard má skvělou vojenskou kariéru díky odvaze, zdravému rozumu a vědomí, že někdy je nejlepší neříct nic.
+4131	VOJ. KYLE PETERSON 
+4132	Kanadští Argyllové. 27 let, Toronto
+4133	Peterson mohl v této době být jen na dvou místech. Ve Francii v boji s nepřítelem, nebo doma v tvrdém vězení.
+4134	VOJ. LESLIE BARON 
+4135	Kanadští Argyllové. 22 let, Calgary
+4136	Baron si jako jeho otec splnil cíl sloužit pod slavným Robichaudem, ale po krveprolití, které viděl, teď couvá.
+4137	MJR. STAN JACHOWICZ
+4138	Polská obrněná divize. 47 let, Krakov
+4139	Papá Jack začal vojenskou kariéru jako pěšák ve Velké válce. Pak byl mechanikem, ale když nevyšel s penězi, vrátil se do armády.
+4140	DES. JOAKIM RUDINSKI
+4141	Polská obrněná divize. 34 let, Krakov
+4142	Výstřednosti a pověry Luckyho Ruuda se rozšířily na celé družstvo, které mu visí na rtech. Když Rudinski řekne, že přežijí, tak přežijí.
+4143	SER. LUKASZ KOWALSKI
+4144	Polská obrněná divize. 31 let, Lublin
+4145	Kowalski "Prásk Bum" sní o tom, že si vezme dívku v kostkovaných šatech a bude žít na farmě v Minnesotě. Brání mu v tom jen 3 miliony německých vojáků.
+4146	VOJ. MAREK ULAN
+4147	Polská obrněná divize. 19 let, Varšava 
+4148	Dětské nadšení "Beksy" Ulana válka neudusila a družstvo v něm vidí symbol toho, za co bojuje. Udržuje jim dobrou náladu a jasnou mysl.
+4150	SPOJENECKÁ VOZIDLA
+4151	VOZIDLA OSY
+4152	SPOJENECKÉ ZBRANĚ
+4153	ZBRANĚ OSY
+4154	KORIDOR SMRTI
+4155	FILM
+4156	ROZHOVOR S VETERÁNEM
+4157	SER. JOHN D. "BUD" HAWK
+4158	SER. STAN MARKUT
+4160	FINÁLE

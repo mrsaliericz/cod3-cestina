@@ -1,0 +1,11 @@
+# Obsah hry sem nepatří
+*.cod
+*.xex
+*.iso
+*.stbb
+*.tex
+*.tab
+vystup/
+cestina-zaloha/
+original*.txt
+__pycache__/

@@ -1,0 +1,149 @@
+1557	RUKOJMÍ!
+1558	LES ORMES, FRANCIE
+1559	20. SRPNA 1944
+1560	6:00
+1561	Stiskni [ACTIVATE] pro vystoupení z džípu
+1562	[HOLD_USE] pro otevření dveří
+1563	Dostaň se na vinici, kde drží majora Ingrama
+1564	Prohledej dům a najdi majora Ingrama.
+1565	Prohledej sklep a najdi majora Ingrama.
+1566	Otevři dveře do místnosti, kde drží majora Ingrama.
+1567	Najdi ve vesnici 3 vojáky Maquis. (zbývá %d)
+1568	Najdi dům Maquis.
+1569	Najdi v domě člena Maquis.
+1570	Vrať se na sraz na dvůr.
+1571	Pomoz družstvu v obraně proti Němcům.
+1572	Pomoz Isabelle obejít polopás.
+1573	Vrať se k družstvu a pomoz mu v obraně.
+1574	Zadrž Němce kulometem MG42 v prvním patře.
+1575	Keithi!
+1576	Konečně ti narostla páteř, co?
+1577	Ať se mi to líbí, nebo ne, nemůžeme si dovolit přijít i o vás dva s Doylem.
+1578	Hezké, že ti na nás pořád záleží, Frantíku.
+1579	Ti muži! Jsou to Maquis!
+1580	Tak nejsi rád, že jsme tady, Frantíku?
+1581	Řiď, Doyle!
+1582	Jeď! Jeď! Jeď!
+1583	5|Teď už skopčáci určitě vědí, že jsme tady!
+1584	Tak to musíme Ingrama najít co nejdřív!
+1585	Váš člověk by mohl být v tom domě.
+1586	Vezměte Marcela. My budeme hlídat tady.
+1587	Sakra. Tady není.
+1588	Jeden škrtáme. Major tu není.
+1589	Major tu není. Pokračujeme.
+1590	Tady není. Jdeme dál.
+1591	Prohledáme ten sklep.
+1592	4|Možná ho drží v tom sklepě.
+1593	Možná v tom sklepě tamhle.
+1594	Možná v tom sklepě.
+1595	4|Gerald Tiberius Ingram. Major. Služební číslo čtyři pět osm sedm...
+1596	Slyšíš to? Ustup...
+1597	Dobré načasování, desátníku.
+1598	5|Dostaneme vás odsud. Ten rámus skopčáci určitě slyšeli.
+1599	Když už mluvíme o rámusu.
+1600	Doyle, za Frantíkem.
+1601	Frantík čistí cestu. Pojď.
+1602	Nejsem jediný, koho skopčáci drželi.
+1603	5|To už víme. Cestou sem jsme zachránili pár Maquis|před popravčí četou.
+1604	4|Skopčák, co mě vyslýchal, se chlubil, že mučí tři.|O popravčí četě neříkal nic.
+1605	Majore!
+1606	Vítání počká, Pierre.
+1607	Zrovna teď mučí další tři vaše lidi.
+1608	Radši se rozdělíme. Dobrý lov.
+1609	Doyle. Řiď.
+1610	Díky za záchranu.
+1611	Merci beaucoup.
+1612	4|Díky. Nevěděl jsem, jak dlouho ještě vydržím.
+1613	Díky. Au revoir.
+1614	Jak se vám odvděčím?
+1615	Mockrát díky, příteli.
+1616	Merci. Děkuju.
+1617	Zachránil jste mi život. Merci.
+1618	Sakra! Tady není!
+1619	Zatracenej dům, jsou tu jen skopčáci!
+1620	Žádní Maquis. Zatraceně!
+1621	Špatný dům!
+1622	Je to tady!
+1623	Jdeme na další.
+1624	Jdeme na další dům.
+1625	Možná v dalším domě.
+1626	Možná další dům.
+1627	Jdeme. Zbývají další domy.
+1628	Hoří! Ven!
+1629	Padáme odsud, než uhoříme!
+1630	Pryč odsud! Uškvaříme se tu!
+1631	4|Jestli nevypadneme, budou z nás škvarky.
+1632	Hoří! Musíme pryč!
+1633	Je tu vedro jak v pekle!
+1634	Drž se od plamenů, Doyle!
+1635	Doyle! Hoří nám to nad hlavou!
+1636	Co to sakra?
+1637	Co je to sakra za hluk?
+1638	Co to je?
+1639	Doyle, koukni z okna.
+1640	Koukni z okna. Zjisti, co to je.
+1641	Dostal se ven! Uděláme to samé!
+1642	Tak je to správně! Utíkej, kamaráde!
+1643	5|Náš přítel z Maquis utíká, a s jakým stylem!
+1644	To byl poslední.
+1645	To jsou všichni.
+1646	Vysvobodili jsme je všechny, Doyle.
+1647	Dostali jsme je všechny ven, Doyle.
+1648	Vraťme se na dvůr.
+1649	Sraz je na dvoře. Jdeme!
+1650	Tak zpátky na dvůr.
+1651	Tak jo. Vracíme se na dvůr.
+1652	Dobré načasování, hoši!
+1653	Hezké, že jste taky dorazili, hoši!
+1654	Co vám trvalo tak dlouho, hoši?
+1655	Vítejte na večírku, hoši!
+1656	Situace je taková: Musíme tu potvoru obejít, zleva nebo zprava.|Doyle, jdeš první. Isabelle půjde za tebou a umístí nálože.
+1657	Zbláznil ses? Tudy je to sebevražda!
+1658	4|Na tu potvoru nemůžeš čelně!
+1659	Ne, Doyle! Musíme ji obejít!
+1660	Co to děláš? Chceš spáchat sebevraždu?
+1661	Dobrá práce! Do úkrytu!
+1662	Deset vteřin. Jdeme!
+1663	A je to. Jdeme.
+1664	Výborně! Teď odtamtud vypadněte!
+1665	Doyle, musíme
+1666	Co to
+1667	Jsi hluchý?
+1668	Jestli ne
+1669	Doyle! Ztratil ses?
+1670	Doyle, Frantíci
+1671	Ztrácíš čas
+1672	Doyle, brzy
+1673	Jdeme pozdě
+1674	Isabelle! Non!
+1675	Použij kulomet MG42 v prvním patře.
+1676	Najdi člena Maquis ve sklepě.
+1677	Najdi člena Maquis v patře domu.
+1678	Vyčisti okolí domu.
+1679	Vyčisti garáž přes dvůr od domu.
+1680	Návrat na dvůr ti trval příliš dlouho.
+1681	06.90|07.60|Keithi!
+1682	07.60|10.00|Konečně ti narostla páteř, co?
+1683	10.00|13.60|Ať se mi to líbí, nebo ne, nemůžeme si dovolit přijít i o vás dva.
+1684	13.60|17.00|Hezké, že ti na nás pořád záleží, Frantíku.
+1685	06.40|07.70|Dobré načasování, desátníku.
+1686	07.70|12.80|Dostaneme vás odsud. Ten rámus skopčáci určitě slyšeli.
+1687	20.40|21.80|Když už mluvíme o rámusu.
+1688	23.90|25.90|Doyle, za Frantíkem.
+1689	00.50|01.90|Vítání počká, Pierre.
+1690	01.90|04.20|Zrovna teď mučí další tři vaše lidi.
+1691	04.20|06.20|Radši se rozdělíme. Dobrý lov.
+1692	06.20|08.40|Doyle. Řiď.
+1693	08.60|10.00|A je to. Jedeme.
+1694	Špatným směrem, Doyle!
+1695	Doyle, otoč se!
+1696	Otoč se!
+1697	Vrať se, Doyle!
+1698	Doyle, vrať se!
+1699	Na druhou stranu!
+1700	Na druhou stranu, Doyle!
+1701	Vrať se ke svému družstvu
+1702	5.00|7.5|Frantík čistí cestu, pojď!
+1703	9.0|10.8|Nejsem jediný, koho skopčáci drželi.
+1704	11.00|15.3|To už víme, cestou sem jsme zachránili pár Maquis|před popravčí četou.
+1705	16.00|21.00|Skopčák, co mě vyslýchal, se chlubil, že mučí tři,|o popravčí četě neříkal nic.

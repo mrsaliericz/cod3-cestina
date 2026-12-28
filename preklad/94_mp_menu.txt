@@ -1,0 +1,394 @@
+4161	~cross VYTVOŘIT ZÁPAS   ~menu_back ZPĚT
+4163	Zpět
+4164	Sklad paliva
+4165	Ostrov
+4166	Loděnice
+4167	VAROVÁNÍ:
+4168	Herní zážitek se může při hraní online lišit
+4169	Stiskni START
+4170	HRÁT ONLINE
+4171	Rychlý zápas
+4172	RYCHLÝ ZÁPAS
+4173	NAJÍT ZÁPAS
+4174	VLASTNÍ ZÁPAS
+4175	VLASTNÍ_ZÁPAS
+4176	VYBER TYP HRY
+4177	VYBER TYP ZÁPASU, KTERÝ CHCEŠ VYTVOŘIT
+4178	VYBER TYP ZÁPASU, KTERÝ CHCEŠ HRÁT
+4181	Možnosti
+4182	Vytvořit zápas
+4183	Vytvořit relaci
+4184	Najít zápas
+4185	Najít relaci
+4186	OKAMŽITÁ AKCE
+4187	Odhlásit se
+4188	ZOBRAZOVAT OFFLINE
+4189	ZOBRAZOVAT ONLINE
+4190	~# Řazení podle: %s
+4191	~square  Vytvořit zápas
+4192	~circle Obnovit
+4193	~triangle Obnovit
+4200	Týmový deathmatch
+4201	Ukradni vlajku
+4202	Najdi a znič
+4203	Nadvláda
+4204	Boj
+4205	Kaňon
+4208	Libovolné
+4209	Žádné
+4210	Dopředu
+4211	Dozadu
+4212	Náhodně
+4215	Normální
+4216	Standardní
+4217	Převrátit
+4218	Pokročilé možnosti
+4219	Výměna stran
+4220	Vyrovnání týmů
+4221	Střelba do vlastních
+4222	Doba oživení
+4223	Přijmout
+4224	Typ hry
+4225	První mapa
+4226	Střídání map
+4227	Časový limit
+4228	Limit skóre
+4229	Max. hráčů
+4230	Název relace
+4231	Název hry
+4232	Spustit hru
+4233	Hra hráče %s
+4234	Najít
+4235	Maximum hráčů
+4236	Minimum hráčů
+4237	HRÁT PO SÍTI LAN
+4238	Připojit k síti
+4239	VYBER KONFIGURACI SÍTĚ
+4240	Vyhledávání
+4241	Připojování
+4242	Žádné relace nenalezeny
+4243	Přihlašování
+4244	Hra LAN
+4246	Okamžitě se připojit ke hře.
+4247	Připojit ke hře
+4248	Další hra
+4249	Hráči
+4250	Rychlost otáčení/pohledu
+4251	Převrátit osu Y
+4252	Ovládání
+4253	Hlasitost sluchátek
+4254	Citlivost mikrofonu
+4255	Zvuk
+4256	Vibrace
+4257	Mapa
+4258	Název
+4259	Typ
+4263	Připojování k síti
+4264	Služby jsou dostupné.
+4265	Síťové služby jsou kvůli údržbě mimo provoz. \nZkus to později.
+4266	Lobby už není pro tento produkt dostupné.
+4271	Náměstí
+4272	Připojování k síti
+4278	Síťový kabel není připojen. \nZkontroluj síťové kabely a zkus to znovu.
+4279	Nelze se připojit. Zkontroluj, zda jsou síťový hardware \na kabely správně připojeny.
+4280	Externí síťové zařízení není přístupné. \nZkontroluj všechna připojení a připoj se znovu.
+4284	Štíty
+4285	NEDÁVNÍ HRÁČI
+4286	Připojení selhalo
+4287	Herní relace je plná.
+4288	Zápas je plný.
+4289	Soukromá místa
+4290	Odstřelovací puška
+4291	Kulomet
+4292	Útočná puška
+4293	Automatická puška
+4294	Puška
+4295	Samopal
+4296	Výběr zbraně
+4297	Zbraň:
+4298	Spojenecký
+4299	Výběr týmu
+4302	Hlas přes reproduktory
+4303	Zobrazovat online
+4304	Změnit nastavení
+4305	Další stránka
+4306	Předchozí stránka
+4307	Odmítnout
+4308	Licenční smlouva s koncovým uživatelem
+4309	Zkusit znovu
+4310	Hra hráče
+4311	Síťový kabel není připojen. Návrat na přihlášení za
+4312	Síťový kabel není připojen. Ukončení za
+4314	Přihlášeno místně
+4315	Nepřihlášen
+4316	Přihlášení selhalo
+4317	Nepřihlášen: je nutný kód
+4318	Přihlašování...
+4319	Přihlášen: 
+4320	Limit kol
+4321	Poslední přeživší
+4322	Připoj ovladač zpět k portu 
+4323	 a stiskni START pro pokračování
+4324	Nelze se připojit k hostiteli
+4325	Nelze se připojit ke všem hráčům
+4326	Připojování
+4327	Připojení k síti selhalo
+4328	~cross VYBRAT   ~menu_back ZPĚT   ~navig_all ZMĚNIT
+4329	~triangle POKROČILÉ MOŽNOSTI
+4330	~cross VYBRAT   ~both_lr POHYB
+4331	~cross VYBRAT   ~menu_back ZPĚT   ~both_lr POHYB
+4332	~cross VYBRAT   ~menu_back ZPĚT   ~updown POHYB
+4333	 ~cross VYBRAT ~menu_back ZPĚT ~updown POHYB
+4334	~cross VYBRAT   ~menu_back ZPĚT   ~navig_all POHYB
+4335	~menu_back ZRUŠIT
+4336	~cross PŘIPOJIT   ~menu_back ZPĚT   ~square OBNOVIT   ~updown POHYB
+4337	~cross VYBRAT ~menu_back ZPĚT ~navig_all ZMĚNIT ~triangle POKROČILÉ MOŽNOSTI
+4338	~cross VYBRAT   ~menu_back ZPĚT
+4339	~cross VYBRAT  ~menu_back ZPĚT DO HRY JEDNOHO HRÁČE
+4340	~cross  POKRAČOVAT
+4341	Nejsou dostupné žádné herní relace.
+4343	Odpojování od sítě...
+4344	Licenční smlouva s koncovým uživatelem
+4351	Seznam relací
+4352	~cross VYBRAT   ~menu_back ZRUŠIT   ~both_lr POHYB
+4353	Načítání 
+4355	VÁLKA
+4356	Válka
+4357	Bitva
+4359	Týmová bitva
+4361	Vyber třídu
+4362	CTF s jednou vlajkou
+4364	Vytvoř zápas s vlastním nastavením.
+4365	VYTVOŘIT ZÁPAS
+4367	Velitelství
+4368	HODNOCENÝ ZÁPAS
+4369	NEHODNOCENÝ ZÁPAS
+4370	Hraj pro zábavu s lidmi s podobným hráčským profilem.
+4371	Rychlý zápas najde první dostupnou hru.
+4372	Najdi relaci s požadovaným nastavením.
+4373	Hraj soutěžní zápasy a zlepši si hodnocení TrueSkill.
+4374	ŽEBŘÍČKY
+4375	Zobrazí aktuální žebříčky.
+4377	~cross VYTVOŘIT ZÁPAS   ~menu_back ZPĚT   ~square POKROČILÉ MOŽNOSTI   ~updown POHYB
+4378	MAXIMÁLNÍ POČET HRÁČŮ
+4379	HERNÍ REŽIM
+4380	NÁZEV MAPY
+4381	AUTOMATICKÉ VYROVNÁNÍ TÝMŮ
+4382	ZRANĚNÍ SPOLUHRÁČŮ
+4383	NEPŘIPRAVEN KE HŘE ~cross
+4384	PŘIPRAVEN KE HŘE ~cross
+4385	Vyhledávání ...
+4386	Hra za okamžik začne ...
+4387	Budou-li připraveni všichni hráči, hra začne hned.
+4388	Čeká se na další hráče ...
+4389	Mise brzy začne ...
+4390	INFORMACE
+4391	PŘIPRAVEN
+4392	NEPŘIPRAVEN
+4393	TVŮJ STAV:
+4395	HRA ZAČNE ZA:
+4396	PŘIPRAVENÍ HRÁČI:
+4397	ČEKÁ SE NA HRÁČE
+4398	ČEKÁ SE NA HRÁČE...
+4399	ČEKÁ SE NA HRÁČE..
+4400	ČEKÁ SE NA HRÁČE.
+4403	~square  ZOBRAZIT KARTU HRÁČE  ~menu_back ZPĚT
+4405	Přehrada Eder
+4411	Test typů her
+4412	Test vozidel
+4413	KONFIGURACE SÍTĚ
+4414	SEZNAM RELACÍ
+4415	NÁZEV RELACE
+4416	HRÁČI
+4417	MAPA
+4418	REŽIM
+4419	Hraj s více hráči přes Xbox Live.
+4420	Hraj s více hráči přes System Link.
+4421	Zobrazení a změna předvoleb a nastavení hry.
+4422	Zobrazí seznam místních her System Link.
+4423	Zobrazí seznam her online.
+4424	Zobrazí seznam internetových her.
+4425	Zobrazí seznam her System Link.
+4426	Uspořádej hru s vlastním nastavením.
+4428	Seznam přátel, nedávní hráči a další možnosti Xbox Live.
+4429	VYBER HRÁČE
+4430	LEHKÝ ÚTOČNÍK
+4431	TĚŽKÝ ÚTOČNÍK
+4432	ZDRAVOTNÍK
+4433	STŘELEC
+4434	PRŮZKUMNÍK
+4435	PODPORA
+4436	PROTITANKISTA
+4437	CELKOVÝ ŽEBŘÍČEK
+4438	~square ZOBRAZIT KARTU HRÁČE ~triangle FILTR  ~cross STATISTIKY  ~menu_back ZPĚT
+4439	ŽEBŘÍČEK LEHKÝCH ÚTOČNÍKŮ
+4440	~cross ZOBRAZIT KARTU HRÁČE   ~square FILTR   ~not_menu_back STATISTIKY   ~menu_back ZPĚT
+4441	ŽEBŘÍČEK TĚŽKÝCH ÚTOČNÍKŮ
+4442	ŽEBŘÍČEK ZDRAVOTNÍKŮ
+4443	ŽEBŘÍČEK STŘELCŮ
+4444	ŽEBŘÍČEK PRŮZKUMNÍKŮ
+4445	ŽEBŘÍČEK PODPORY
+4446	ŽEBŘÍČEK PROTITANKISTŮ
+4447	~cross ZOBRAZIT KARTU HRÁČE   ~square FILTR   ~circle STATISTIKY   ~menu_back ZPĚT
+4448	MOŽNOSTI/PŘEDVOLBY
+4449	TŘÍDA POSTAVY
+4450	VŽDY VYBRAT
+4451	STRANA POSTAVY
+4452	FILTRY RYCHLÉHO ZÁPASU
+4453	FILTRY OKAMŽITÉ AKCE
+4454	UPRAVIT
+4455	PŘEDVOLBY OKAMŽITÉ AKCE
+4456	ÚPRAVA PŘEDVOLEB OKAMŽITÉ AKCE PRO
+4457	ÚPRAVA PŘEDVOLEB RYCHLÉHO ZÁPASU PRO
+4459	MAX. HRÁČŮ
+4460	JE MI TO JEDNO
+4461	OSOBNÍ STATISTIKY HRÁČE
+4462	POKROČILÉ VYTVOŘENÍ ZÁPASU
+4463	~updown POHYB  ~menu_back ZPĚT
+4464	LIMIT KOL
+4465	ČASOVÝ LIMIT
+4466	LIMIT SKÓRE
+4467	SOUKROMÁ MÍSTA
+4468	TVÁ HODNOST:
+4469	OBDOBÍ:
+4470	ZOBRAZIT:
+4471	HERNÍ REŽIM:
+4472	UPRAVIT FILTR:
+4473	ZPĚT KE KONFIGURACI SÍTĚ
+4474	ZOBRAZOVAT ONLINE / OFFLINE
+4475	PŘIHLÁSIT / ODHLÁSIT
+4476	KVALITA PŘIPOJENÍ
+4482	PŘIPOJ OVLADAČ
+4483	~$ Zpět
+4484	  Spustit hru
+4485	  Odhlásit se
+4486	  Připojit ke hře
+4487	VYBER POKROČILÉ MOŽNOSTI TOHOTO ZÁPASU
+4488	~" Přihlásit se
+4489	~" Připraven
+4490	VYBER HERNÍ REŽIM
+4491	Jedna vlajka
+4492	Bitva a týmová bitva
+4493	UKRADNI VLAJKU
+4494	JEDNA VLAJKA
+4495	VELITELSTVÍ
+4496	BITVA A TÝMOVÁ BITVA
+4497	Válka na náhodné mapě. Pro spuštění zápasu je potřeba nejméně 8 hráčů.
+4498	Ukradni vlajku na náhodné mapě. Pro spuštění zápasu je potřeba nejméně 8 hráčů.
+4499	Jedna vlajka na náhodné mapě. Pro spuštění zápasu je potřeba nejméně 8 hráčů.
+4500	Velitelství na náhodné mapě. Pro spuštění zápasu je potřeba nejméně 8 hráčů.
+4501	Bitva nebo týmová bitva na náhodné mapě. Pro spuštění zápasu je potřeba nejméně 8 hráčů.
+4502	Neznámý voják
+4503	Všichni hráči připraveni. Hra začíná. 
+4504	HLASOVÝ VÝSTUP
+4505	Ukončí se tím aktuální hra. \nOpravdu se chceš připojit k příteli?
+4506	Zde změníš, zda se zobrazuješ online, nebo offline.
+4507	Zobrazení a správa seznamu přátel.
+4508	Zobrazí seznam lidí, se kterými jsi nedávno hrál.
+4509	Vyber, zda chceš hlas slyšet přes Xbox Communicator, nebo reproduktory TV. \n
+4510	Přihlášení k Xbox Live nebo odhlášení.
+4511	Odhlášením tuto hru ukončíš. Opravdu se chceš odhlásit?
+4512	Teď se zobrazuješ online. Chceš se zobrazovat offline?
+4513	Teď se zobrazuješ offline. Chceš se zobrazovat online?
+4514	Vyber, jak chceš slyšet hlas přes Xbox Live.
+4515	Přes Xbox Communicator
+4516	Přes reproduktory TV
+4517	Zvol velikost hry podle maximálního počtu hráčů.
+4518	Vyber si oblíbené herní režimy.
+4519	Vyber konkrétní mapu a najdi zápas jen na ní.
+4520	Zvol, zda chceš zápasy s automatickým vyrovnáním týmů.
+4521	Zvol, zda chceš zápasy se zraněním spoluhráčů
+4522	LIBOVOLNÉ
+4524	TABULKA SKÓRE
+4525	MENU HRY VÍCE HRÁČŮ
+4526	ZMĚNIT POSTOJ
+4527	SKOK / VSTÁT
+4528	SCHOPNOST TŘÍDY
+4529	HLASOVÁNÍ O MAPĚ / REŽIMU
+4530	SYSTÉM TRESTŮ
+4531	VYBER TYP ZÁPASU, KTERÝ CHCEŠ HRÁT, A MY TI NAJDEME TEN NEJLEPŠÍ.
+4533	Najdi zápas s požadovaným nastavením.
+4534	Vytvoř zápas s požadovaným nastavením.
+4535	Vezme tě rovnou do zápasu.
+4536	Seznam přátel a další nastavení Xbox Live.
+4538	~cross NAJÍT ZÁPAS   ~menu_back ZPĚT  ~updown POHYB
+4539	~menu_back ZPĚT   ~updown POHYB   
+4540	~cross VYBRAT  
+4541	~circle OBNOVIT   ~menu_back ZPĚT   
+4542	MÍSTNÍ ROZDĚLENÁ OBRAZOVKA
+4543	~cross VYTVOŘIT ZÁPAS  ~menu_back ZPĚT ~updown POHYB
+4544	Hra pro 1 až 4 hráče na místní konzoli Xbox 360.
+4545	Chystáš se odpojit od sítě.
+4546	Odpojit
+4547	~cross HLEDAT  ~menu_back ZPĚT ~updown POHYB
+4548	~$ Odhlásit se
+4549	Nedostupné \nv hodnoceném zápase
+4551	PŘIHLÁŠENÍ K HODNOCENÉMU ZÁPASU
+4552	~menu_back ZPĚT  ~square Obnovit
+4553	~menu_back ZPĚT  ~circle Obnovit
+4554	~menu_back ZPĚT  ~square  Vytvořit zápas
+4555	~menu_back ZPĚT  ~circle Obnovit  ~square  Vytvořit zápas
+4556	~square OBNOVIT  ~cross VYTVOŘIT ZÁPAS ~menu_back ZPĚT 
+4557	~square OBNOVIT    ~cross VYTVOŘIT ZÁPAS   ~menu_back ZPĚT 
+4558	~cross ZKUSIT ZNOVU  ~menu_back ZPĚT DO HRY JEDNOHO HRÁČE
+4559	CHYBÍ
+4560	PŘIPRAVENÝCH
+4561	PŘIPRAVENÝCH.
+4562	PŘIPRAVENÝCH..
+4563	PŘIPRAVENÝCH...
+4564	Pořadí
+4565	Výhry
+4566	Prohry
+4567	Asistence
+4568	Zničená vozidla
+4569	Sebevraždy
+4570	Zabití granátem
+4571	Zlezené tanky
+4572	Obsazené pozice (Válka)
+4573	CTF: sebrané vlajky
+4574	CTF: ukradené vlajky
+4575	SCF: sebrané vlajky
+4576	SCF: ukradené vlajky
+4577	Založená velitelství
+4578	Období:
+4579	Zobrazit:
+4580	Herní režim:
+4581	Celkem
+4582	Filtr žebříčku
+4583	Vyber, jaké informace chceš v žebříčku zobrazit.
+4584	~cross VYBRAT ~menu_back ZRUŠIT
+4585	Měsíčně
+4586	Nejlepší
+4587	Jen moji přátelé
+4588	Pro pokračování vlož zpět disk Call of Duty 3.
+4589	STÁHNOUT OBSAH
+4590	Mapy a další obsah pro Call of Duty 3 získáš na Xbox Live Marketplace.
+4591	REŽIM:
+4592	MAPA:
+4593	Ke hře se nelze připojit, protože nemáš potřebnou mapu. Přejít na Xbox Live Marketplace?
+4594	Hra skončila, protože nemáš potřebnou mapu. Přejít na Xbox Live Marketplace?
+4595	Kabel System Link je možná odpojený.  \nZkontroluj ho a zkus to znovu.
+4596	NEMÁŠ OPRÁVNĚNÍ KE HŘE VÍCE HRÁČŮ
+4597	Bez hodnocení
+4598	ŽEBŘÍČEK TŘÍD
+4599	ŽEBŘÍČEK TYPŮ HER
+4600	Vše
+4601	CTF S JEDNOU VLAJKOU
+4602	TÝMOVÁ BITVA
+4603	BITVA
+4604	Třída
+4605	Rušení
+4606	Hráč
+4607	~" Hrát
+4608	Přijetím pozvánky ukončíš aktuální hru. \nOpravdu ji chceš přijmout?
+4609	Celkové statistiky hráče
+4610	Žádní hráči nenalezeni
+4611	Zabití puškovým granátem
+4612	Dodaná munice
+4613	Zabití dělostřelectvem
+4614	Zabití minou
+4615	Oživení
+4616	~square ZOBRAZIT KARTU HRÁČE ~triangle FILTR  ~menu_back ZPĚT
+4617	Neznámá mapa
+4619	Hra skončila, protože nemáš potřebnou mapu. Další mapy získáš stažením balíčků map pro Call of Duty 3 z Xbox Live Marketplace.
+4621	z

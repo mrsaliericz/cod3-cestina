@@ -1,0 +1,115 @@
+1706	Vyčisti pozorovatelnu.
+1707	Vyčisti poškozený bunkr.
+1708	Vyčisti bunkr přes cestu.
+1709	Vyčisti obsazený bunkr.
+1710	Zaútoč na německý sklad zásob.
+1711	Umísti výbušniny na německé zásoby.
+1712	Umísti výbušniny na druhé německé zásoby.
+1713	Znič německý sklad zásob.
+1714	Zvol cestu zpátky k silnici.
+1715	Zlikviduj německé síly v podzemí.
+1716	Zlikviduj německé síly na povrchu.
+1717	Zlikviduj německé bunkry ovládající cestu.
+1718	Přejdi cestu a znič druhý bunkr.
+1719	Zlikviduj druhý německý bunkr ovládající cestu.
+1720	Zmocni se německého postavení minometu.
+1721	Minometem znič zátaras.
+1722	Levou analogovou páčkou otáčíš hlaveň doleva a doprava
+1723	Pravou analogovou páčkou zvedáš a skláníš hlaveň
+1724	LES
+1725	FORÊT D'ÉCOUVES
+1726	11. SRPNA 1944
+1727	16:00
+1728	Buďte potichu.
+1729	Pěkně potichu.
+1730	Pomalu a potichu, chlapi.
+1731	Připlížit se.
+1732	Oči na stopkách. Za tím hřebenem mají skopčáci pozorovatelnu.
+1733	Guzzo. Prozkoumej ten bunkr.
+1734	Guzzo. Ověř, že jsou mrtví.
+1735	Guzzo. Průzkum. Pohyb.
+1736	Guzzo, jdeš první.
+1737	Vyhnali jsme skopčáky, desátníku.
+1738	Pár skopčáků tam bylo, ale bunkr je teď čistý.
+1739	Narazili jsme na problém, ale je po něm.
+1740	Vyčistili jsme ten bunkr, Dixone.
+1741	Nicholsi! Prohledej ten bunkr.
+1742	Vyčisti ten bunkr, Nicholsi.
+1743	Nicholsi! Prozkoumej ten bunkr.
+1744	Nicholsi, do bunkru jdeš první.
+1745	Nicholsi, běž doprava. Já s Guzzem půjdu doleva.
+1746	5|Nicholsi, vezmi to vpravo. Já s Guzzem půjdu zleva.
+1747	Sejdeme se na druhé straně.
+1748	Sraz na druhé straně.
+1749	Koukněte. Naši.
+1750	Rozstřílejí je na cucky!
+1751	Dvaačtyřicítka!
+1752	Postupujte k tomu kulometu!
+1753	Zničte ten kulomet!
+1754	Ti chlapi potřebují pomoc!
+1755	Ta dvaačtyřicítka pálí na naše!
+1756	Dixi! Tady je jeden živý!
+1757	4|To je vojín Krupin. Jeden z těch pohřešovaných ženistů.
+1758	Zdravotník!
+1759	Co se stalo, Krupine?
+1760	5|Skopčáci. Našli jsme jich spoustu v... uh... nějakém skladišti.|Frantíci je museli přehlédnout.
+1761	To je teda překvapení.
+1762	Sklad bude nejspíš kousek od hlavní cesty, tudy...
+1763	5|Postaráme se o to. Huxley, vezmi dva chlapy a prozkoumej to vpředu.|Guzzo, Nicholsi, jdete se mnou.
+1764	Zatracení Němci mi pobili celé družstvo...
+1765	Provedu!
+1766	Budeš v pořádku, vojáku.
+1767	Postupte ke skladu!
+1768	Sklad je na severu!
+1769	Musíme najít druhý sklad!
+1770	Už jsme skoro u skladu!
+1771	Sklad by měl být před námi!
+1772	Ne, najdi druhý sklad!
+1773	Nicholsi, vyhoď ty bedny s municí do vzduchu.
+1774	Nicholsi. Nálože na ty bedny s municí.
+1775	Nicholsi. Umísti nálože.
+1776	Nicholsi. Nalič nálože.
+1777	Nicholsi! Tady je další munice.
+1778	Nicholsi! Tady potřebujeme další nálože.
+1779	7|Dobře. Situace je taková: Máme tu kopec a podzemní bunkr. Obojí musíme vyčistit od skopčáků. Rozdělíme se na dvě skupiny. Jedna půjde přes kopec a pobije všechny skopčáky. Druhá půjde přes bunkr a udělá totéž.
+1780	Vysadit tě, Nicholsi?
+1781	Pojď, Nicholsi, vysadím tě.
+1782	Stoupni si sem, Nicholsi. Vysadím tě.
+1783	Huxley, vysaď Nicholse.
+1784	Musíme přes tu cestu.
+1785	Vojíne. Jděte první.
+1786	Přejděte cestu pod krytem dýmu!
+1787	Postupte do úkrytu!
+1788	Útok přes cestu!
+1789	Jděte po těch skopčácích v zákopu!
+1790	Přes cestu! K těm zákopům!
+1791	Postupte k zákopům pod krytem dýmu!
+1792	Dým! Dým! Házejte další dýmovnice!
+1793	Házejte dýmovnice, ať máme krytí!
+1794	Dýmovnice!
+1795	Hoďte dýmovnici!
+1796	Už jsme skoro na místě, hoši.
+1797	Zničte ten minomet!
+1798	Musíme zničit to postavení minometu!
+1799	Zničte tamten minomet!
+1800	Zničíme tu barikádu a jsme za vodou.
+1801	A jak to máme sakra udělat?
+1802	Stojí tu úplně v pořádku minomet a nikdo ho nepoužívá.
+1803	Levou páčkou otáčíš hlaveň doleva a doprava
+1804	Pravou páčkou zvedáš a skláníš hlaveň
+1805	Pro vzdálenější cíle hlaveň sklop
+1806	Pro bližší cíle hlaveň zvedni
+1807	00.00|02.20|Dixi! Tady je jeden živý!
+1808	02.30|03.20|Zdravotník!
+1809	04.60|08.10|To je vojín Krupin. Jeden z těch pohřešovaných ženistů.
+1810	08.50|09.60|Co se stalo, Krupine?
+1811	09.60|18.40|Skopčáci. Našli jsme jich spoustu... uh... v nějakém skladu. \nFrantíci je museli přehlédnout.
+1812	18.40|20.20|To je teda překvapení.
+1813	21.00|23.50|Sklad bude nejspíš kousek od hlavní cesty, tudy...
+1814	23.50|26.40|Postaráme se o to. Huxley, vezmi dva chlapy a prozkoumej to vpředu.
+1815	26.40|26.90|Provedu.
+1816	26.90|28.70|Guzzo, Nicholsi, jdete se mnou.
+1817	28.70|31.30|Zatracení Němci mi pobili celé družstvo!
+1818	31.30|32.90|Budeš v pořádku, vojáku.
+1819	Levou páčkou otáčíš hlaveň doleva a doprava
+1820	Pravou páčkou zvedáš a skláníš hlaveň

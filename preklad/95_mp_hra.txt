@@ -1,0 +1,280 @@
+4622	Ukradni vlajku
+4623	Vlajka Osy upuštěna.
+4624	Vlajka Spojenců upuštěna.
+4625	Osa ukradla vlajku.
+4626	Spojenci ukradli vlajku.
+4627	Vlajka Osy vrácena na základnu.
+4628	Vlajka Spojenců vrácena na základnu.
+4629	Vlajka Osy zachráněna a vrácena na základnu.
+4630	Vlajka Spojenců zachráněna a vrácena na základnu.
+4631	Vlajka Osy sebrána.
+4632	Vlajka Spojenců sebrána.
+4633	Podrž [USE] pro sebrání vlajky
+4634	Není koho oživit.
+4635	Podrž [USE] pro nasednutí na místo spolujezdce
+4636	Podrž [USE] pro nasednutí na místo střelce
+4637	Podrž [USE] pro nasednutí na místo řidiče
+4638	Podrž [USE] pro seskočení z tanku
+4639	Stiskni ~l1 pro zničení tanku
+4640	Podrž [USE] pro vylezení na tank
+4641	Podrž [USE] pro nastoupení do tanku
+4642	Vyber uniformu
+4643	Sběratelská edice
+4644	RESTARTOVAT KOLO
+4645	Chceš hru ukončit?
+4646	Chceš se znovu zrodit?
+4647	Chceš přejít k Ose?
+4648	Chceš přejít ke Spojencům?
+4649	Chceš restartovat kolo?
+4650	Seznam hráčů
+4651	VYBRAT VÝSTROJ
+4652	ZMĚNIT STRANU
+4653	UPRAVIT NASTAVENÍ HRY
+4654	ZNOVU ZRODIT
+4655	Hlasovat
+4656	Hlas zaznamenán
+4657	ZMĚNIT NASTAVENÍ
+4658	~l1 Předchozí hráč
+4659	~l2 Předchozí hráč
+4660	Další hráč ~r1
+4661	Další hráč ~r2
+4662	VYHODIT HRÁČE
+4663	ZMĚNIT MAPU
+4664	Změnit typ hry
+4665	POUŽÍT TEĎ
+4666	POUŽÍT POZDĚJI
+4667	Seznam přátel
+4668	Sleduješ
+4669	Dělostřelectvo není připraveno.
+4670	Nastavení hostitele
+4671	Bylo vyvoláno hlasování
+4672	Hlasování vyvolal hráč
+4673	Hlasování prošlo
+4674	Hlasování neprošlo
+4675	Odchodem ze hry ukončíš tuto relaci. Opravdu chceš odejít?
+4676	Chceš opustit hru?
+4677	Vyhodit
+4678	Změnit mapu na
+4679	Změnit typ hry na
+4680	TABULKA PORAŽENÝCH
+4681	TABULKA VÍTĚZŮ
+4682	VYHODNOCENÍ BOJE
+4683	~cross TABULKA TVÉHO TÝMU
+4684	~cross TABULKA SOUPEŘŮ
+4685	~l1 PŘEDCHOZÍ MENU            ~r1 DALŠÍ MENU
+4686	SEKUND DO DALŠÍ HRY
+4687	OSOBNÍ STATISTIKY
+4688	SKÓRE STŘELCE
+4689	ČAS JAKO STŘELEC
+4690	ZABITÍ PUŠKOVÝM GRANÁTEM
+4691	Lehký útočník
+4692	SKÓRE LEHKÉHO ÚTOČNÍKA
+4693	ČAS JAKO LEHKÝ ÚTOČNÍK
+4694	Těžký útočník
+4695	SKÓRE TĚŽKÉHO ÚTOČNÍKA
+4696	ČAS JAKO TĚŽKÝ ÚTOČNÍK
+4697	ZABITÍ MINOU
+4699	Podpora
+4700	SKÓRE PODPORY
+4701	DODANÁ MUNICE
+4702	ČAS JAKO PODPORA
+4703	Průzkumník
+4704	SKÓRE PRŮZKUMNÍKA
+4705	ČAS JAKO PRŮZKUMNÍK
+4706	ZABITÍ DĚLOSTŘELECTVEM
+4707	SKÓRE ZDRAVOTNÍKA
+4708	ČAS JAKO ZDRAVOTNÍK
+4709	OŽIVENÍ
+4710	Protitankista
+4711	ČAS JAKO PROTITANKISTA
+4712	ZNIČENÁ VOZIDLA
+4713	POŠKOZENÍ
+4714	DOSTŘEL
+4715	PŘESNOST
+4716	RYCHLOST
+4717	KADENCE
+4718	VÝBĚR TŘÍDY
+4719	SOUČASNÁ VÝZBROJ
+4720	VYBER VÝSTROJ
+4721	CELKOVÉ SKÓRE
+4722	ZABITÍ
+4723	SEBEVRAŽDY
+4724	ZABITÍ SPOLUHRÁČI
+4725	ASISTENCE
+4726	SMRTI
+4727	HLASOVÁNÍ O MAPĚ
+4728	HLASUJ PRO MAPU, KTEROU CHCEŠ HRÁT PŘÍŠTĚ
+4729	TABULKA - VÁLKA
+4730	TABULKA - JEDNA VLAJKA
+4731	TABULKA - VELITELSTVÍ
+4732	TABULKA - VLAJKY
+4733	VÝBĚR STRANY
+4735	SLUCHÁTKA
+4736	ZOBRAZIT NASTAVENÍ HRY
+4737	~cross VYBRAT      ~menu_back ZPĚT DO HRY      ~updown POHYB
+4741	~l1 PŘEDCHOZÍ MENU      ~r1 DALŠÍ MENU      ~cross HLASOVAT
+4742	Náhodná mapa
+4743	~cross POKRAČOVAT   ~menu_back ZPĚT
+4744	OBNOVIT VÝCHOZÍ
+4745	OPTIMALIZOVÁNO PRO HRU VÍCE HRÁČŮ
+4746	~menu_back  ZPĚT      ~updown POHYB
+4747	~menu_back  ZPĚT
+4748	STŘÍDÁNÍ MAP
+4749	STŘELBA DO VLASTNÍCH
+4750	ZAPNUTO
+4751	VYPNUTO
+4752	NEPOUŽÍT
+4753	Opravdu chceš tyto změny použít?
+4754	Opravdu chceš tyto změny použít a ukončit aktuální hru?
+4755	HLASUJ PRO REŽIM, KTERÝ CHCEŠ HRÁT PŘÍŠTĚ
+4756	HLASOVÁNÍ O REŽIMU
+4757	~square VYBRAT VÝSTROJ
+4758	~square VYBRAT VÝSTROJ  ~circle ZAVOLAT ZDRAVOTNÍKA
+4759	~square VYBRAT VÝSTROJ   ~left POTRESTAT   ~right ODPUSTIT
+4760	~square  VYBRAT VÝSTROJ   ~circle ZAVOLAT ZDRAVOTNÍKA   ~left POTRESTAT   ~right ODPUSTIT
+4761	Odpustil jsi zabití spoluhráčem
+4762	Potrestal jsi zabijáka spoluhráčů
+4763	byl potrestán
+4764	Za časté zabíjení spoluhráčů budeš vyhozen
+4765	Vyhazujeme tě za časté zabíjení spoluhráčů.
+4766	Stiskni [USE] pro změnu výstroje na: %s
+4767	Tuhle výstroj už máš
+4768	S vlajkou nemůžeš sbírat výstroj
+4769	Máš asistenci
+4770	Už jsi v týmu Spojenců.
+4771	Už jsi v týmu Osy.
+4772	Chceš změnit stranu?
+4773	Chceš přejít k Ose?
+4774	Chceš přejít ke Spojencům?
+4775	Tady nejde zalehnout.
+4776	Hráč %d: připojit ke hře
+4777	~square KARTA HRÁČE ~cross ZOBRAZIT SOUPEŘE ~updown POHYB
+4778	~square KARTA HRÁČE ~cross ZOBRAZIT TVŮJ TÝM ~updown POHYB
+4779	~updown POHYB ~menu_back ZPĚT
+4780	~square KARTA HRÁČE ~updown POHYB ~menu_back ZPĚT
+4781	Výstup z tanku je zablokovaný.
+4782	~l1 PŘEDCHOZÍ MENU      ~r1 DALŠÍ MENU      ~square KARTA HRÁČE
+4783	TABULKA OSY
+4784	TABULKA SPOJENCŮ
+4785	TABULKA - BITVA
+4786	SEKUND DO KONCE HRY
+4787	Braň velitelství.
+4788	Velitelství nelze vyřadit, dokud jsou poblíž obránci.
+4789	Bráníte velitelství.
+4790	Ničíte velitelství.
+4791	Ztrácíte velitelství.
+4792	Zakládáte velitelství.
+4793	Osa založila velitelství.
+4794	Spojenci založili velitelství.
+4795	Vysílačka se objeví za 15 sekund.
+4796	Velitelství Spojenců vyřazeno.
+4797	Osa ubránila velitelství.
+4798	Spojenci ubránili velitelství.
+4799	Velitelství Osy vyřazeno.
+4800	Osa získává 10 bodů.
+4801	Spojenci získávají 10 bodů.
+4802	Vlajka vrácena.
+4803	Spojenci ukradli vlajku.
+4804	Osa ukradla vlajku.
+4805	Spojenci sebrali vlajku.
+4806	Osa sebrala vlajku.
+4807	Vlajka upuštěna.
+4808	Vlajka se objevila.
+4809	ZÁZNAM SMRTI
+4810	ZÁZNAM KOLA
+4811	Začíná nové kolo...
+4812	Stiskni [{+attack}]  pro přeskočení
+4813	Stiskni [{+activate}]  pro přeskočení
+4814	Američan
+4815	Brit
+4816	Rus
+4817	Němec
+4818	Americké síly
+4819	Britské síly
+4820	Ruské síly
+4821	Německé síly
+4822	Zbraň M1A1 Carbine je zakázaná.
+4823	Zbraň M1 Garand je zakázaná.
+4824	Zbraň Thompson je zakázaná.
+4825	Zbraň BAR je zakázaná.
+4826	Zbraň Springfield je zakázaná.
+4827	Zbraň Lee-Enfield je zakázaná.
+4828	Zbraň Sten je zakázaná.
+4829	Zbraň Bren je zakázaná.
+4830	Zbraň Mosin-Nagant je zakázaná.
+4831	Zbraň PPSh je zakázaná.
+4832	Zbraň Mosin-Nagant s optikou je zakázaná.
+4833	Zbraň Kar98k je zakázaná.
+4834	Zbraň MP40 je zakázaná.
+4835	Zbraň MP44 je zakázaná.
+4836	Zbraň Kar98k s optikou je zakázaná.
+4837	Vybrána neznámá zbraň.
+4838	Stiskni útok pro oživení
+4839	Stiskni použití pro oživení
+4840	Stiskni [{+activate}] pro oživení
+4841	Stiskni [{+activate}] pro přeskočení
+4842	Připojeno
+4843	Odpojeno
+4844	Limit skóre dosažen.
+4845	Limit kol dosažen.
+4846	Časový limit vypršel.
+4847	Spojenci vítězí!
+4848	Osa vítězí!
+4849	Vítězí %s!
+4850	Hra skončila remízou!
+4851	%s je teď u Spojenců
+4852	%s je teď u Osy
+4853	Příští kolo začneš u Spojenců se zbraní %s
+4854	V příštím kole začneš u Spojenců se zbraní %s
+4855	Příští kolo začneš u Osy se zbraní %s
+4856	V příštím kole začneš u Osy se zbraní %s
+4857	Po oživení dostaneš: 
+4858	Po oživení budeš mít: 
+4859	Při příštím oživení u Spojenců dostaneš: %s
+4860	Při příštím oživení u Spojenců budeš mít: %s
+4861	Při příštím oživení u Osy dostaneš: %s
+4862	Při příštím oživení u Osy budeš mít: %s
+4863	Týmy se vyrovnají v příštím kole
+4864	Týmy se vyrovnají za 15 sekund
+4865	Vyrovnávání týmů
+4866	Výstroj se změní při příštím oživení.
+4867	Čeká se na hráče druhého týmu.
+4868	Kolo přerušeno. Žádní hráči Osy.
+4869	Kolo přerušeno. Žádní hráči Spojenců.
+4870	Hostitel se změnil.
+4871	Teď jsi hostitelem ty.
+4872	Hostitel se odpojil.
+4873	Čeká se na dalšího hráče.
+4874	Kolo přerušeno. Žádní další hráči.
+4875	Na pár sekund jsi nezranitelný.
+4876	Byl jsi vyhozen ze hry.
+4877	Kvůli vyrovnání týmů přecházíš k Ose.
+4878	Kvůli vyrovnání týmů přecházíš ke Spojencům.
+4879	Vyrovnání týmů je zapnuté. Přechod zamítnut.
+4880	Stiskni  ~" pro zrození. Zbývající čas: 
+4881	Čeká se na oživení... %i
+4882	Zrodíš se v příštím kole.
+4883	Stiskni ~" pro zrození
+4884	Oživení za %i s.
+4885	Hra už není dostupná.
+4886	Jsi kriticky zraněn.
+4887	OSA (NEROZHODNÉ KOLO)
+4888	SPOJENCI (NEROZHODNÉ KOLO)
+4889	Sem minu umístit nelze.
+4890	Pozor, kam střílíš!
+4891	Jsi mrtvý!
+4892	Zemřeš za %i s.
+4893	Byl jsi potrestán za zabíjení spoluhráčů.
+4894	Za časté zabíjení spoluhráčů budeš vyhozen!
+4895	Vyhazujeme tě za zabíjení spoluhráčů.
+4896	Poblíž není spoluhráč k oživení.
+4897	Dělostřelecký úder přivolán.
+4898	AUTOMATICKÝ VÝBĚR
+4899	Nerozhodné kolo.
+4900	Zabití spoluhráče ti bylo odpuštěno.
+4901	Poraž tým Osy.
+4902	Poraž tým Spojenců.
+4903	Spojenci: Porazte tým Osy. Osa: Porazte tým Spojenců.
+4904	Spojenci obsadili oblast.
+4905	Osa obsadila oblast.
+4906	Tuto pozici nelze obsadit.

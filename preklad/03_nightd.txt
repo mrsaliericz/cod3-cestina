@@ -1,0 +1,228 @@
+495	NOČNÍ VÝSADEK
+496	POBLÍŽ TOUCY, FRANCIE
+497	22. ČERVENCE 1944
+498	4:00
+499	Znič děla Flak 88. (Zbývá %s ze 3)
+500	Najdi Marcela.
+501	Uvolni džíp.
+502	Setkej se s Ingramem.
+503	Najdi džíp.
+504	Znič děla Flak 88.
+505	Sraz u džípu.
+506	Setkej se s Maquis.
+507	Uteč.
+508	[VERB_GAS] pro jízdu vpřed \n [VERB_REVERSE] pro jízdu vzad
+509	[VERB_HANDBRAKE] pro ruční brzdu.
+510	Stiskni ~l2 pro pohled vlevo. Stiskni ~r2 pro pohled vpravo.
+511	Stiskem pravé analogové páčky přepneš pohled
+512	Stiskem pravé páčky přepneš pohled
+513	Stiskem pravé páčky přepneš pohled
+514	[VERB_STANCE_DOWN] pro přikrčení.
+515	[VERB_MELEE] pro úder zblízka.
+516	Hansi! Tady je další!
+517	Jmenuji se Pierre LaRoche. Vítejte ve Francii, příteli.
+518	Člen uvítacího výboru.
+519	Rád tě vidím v celku, Doyle. Věru jsme při seskoku ztratili.
+520	Věru?
+521	Náš džíp.
+522	Myslíš, že ji najdeš, Doyle?
+523	Já doprovodím seržanta!
+524	Já jdu taky s "panem seržantem".
+525	4|Udělejme to potichu. Netřeba budit skopčáky.
+526	4|Plížit se, hoši, a skopčáci ani nezjistí, že jsme tady.
+527	5|Essayez de rester tranquille. Buďte potichu.
+528	5|Musíme být, comment dites-vous, "nenápadní".
+529	4|O co se snažíš, Doyle? Probudit všechny skopčáky?
+530	Ježíši, Doyle, Hitler tě snad ještě neslyšel.
+531	Přestaň s tím rámusem!
+532	Jestli to půjde, nestřílej.
+533	Doyle! Vzbudil jsi je!
+534	Ty idiote pitomej! Vzbudil jsi je!
+535	Vzbudíš je!
+536	A proto máme být potichu!
+537	A proto nemáme střílet!
+538	Teď už o nás teda vědí!
+539	Tak je to správně, hochu!
+540	Pěkně potichu. Tak se to dělá!
+541	Dobrá práce. Tichoučko.
+542	Potichu jako myška. Dobře, hochu.
+543	7|Koukej na to. Chlápek na malé. Ulev mu, Doyle. Potichu.
+544	Koukej na to. Ulev mu, Doyle. Potichu.
+545	Vidím ji! Věra je tady!
+546	Věro! Chyběla jsi nám!
+547	Věro! Dokázala jsi to, holka!
+548	Věro! Nejradši bych ti políbil čelní sklo!
+549	Němci za studnou!
+550	Skopčáci za tou studnou!
+551	Za tím stolem!
+552	Převrhněte ten stůl!
+553	Doyle, řiď.
+554	Tak jo.
+555	Takže Věra a "Frantík" nás můžou zavézt na základnu Maquis.
+556	Neříkejte mi "Frantíku".
+557	Jak je libo. Frantíku.
+558	Jeď, Doyle. Šlápni na to.
+559	Je to ten úzký pedál vpravo, Doyle.
+560	Čekáte na něco, seržante?
+561	Umíte přece řídit, že, seržante?
+562	Tomu říkám řízení!
+563	Dám jim ochutnat Věřiny kulomety!
+564	Doyle! Zbláznil ses?
+565	Drž se cesty, ty blázne!
+566	Po cestě to půjde snáz, seržante.
+567	Doyle! Držte se cesty, s'il vous plait.
+568	Vyhýbej se stromům!
+569	Pozor na ty stromy!
+570	Drž se od těch stromů dál!
+571	Nenarazte do stromů!
+572	Bacha na ten tank!
+573	Drž se od toho tanku dál!
+574	Tank máme za zadkem!
+575	Nesnáším ty zatracený tanky!
+576	Dostaň nás z toho pole!
+577	Pozor na silo!
+578	Zajeď do té stodoly!
+579	Zamiř k té stodole!
+580	Obilné silo!
+581	Silo!
+582	Ta stodola je naše cesta ven!
+583	Celého jsi mě zmáčel, Doyle!
+584	Jsem durch, Doyle!
+585	Už mám té zatracené kukuřice dost!
+586	Už mám té pšenice dost!
+587	Musíme to přeskočit! Šlápni na to, Doyle!
+588	Přeskoč to! Rychleji!
+589	Plný plyn! Přeskočíme to.
+590	Jeď dál! Ona to přeskočí!
+591	Páni!
+592	Dokázali jsme to!
+593	Jsi blázen, Doyle! To se mi líbí.
+594	Tamhle je někdo z Maquis!
+595	Jdete pozdě.
+596	Taky vás rád vidím, slečno.
+597	DuFontaine. Isabelle DuFontaine.
+598	4|Je mi fuk, jestli jste třeba francouzská královna. Kde je major?
+599	6|Mais, qui est cet imbecille? Váš major ještě nedorazil. A ztratili|jsme spojení i s jedním z našich, Marcelem LeMondem.
+600	Qu'est arrivé à lui? Co se mu stalo?
+601	4|Zmizel při průzkumu poblíž německé protiletadlové obrany.
+602	7|Myslíte ty parchanty, co nás sestřelili? To volá po odplatě,|co, Doyle? Pomůžeme vám ho dostat zpátky.
+603	4|Někdo by měl zůstat na místě setkání, kdyby dorazil major Ingram.
+604	Díky, že se hlásíš, Frantíku.
+605	7|Situace je taková: Němečtí dělostřelci mají kasárna v panském sídle, rovnou tudy. Protiletadlové dělo je vpravo. Allons-y. Doyle, veďte nás.
+606	Vezmi to páčidlo.
+607	Otevři tu bránu páčidlem.
+608	Vezmi páčidlo a pořádně se rozmáchni.
+609	Opři se do toho!
+610	Teď pořádnou ránu!
+611	Vyraz tu bránu!
+612	Shoď tu bránu!
+613	Použij to páčidlo!
+614	Pojď, hochu, pomůžu ti.
+615	Nahoru a dovnitř, hochu.
+616	Tady. Vysadím tě.
+617	Pojď. Vysadím tě.
+618	Za tou kašnou!
+619	Ty kadibudky!
+620	Za těmi kadibudkami!
+621	Teď už lezou i ze záchodů!
+622	Marceli! Comment vas-tu?
+623	Ca va bien. Mám plány skladu paliva.
+624	Skopčáci už budou na nohou. Radši se rozdělíme.
+625	Co se to tu sakra děje?
+626	Později. Musíme jít.
+627	S výbušninami to umím. Kryjte mě.
+628	Tohle to dělo vyřídí. Kryjte mě.
+629	Kryjte mě, než umístím nálože.
+630	Kryjte mě, než zapojím nálože.
+631	Dáma ví, co dělá. Kryj ji, Doyle.
+632	Ta žába se v bombách vyzná. Kryj ji, Doyle.
+633	Ta holka se v bombách vyzná. Kryj ji.
+634	Na Francouzku to není špatné. Kryj ji.
+635	Ti skopčáci mi jdou v patách.
+636	Sejdeme se na základně Maquis.
+637	4|Doyle, jeďte s Keithem a panem LaRochem. Vy a váš přítel|můžete jet se mnou.
+638	Doyle, zase řídíš.
+639	4|Tamhle! To je signál. Dej se po té polní cestě.
+640	5|Co děláš, Doyle? Frantík říkal odbočit na polní cestu.
+641	4|Neblbni, Doyle. Skopčáky máme hned za sebou.
+642	4|Říkal jsem polní cestu, Doyle.
+643	4|Polní cestu, Doyle. Jsi hluchý?
+644	Skopčáci!
+645	4|Základna je prozrazená! Dostaň nás odsud, Doyle!
+646	3|Musíme jim pomoct...
+647	5|Nic nezmůžeme! Ustupte, sejdeme se s majorem.
+648	Německý náklaďák! Zajeď blíž, Doyle. Já ho vyřídím.
+649	Jak mám střílet, když tak kličkuješ!
+650	Sakra, Doyle! Drž ji rovně!
+651	Klidně, Doyle! Vůbec nemůžu mířit!
+652	Jak mám mířit, když řídíš jako ožrala!
+653	Dostaň se před něj, Doyle!
+654	Musíme se dostat před něj!
+655	Rychleji! Dostaň se před něj!
+656	Dostaň se před něj! Dělej!
+657	Řídíš jako holka, Doyle!
+658	4|K místu srazu za řekou!
+659	4|Místo setkání je za řekou!
+660	4|Místo srazu je za řekou!
+661	4|Přes řeku! Jeď tam!
+662	4|Tamhle! Ten most!
+663	Tomuhle říkáš most?
+664	Kdo tě učil řídit?
+665	Uvízli jsme!
+666	Uvízli jsme! Teď jsme v loji.
+667	Ještě že ten most vydržel!
+668	Jo!
+669	Dokázali jsme to!
+670	Prosím, vydrž, holka.
+671	[HOLD_ACTIVATE] pro vysazení
+672	[HOLD_ACTIVATE] pro umístění nálože
+673	[HOLD_ACTIVATE] pro řízení
+675	[USE_RIGHT_STICK_NOLEGACY] pro rozhlížení. \n [USE_LEFT_STICK_NOLEGACY] pro zatáčení.
+676	[USE_RIGHT_STICK_NOLEGACY] pro rozhlížení.
+677	Drž a naklápěj ovladač jako volant, tak zatočíš vlevo a vpravo.
+678	Nastup do džípu.
+679	Sraz u džípu.
+680	Opustil jsi svou misi.
+681	Stiskni [BATTLE_ACTION_BUTTON] pro vložení rozbušky
+682	Otáčej pravou páčkou po směru hodinových ručiček
+683	Otáčej pravou analogovou páčkou po směru hodinových ručiček
+684	Otáčej ovladačem zleva doprava, dokud nebude vzhůru nohama, a pohyb opakuj.
+685	Otáčej pravou páčkou po směru hodinových ručiček
+686	Stiskni [BATTLE_ACTION_BUTTON] pro vytažení pojistky
+687	05.10|07.40|Malý člen uvítacího výboru.
+688	09.90|14.20|Rád tě vidím v celku, Doyle. Věru jsme při seskoku ztratili.
+689	14.60|15.40|Věru?
+690	15.40|16.40|Náš džíp.
+691	16.40|18.20|Myslíš, že ji najdeš, Doyle?
+692	18.80|20.30|Já doprovodím seržanta!
+693	20.80|23.60|Já jdu taky s "panem seržantem".
+694	03.10|04.40|Tak jo.
+695	08.30|11.80|Takže Věra a Frantík nás můžou zavézt na základnu Maquis.
+696	11.80|13.40|Neříkejte mi "Frantíku".
+697	13.40|16.70|Jak je libo. Frantíku.
+698	01.80|03.20|Jdete pozdě.
+699	03.20|05.90|Taky vás rád vidím, slečno.
+700	05.90|09.30|DuFontaine. Isabelle DuFontaine.
+701	09.30|13.30|Je mi fuk, jestli jste třeba francouzská královna. Kde je major?
+702	13.30|22.50|Mais, qui est cet imbecille? Váš major ještě nedorazil. A ztratili|jsme spojení i s jedním z našich, Marcelem LeMondem.
+703	24.20|26.10|Qu'est arrivé à lui? Co se mu stalo?
+704	26.10|30.10|Zmizel při průzkumu poblíž německé protiletadlové obrany.
+705	30.10|39.80|Myslíte ty parchanty, co nás sestřelili? To volá po odplatě,|co, Doyle? Pomůžeme vám ho dostat zpátky.
+706	39.80|43.30|Někdo by měl zůstat na místě setkání, kdyby dorazil major Ingram.
+707	43.30|45.50|Díky, že se hlásíš, Frantíku.
+708	45.50|52.70|Situace je taková: Němečtí dělostřelci mají kasárna v panském sídle,|rovnou tudy. Protiletadlové dělo je vpravo.
+709	52.70|56.20|Allons-y. Doyle, veďte nás.
+710	00.70|01.80|Marceli! Ca va?
+711	01.80|04.10|Ca va bien. Mám plány skladu paliva.
+712	04.10|07.20|Skopčáci už budou na nohou. Radši se rozdělíme.
+713	07.20|09.10|Co se to tu sakra děje?
+714	09.10|10.70|Později. Musíme jít.
+715	00.50|02.70|Ti skopčáci mi jdou v patách.
+716	03.00|06.20|Doyle, jeďte s Keithem a panem LaRochem.|Vy a váš přítel můžete jet se mnou.
+717	06.20|08.50|Sejdeme se na základně Maquis.
+718	10.70|12.60|Doyle, zase řídíš.
+719	Znič děla Flak 88. (Zbývá 1 ze 3)
+720	Znič děla Flak 88. (Zbývají 2 ze 3)
+721	Znič děla Flak 88. (Zbývají 3 ze 3)
+722	17.9|22.2|Jmenuji se Pierre LaRoche. Vítejte ve Francii, příteli.
+723	Vrať se ke svému družstvu.

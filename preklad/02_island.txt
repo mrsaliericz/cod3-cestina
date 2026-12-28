@@ -1,0 +1,164 @@
+330	Postupuj po cestě a podpoř postup 2. praporu.
+331	OSTROV
+332	ST. GERMAIN-SUR-SEVES, FRANCIE
+333	26. července 1944
+334	Zaútoč na velitelské stanoviště Osy.
+335	Dobuď město.
+336	Protitankovým dělem znič nepřátelskou techniku.
+337	Zmocni se protitankového děla.
+338	Vyčisti zbývající bunkr.
+339	Vyčisti první bunkr vlevo.
+340	Znič frontovou linii Osy.
+341	Uteč z domu, než ho nepřátelská technika srovná se zemí!
+342	Znič obsluhy minometů. (%s ze 6)
+343	Vyčisti dům.
+344	Pokračuj v útoku.
+345	Obejdi síly Osy z boku.
+346	Připoj se k družstvu.
+347	Odstřelovací puškou zlikviduj nepřátele před sebou. (%s ze 4)
+348	Braň svou pozici před útokem nepřítele.
+349	Ustup do pole.
+350	Běž do úkrytu!
+351	Najdi cestu do města.
+352	Připoj se ke svému družstvu.
+353	Postupuj k městu.
+354	Znič protitankové postavení.
+355	Obejdi nepřátele ve městě z boku.
+356	Probij se přes hřeben na místo setkání.
+357	Probij se korytem řeky na místo setkání.
+358	Připoj se k družstvu.
+359	Vyčisti dům.
+360	Vyčisti stodolu.
+361	Postupuj po cestě za tankem.
+362	Probij se k první linii protitankové obrany na kopci.
+363	Postupuj za tankem po cestě nahoru.
+364	Vejdi zničeným bunkrem.
+365	Kryj se za tankem.
+366	Drž se ve formaci za tankem.
+367	Prolom linie Osy.
+368	11:00
+369	A teď mi řekni, že bys nebyl radši s nimi.|Ti mají tu snazší část.
+370	To jo. Jenom sedí a čekají na nás.
+371	Ticho tam. Tak jo. Na znamení vezmeme ten kopec. Musíme skopčáky obejít z boku, jinak zbytek divize neprojde. Takže...
+372	To je ono! Pohyb! Pohyb! Pohyb!
+373	Musíme to vzít oklikou, obejít skopčáky a otevřít cestu|zbytku divize.
+374	Doprava! Přesuňte se doprava!
+375	Běžte doprava!
+376	Jděte doprava!
+377	Doprava! Doprava!
+378	Kryjte se za tankem!
+379	Využijte tank jako kryt!
+380	6|McCulline, s těmi dvaačtyřicítkami musíme něco udělat! McCulline!
+381	Kudy?!
+382	Kdo tomu tady velí?!
+383	"Seržante, kam jdeme?!"
+384	Velí tady seržant, nebo ne?!
+385	Moment...
+386	3|Cíle za živými ploty!
+387	Musíme z toho pole pryč!
+388	Musíme vypadnout z toho pole!
+389	Seržante, musíme odsud vypadnout!
+390	Kudy z toho zatraceného pole ven?!
+391	Tak jo, situace je taková: Nahoře u cesty je protitankové dělo a naše tanky kvůli němu nemůžou dál. Musíme ho zničit. Rozdělíme se a obejdeme ho. Půlka družstva půjde doleva, přes ten dům a korytem řeky. Druhá půlka přeleze zeď a půjde po hřebeni. Jasné? Nicholsi, jdeš první! 
+392	Tak zůstaneme u tanku, nebo půjdeme přes ten bunkr?
+393	Nebo mám zase rozhodnout já. Nebo Nichols.|Co ty na to, Nicholsi? Kudy?
+394	Ujistěte se, že jsou obě budovy čisté.
+395	Vyčistěte stodolu a dům.
+396	Vyžeňte skopčáky z těch budov.
+397	Vyčistěte obě budovy.
+398	Jste tam dole v pohodě, chlapi?
+399	Tak co, hoši, bavíte se?
+400	Už je sranda?
+401	Všechno v pořádku, chlapi?
+402	Zničte to protitankové dělo.
+403	Zničte ten Pak 43.
+404	Postupte k tomu protitankovému dělu.
+405	Jděte po tom protitankovém dělu.
+406	K zemi!
+407	Přikrčte se a postupujte!
+408	Držte se při zemi!
+409	K zemi! Nezvedejte se!
+410	Nehodila by se vám palebná síla, seržante? Máme tu lehký|kulomet a spoustu nábojů.
+411	Paráda. My máme spoustu skopčáků.
+412	Mandelbaume! Kryj nás palbou!
+413	Co teď? Seržante!
+414	Počkejte. Nechte mě přemýšlet.
+415	Gonzalesi, Buttersi, přeběhněte to pole a zaujměte pozici|na druhé straně.
+416	Na tom poli není žádný kryt!
+417	Je to nejkratší cesta. Jděte.
+418	Na to kašlu. Zůstaňte tady.
+419	Rozkazy vám dávám já. Přes to pole! Hned!
+420	Já to říkal! Jestli chcete žít, hoši, držte se mě!
+421	Ústup! Ústup!
+422	Musíme odsud vypadnout!
+423	Pohyb! Do toho pole!
+424	Běžte do toho pole!
+425	Už mě nebaví tahat tě pořád za sebou, Nicholsi.|Jdeme, jdeme!
+426	Potřebuju leteckou podporu, a hned, sakra!
+427	Potřebujeme podporu! Opakuju: Potřebujeme podporu.
+428	Jo! Je to náš, hoši! Je náš!
+429	Vstávej, Nicholsi! Máme cestu ven!
+430	Přízemí vpravo!
+431	Přízemí vlevo!
+432	První patro vpravo!
+433	První patro vlevo!
+434	Balkon vpravo!
+435	Balkon vlevo!
+436	Ti chlápci mě štvou celej den. Co takhle jim to oplatit?
+437	Už to letí! Pryč odsud!
+438	Vypadni odsud, Nicholsi!
+439	Už to letí! Zmizte!
+440	Pohyb! Pohyb! Pohyb!
+441	Ten panzer nás zaměřil!
+442	Další tank!
+443	Míří na nás další tank!
+444	Ten panzer nás má v mířidlech!
+445	5|Tak jo, až tuhle pozici vyčistíme, divize může postoupit.
+446	4|Vyžeňte skopčáky a naši můžou dovnitř.
+447	4|Je to tady! Poslední kolo před knokautem!
+448	Zlikvidujte tu obranu a naši můžou dovnitř!
+450	Nichols a já si vezmeme ten bunkr!
+451	Nicholsi! Pojďme vyřídit ten bunkr.
+452	Beru si ten bunkr. Nicholsi! Za mnou!
+453	Nichols a já máme ten bunkr.
+454	Ještě jeden! Všichni!
+455	Na druhý bunkr. Teď!
+456	Nicholsi! K tomu dělu a znič ten panzer! Budeme tě krýt!
+457	Kryjte Nicholse palbou, než se dostane k dělu!
+458	Nicholsi! K tomu dělu! Budeme tě krýt!
+459	Nicholsi! Znič tím dělem ten tank! Budeme tě krýt!
+460	Musíme ten tank zničit!
+461	Já věděl, že jsme ten druhý tank neměli ničit...
+462	Teď jsou pěkně naštvaní, chlapi!
+463	Ten zatracenej tank. Někoho jsme fakt naštvali...
+464	Dal bych levou ruku za jednu ránu na ten tank...
+465	Musíme ten panzer zničit!
+466	Nicholsi! Co děláš? Střílej na ten tank!
+467	Nicholsi, přestaň blbnout! Znič ten tank!
+468	Nicholsi! Pal na ten tank!
+469	Střílej na ten tank, Nicholsi!
+470	A je to! Výborně!
+471	Dobrá práce!
+472	Teď zamiř ten Pak 43 na tank!
+473	Teď zamiř dělo na ten panzer!
+474	Znič ten tank dělem!
+475	Tím dělem znič ten tank!
+476	5|Dveře jsou otevřené, hoši. Opakuju: Nepřítel zlikvidován, cesta je volná.
+477	Tak to je krásnej pohled.
+478	Co kdybychom jim pomohli, hoši?
+479	6|Zůstaňte tady. My svoje odvedli, teď je řada na nich. Já si chci|jenom sednout a kochat se výhledem.
+480	00.80|04.70|A teď mi řekni, že bys nebyl radši s nimi.|Ti mají tu snazší část.
+481	04.80|06.60|To jo. Jenom sedí a čekají na nás.
+482	06.60|15.00|Ticho tam. Tak jo. Na znamení vezmeme ten kopec. Musíme skopčáky|obejít z boku, jinak zbytek divize neprojde. Takže...
+483	15.80|18.00|To je ono! Pohyb! Pohyb! Pohyb!
+484	01.50|05.90|Už mě nebaví tahat tě pořád za sebou, Nicholsi.|Dělej, jdeme!
+485	05.90|07.60|Ústup! Ústup!
+486	21.50|24.00|Potřebuju leteckou podporu, a hned, sakra!
+487	24.1|27.6|Potřebujeme podporu! Opakuju: Potřebujeme podporu!
+488	36.10|39.00|Hej! Je náš! Díky Bohu!
+489	Tvůj cíl označuje žlutá hvězda na kompasu.
+490	0.5|7.5|Tak jo, situace je taková: Nahoře u cesty je protitankové dělo|a naše tanky kvůli němu nemůžou dál. Musíme ho zničit.
+491	8.0|15.0|Rozdělíme se a obejdeme ho. Půlka družstva půjde doleva,|přes ten dům a korytem řeky.
+492	15.5|21.5|Druhá půlka přeleze zeď a půjde po hřebeni.|Jasné? Nicholsi, jdeš první! 
+493	0.2|1.7|Co teď? Seržante!
+494	1.8|3.1|Počkejte! Nechte mě přemýšlet!

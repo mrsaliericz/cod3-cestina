@@ -1,0 +1,133 @@
+958	SKLAD PALIVA
+959	AUTUN, FRANCIE
+960	9. SRPNA 1944
+961	7:00
+962	Pronikni do skladu paliva.
+963	Doprovoď LaRoche k přístupu na střechu
+964	Zapni ovládání brány.
+965	Proveď sabotáž skladu paliva
+966	Doprovoď Isabelle na nakládací rampu
+967	Umísti nálož na první silo
+968	Umísti nálož na druhé silo
+969	Setkej se s Isabelle
+970	Vejdi do kotelny v přízemí
+971	Sejdi se s ostatními na střeše
+972	Uteč ze skladu paliva
+973	Nastup do únikového vozidla.
+974	Vyjeď z areálu
+975	Havaroval jsi a padl do zajetí.
+976	Pěkně potichu.
+977	Teď ticho. Ať na sebe neupozorníme.
+978	Plížit se, hoši.
+979	5|Teď našlapujte zlehka. Ať skopčáci nevědí, že jdeme.
+980	6|Můžu vás krýt z těch vagonů, ale musíte vyčistit skopčáky|na zemi, abych mohl postoupit.
+981	Dobře, Frantíku, postup.
+982	Máš čisto, Frantíku. Postup.
+983	Kupředu, Frantíku.
+984	Postupuj, Frantíku.
+985	To jsou všichni.
+986	Čisto. Jdeme.
+987	Bon. Pokračujme.
+988	Čisto. Můžeme jít dál.
+989	5|Z té kanceláře se možná dostanu na střechu.
+990	5|Ta kancelář by mohla být cesta na střechu.
+991	4|Z kanceláře nahoře by mohl být výstup na střechu.
+992	4|Odtamtud shora bych se možná dostal na střechu.
+993	6|Tady je dobré palebné postavení. Budu se přesouvat a krýt vás|z trámů odstřelovačkou. Au revoir, mes amis.
+994	Běž dolů, Doyle.
+995	Na co čekáš?
+996	Dělej, Doyle. Už nemáme čas.
+997	Běž po schodech dolů, Doyle.
+998	Dobrá práce, hoši.
+999	Vyrážíme!
+1000	4|Nemám dost času, abych umístila všechny nálože.
+1001	7|Tiens, opatrně s nimi. Už jsou odjištěné. Rozumíte?|Muž, co moc nemluví. To se mi líbí.
+1002	Proč ti Francouzi nemluví anglicky?
+1004	Panzerschreck!
+1005	Ten skopčák nám pálí do náklaďáku!
+1006	Máme větší problémy, Keithi! Vyrážíme!
+1007	Dávej tam na Lynn pozor.
+1008	Kryj mě!
+1009	Hlídej nám záda, Doyle!
+1010	Hned jsem zpátky.
+1011	Za vteřinku jsem zpátky.
+1012	Bude to jen chvilka.
+1013	Měj oči na stopkách, hochu.
+1014	Doyle, kryj mě.
+1015	Držte se!
+1016	Dohánějí nás!
+1017	Jsou těsně za námi!
+1018	Rychleji, Keithi!
+1019	Musíme rychleji...
+1020	Zatracená rachotina. Dělej!
+1021	Jede, co to dá.
+1022	Držte se tam vzadu!
+1023	Nemůžeš jet rychleji?
+1024	Nejede ta rachotina rychleji?
+1025	Dělej, Věro!
+1026	Kola se zasekla.
+1027	Nejde to řídit!
+1028	Uvízli jsme na kolejích!
+1029	Řízení je úplně v háji.
+1030	Vlak!
+1031	Mám rád, když je to o chlup.
+1032	Děkuju ti, Věro!
+1033	Scharfschütze! Odstřelovač! Odstřelovač!
+1034	6|Držte se zpátky! Leconte! Obejdi ten polopás a zlikviduj ten kulomet!
+1035	Sakra!
+1036	Odstřelovač! To musí být LaRoche! Dobrá práce!
+1037	Tak jo, situace je taková: Vidím tři cesty dovnitř, po těch lávkách, přes kancelář nahoře, nebo rovnou spodem. Doyle, jdeš první.
+1038	Nějaký nápad, jak se dostat k tomu silu?
+1039	Ani jeden. Křídla jsem si nechal v džípu.
+1040	Ay oh! Enfin!
+1041	Co vám trvalo tak dlouho, hoši?
+1042	Ujel nám vlak.
+1043	4|Sejdeme se na střeše. Vím, jak to silo vyřídit.
+1044	Najdu nám odvoz.
+1045	4|Ale tentokrát něco se slušnou převodovkou.
+1046	Kriste! Nedá se tu dýchat!
+1047	Zakryj si pusu, Doyle!
+1048	Fuj! Smrdí to jako u táty v pracovně.
+1049	Zatracený kouř.
+1050	5|Pojďte sem. Když umístím nálože na správné místo, ten komín|spadne...
+1051	rovnou na palivové silo. To není špatné.
+1052	A je to.
+1053	To jsou všechny.
+1054	To byla poslední.
+1055	Poslední nálož. Jdeme.
+1056	Jak se dostaneme dolů?
+1057	Tou těžší cestou.
+1058	4|Nebo chceš radši počkat, až ty nálože bouchnou?
+1059	Dělej, Doyle! Nebuď srab!
+1060	Nemáme čas, Doyle!
+1061	Dělej, Doyle, skoč!
+1062	Teď, nebo nikdy, Doyle!
+1063	Musíš skočit, hochu. Jinak to nejde!
+1064	Dělej, Doyle! Nebude to bolet!
+1065	Majore! Geralde!
+1066	Keithi! Non! Už je mrtvý.
+1067	4|Pusť mě, ty francouzskej idiote, nebo tě sám zastřelím!
+1069	Už mu nepomůžete.
+1070	5|Chtěl by váš přítel, abyste všechno riskovali kvůli jednomu člověku?|I kdyby to byl on?
+1071	Doyle. Jeď.
+1072	Objížďka! Vezmi to přes ten hřeben!
+1073	[HOLD_ACTIVATE] pro umístění nálože.
+1074	Podrž [ACTIVATE] pro otevření hlavní brány
+1075	03.60|04.50|Dobrá práce, hoši.
+1076	05.40|07.80|Nemám dost času, abych umístila všechny nálože.
+1077	09.10|13.60|Tiens, opatrně s nimi. Už jsou odjištěné. Rozumíte?
+1078	14.80|17.80|Muž, co moc nemluví. To se mi líbí.
+1079	21.20|24.70|Proč ti Frantíci nemluví anglicky?
+1080	27.10|28.30|Vyrážíme!
+1081	14.40|17.10|Majore! Geralde!
+1082	17.10|20.10|Keithi! Non! Už je mrtvý.
+1083	21.00|25.40|Pusť mě, ty francouzskej idiote, nebo tě sám zastřelím!
+1084	25.40|27.00|Už mu nepomůžete.
+1085	28.80|33.40|Chtěl by váš přítel, abyste všechno riskovali kvůli jednomu člověku?|I kdyby to byl on?
+1086	33.40|35.90|Doyle. Jeď.
+1087	Doyle, co děláš? Umísti ty nálože!
+1088	Dělej, Doyle, honem umísti ty nálože!
+1089	4|Dochází nám čas, umísti ty nálože, Doyle!
+1090	Honem umísti ty nálože!
+1091	4|Na co čekáš, Doyle? Umísti ty zatracené nálože!
+1092	[HOLD_ACTIVATE] pro otevření hlavní brány
