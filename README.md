@@ -5,8 +5,10 @@ Hovorový styl, vojáci mluví jako vojáci. Dabing zůstává anglický.
 
 > **Než začneš hrát**
 >
-> - **Hra s češtinou ještě nebyla důkladně otestovaná.** Vyzkoušená jsou hlavní menu, začátek první mise a jeden
->   zápas multiplayeru. Mise 2–14 zatím nikdo celé neprošel.
+> - **Čeština byla úspěšně otestovaná na PC rekompilaci
+>   [Call of Duty 3 - XEX Recomp V2](https://github.com/TGP482/CallofDuty3-XEXRecomp/releases/tag/V2):** hlavní menu,
+>   začátek první mise a jeden zápas multiplayeru.
+> - **Celá hra ještě nebyla důkladně otestovaná.** Mise 2–14 zatím nikdo s češtinou celé neprošel.
 > - **Jde o AI překlad** (Claude). Může v něm být nepřesná, nepřirozená nebo příliš dlouhá věta.
 > - **Texty jsou volně přístupné a opravit je může kdokoliv.** Každá ruční korektura je vítaná, viz [Oprava překladu](#oprava-překladu).
 
@@ -17,7 +19,6 @@ Hovorový styl, vojáci mluví jako vojáci. Dabing zůstává anglický.
 - **Python 3.8 nebo novější** z [python.org](https://www.python.org/downloads/). Žádné další knihovny nejsou potřeba.
 - Asi 500 MB volného místa na zálohu originálů.
 
-Vyzkoušeno s PC rekompilací [Call of Duty 3 - XEX Recomp V2](https://github.com/TGP482/CallofDuty3-XEXRecomp).
 Na skutečném Xboxu 360 ani v emulátoru čeština vyzkoušená není.
 
 ## Instalace
