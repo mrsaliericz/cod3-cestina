@@ -3,8 +3,17 @@ import struct,math
 from . import tex
 W,H=512,256
 CZ1250='ČĎĚŇŘŠŤŮŽčďěňřšťůž'
-DROP='ÿÒÙÛÑÈÀËÌÎÏÅÃÕØÆŒœñòùûìîïëãåõøæ¿¡ð'
+DROP='ÿÒÙÛÑÈÀËÌÎÏÅÃÕØÆŒœñòùûìîïëãåõøæ¿¡ðÄÇÖÜâêö'
+# Obrazovka úkolů mise kreslí jen písmena západních jazyků, která hra zná. Znaky, které by tam zmizely,
+# proto leží na kódech, jež propouští a čeština je nepotřebuje.
+PRESUN={'ř':0xf1,'š':0xeb,'ť':0xee,'ž':0xfb,'ý':0xf6,'Á':0xc4,'Í':0xdc,'Ó':0xd6,'Ú':0xdb,'Ů':0xe2,'Ý':0xea,'Ě':0xba,'Š':0xc7,'Ř':0xd1,'Ž':0xa1}
+POVOLENE='áéíóúýÁÉÍÓÚÝÊÂôÔàäüß®©'
+def znak_ok(c): return c in CZ1250 or ' '<=c<='~' or c in POVOLENE
+def kod(ch):
+    return PRESUN.get(ch) or (ch.encode('cp1250') if ch in CZ1250 else ch.encode('cp1252'))[0]
+def zakoduj(s): return bytes(map(kod,s))
 def ci(ch):
+    """pozice znaku v původním písmu"""
     return (ch.encode('cp1250') if ch in CZ1250 else ch.encode('cp1252'))[0]-32
 def build(tab,texb):
     im=tex.dxt5(tex.untile(texb[:0x20000],128,64),W,H)
@@ -85,14 +94,16 @@ def build(tab,texb):
         if c=='t': right=max([a for a,b in L if b<=yt+(ab[3]-ab[1])+1] or [bbox(L)[2]-4])
         q=shift(ap,right+2-ab[0],yt-ab[1]); new[z]=(comb(p,q),max(ad,bbox(lum(q))[2]+ (2 if garamond else 1) - (0)))
         new[z]=(new[z][0],ad+ (4 if c=='d' else 3))
+    for ch in PRESUN:
+        if ch not in new: new[ch]=G_(ch)
     # assemble the full set
     cells={}
-    dropped={ci(c) for c in DROP if not (c in CZ1250)}
+    dropped={ci(c) for c in DROP+''.join(c for c in PRESUN if c not in CZ1250)}
     for k in range(224):
         if any(G[k]) and k not in dropped: 
             x,y,w,h,xo,yo,ad=G[k]; cells[k]=('old',grab(k)[0],xo,yo,w,h,ad)
     for ch,(p,ad) in new.items():
-        x0,y0,x1,y1=bbox(p); cells[ci(ch)]=('new',p,x0,y0,x1-x0+1,y1-y0+1,ad)
+        x0,y0,x1,y1=bbox(p); cells[kod(ch)-32]=('new',p,x0,y0,x1-x0+1,y1-y0+1,ad)
     # shelf packing
     order=sorted(cells,key=lambda k:(-cells[k][5],-cells[k][4])); out=bytearray(W*H*4); x=y=1; sh=0; pos={}
     for k in order:

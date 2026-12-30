@@ -16,7 +16,6 @@ ZALOHA = 'cestina-zaloha'
 MISE = 'saint_lo island nightd mayenne fuelplnt laison falaise blkbrn crssrds hostage forest mace2 stbert chambois credits'.split()
 # Pořadí, ve kterém jsou očíslované texty ve složce preklad. Neměnit!
 PORADI = [f'sp/{m}/{m}.cod' for m in MISE] + ['sp/global.cod', 'sp/frontend.cod', 'mp/global.cod', 'mp/loadscr.cod', 'mp/fend.cod']
-POVOLENE = 'áéíóúýÁÉÍÓÚÝÊêÂâôÔàäöüÄÖÜß®©'
 
 
 def konec(zprava):
@@ -67,10 +66,6 @@ def casovani(s):
     return (re.match(r'(?:[\d.]+\|){1,2}', s) or [''])[0]
 
 
-def znak_ok(c):
-    return c in pismo.CZ1250 or ' ' <= c <= '~' or c in POVOLENE
-
-
 def nacti_preklad(slozka, originaly):
     preklad, kde, chyby = {}, {}, []
     for f in sorted(slozka.glob('*.txt')):
@@ -89,17 +84,13 @@ def nacti_preklad(slozka, originaly):
                 chyby.append(f'{misto}: nesedí značky, originál má {sorted(znacky(originaly[k]).elements())}')
             if casovani(v) != casovani(originaly[k]):
                 chyby.append(f'{misto}: časování na začátku musí být "{casovani(originaly[k])}"')
-            spatne = {c for c in v if not znak_ok(c)}
+            spatne = {c for c in v if not pismo.znak_ok(c)}
             if spatne:
                 chyby.append(f'{misto}: písmo hry nemá znaky {" ".join(sorted(spatne))}')
             kde[k], preklad[k] = misto, v.replace('\\n', '\n')
     if chyby:
         konec('Překlad obsahuje chyby:\n  ' + '\n  '.join(chyby))
     return preklad
-
-
-def zakoduj(s):
-    return b''.join(c.encode('cp1250' if c in pismo.CZ1250 else 'cp1252') for c in s)
 
 
 def uloz(c, cil):
@@ -121,7 +112,7 @@ def sestav(soubory, cisla, preklad, cil):
         c = cod.Cod(str(cesta))
         banka = c.getstr()
         texty = [s for _, s in strt.load(banka)]
-        nove = [zakoduj(preklad[cisla[s]]) if cisla.get(s) in preklad else s for s in texty]
+        nove = [pismo.zakoduj(preklad[cisla[s]]) if cisla.get(s) in preklad else s for s in texty]
         nova = strt.build(banka, nove)
         assert [s for _, s in strt.load(nova)] == nove, jm
         c.setstr(nova)
